@@ -1,0 +1,41 @@
+FONTLOG for Sumire
+
+Basic font information
+----------------------
+Sumire is a modified version of Source Serif 4, released under the SIL Open Font License 1.1. Its proportions, widths and spacing were fitted to measurements of typefaces the requester chose. Every outline comes from the open base, except Q, R and G, which were redrawn for Sumire (see the ChangeLog). No outline, point or kerning pair was taken from any other font.
+
+Use: display. Scripts: Latin (fitted and checked). Greek and Cyrillic are inherited from the base: their widths and spacing were not fitted or checked.
+
+Files: ttf/Sumire-Regular.ttf, webfonts/Sumire-Regular.woff2, ttf/Sumire-Medium.ttf, webfonts/Sumire-Medium.woff2, OFL.txt, FONTLOG.txt, fonts.css, README.md
+
+ChangeLog
+---------
+2026-11-23 (version 1.200)
+  1. Base: SourceSerif4[opsz,wght].ttf, axes {'wght': (200.0, 400.0, 900.0), 'opsz': (8.0, 20.0, 60.0)}.
+  2. Regular: y coordinates from {'opsz': 40.0, 'wght': 389.36}; x per width class from its own location, factors {'lc_straight': 0.97, 'lc_bowl': 1.0091, 'lc_round': 1.03, 'lc_diagonal': 0.9806, 'lc_narrow': 0.97, 'uc_straight': 0.97, 'uc_round': 1.03, 'uc_diagonal': 1.0138, 'uc_wide': 0.9704, 'uc_narrow': 0.97, 'figures': 1.0228}.
+     Width fit: 6 pass(es), error % by class {'lc_straight': 3.731, 'lc_bowl': -0.016, 'lc_round': -1.891, 'lc_diagonal': 0.0, 'lc_narrow': 4.708, 'uc_straight': 2.221, 'uc_round': -7.546, 'uc_diagonal': -0.01, 'uc_wide': 0.031, 'uc_narrow': 2.944, 'figures': 0.002}.
+     Stretch limit reached for ['lc_straight', 'lc_round', 'lc_narrow', 'uc_straight', 'uc_round', 'uc_narrow'].
+  3. Medium: y coordinates from {'opsz': 40.0, 'wght': 450.88}; x per width class from its own location, factors {'lc_straight': 0.97, 'lc_bowl': 0.9922, 'lc_round': 1.0289, 'lc_diagonal': 0.97, 'lc_narrow': 0.97, 'uc_straight': 0.97, 'uc_round': 1.03, 'uc_diagonal': 1.0022, 'uc_wide': 0.97, 'uc_narrow': 0.97, 'figures': 1.0165}.
+     Width fit: 6 pass(es), error % by class {'lc_straight': 4.633, 'lc_bowl': -0.017, 'lc_round': -0.008, 'lc_diagonal': 0.78, 'lc_narrow': 7.272, 'uc_straight': 3.215, 'uc_round': -6.757, 'uc_diagonal': 0.083, 'uc_wide': 0.668, 'uc_narrow': 4.413, 'figures': -0.118}.
+     Stretch limit reached for ['lc_straight', 'lc_diagonal', 'lc_narrow', 'uc_straight', 'uc_round', 'uc_wide', 'uc_narrow'].
+  4. Spacing (Sumire-Regular.fit.ttf): side moves {'lc': {'S': 0.0, 'R': 0.6, 'O': 0.3}, 'uc': {'S': 0.3, 'R': 0.6, 'O': 0.5}}, track 0, 3 pairs opened by the collision guard.
+  5. Spacing (Sumire-Medium.fit.ttf): side moves {'lc': {'S': 0.4, 'R': -0.6, 'O': -0.1}, 'uc': {'S': 0.5, 'R': -0.2, 'O': 0.2}}, track 0, 3 pairs opened by the collision guard.
+  6. Renamed to Sumire, trademark record removed, OFL notice set, overlaps removed, variation tables removed, spacing accents classed as base glyphs in GDEF.
+
+  Redrawn letters, by Miinona Design Studio. No outline was taken from any other font; every new part is drawn
+  from Sumire's own stem and hairline measurements.
+  - Q (version 1.200): Sumire's own O with a new tail. It enters the counter from a fine point, crosses the bowl's
+    bottom stroke at full weight so the letter reads as Q (not O or 0) at small sizes, then sweeps right and ends just past the bowl.
+    Version 1.100 had a longer, thinner tail.
+  - R (version 1.100): the leg below the bowl replaced by a longer kicked leg ending in a fine point on the baseline (advance 748 Regular, 759 Medium).
+  - G (version 1.100): the vertical spur under the bar removed; the bowl now curves up to meet the bar, which ends in a fine bracket.
+  - Kerning: one added pair lookup opens QJ and Q/, where the Q tail met the next character.
+
+Acknowledgements
+----------------
+Original design: Frank Grießhammer.
+Copyright notices (the base's, verbatim, then ours):
+  Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
+  © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.
+  Modifications Copyright 2026 Miinona Design Studio (https://miinona.com).
+Modifications: Miinona Design Studio (Faisal Abdullateef Yusuf).
