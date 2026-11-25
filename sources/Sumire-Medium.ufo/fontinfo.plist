@@ -7,9 +7,7 @@
     <key>capHeight</key>
     <integer>750</integer>
     <key>copyright</key>
-    <string>Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire)
-Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
-© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
+    <string>Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire). Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif) © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
     <key>descender</key>
     <integer>-360</integer>
     <key>familyName</key>
@@ -79,9 +77,7 @@ Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-font
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire)
-Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
-© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
+        <string>Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire). Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif) © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
       </dict>
       <dict>
         <key>encodingID</key>

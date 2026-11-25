@@ -7,9 +7,7 @@
     <key>capHeight</key>
     <integer>750</integer>
     <key>copyright</key>
-    <string>Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire)
-Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
-© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
+    <string>Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire). Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif) © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
     <key>descender</key>
     <integer>-360</integer>
     <key>familyName</key>
@@ -63,10 +61,6 @@ Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-font
     <string>Miinona Design Studio</string>
     <key>openTypeNameManufacturerURL</key>
     <string>https://miinona.com</string>
-    <key>openTypeNamePreferredFamilyName</key>
-    <string>Sumire</string>
-    <key>openTypeNamePreferredSubfamilyName</key>
-    <string>Regular</string>
     <key>openTypeNameRecords</key>
     <array>
       <dict>
@@ -79,9 +73,7 @@ Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-font
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire)
-Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
-© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
+        <string>Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire). Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif) © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -226,30 +218,6 @@ Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-font
         <integer>3</integer>
         <key>string</key>
         <string>https://openfontlicense.org</string>
-      </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>1033</integer>
-        <key>nameID</key>
-        <integer>16</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Sumire</string>
-      </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>1033</integer>
-        <key>nameID</key>
-        <integer>17</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Regular</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -451,9 +419,9 @@ Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-font
     <key>openTypeOS2WidthClass</key>
     <integer>5</integer>
     <key>openTypeOS2WinAscent</key>
-    <integer>1130</integer>
+    <integer>1132</integer>
     <key>openTypeOS2WinDescent</key>
-    <integer>363</integer>
+    <integer>364</integer>
     <key>postscriptFontName</key>
     <string>Sumire-Regular</string>
     <key>postscriptIsFixedPitch</key>

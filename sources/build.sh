@@ -3,10 +3,10 @@
 #   python3 -m venv venv && . venv/bin/activate && pip install -r requirements.txt && sh sources/build.sh
 #
 # --keep-overlaps: the outlines are already overlap-free and quadratic; removing overlaps again would only
-# rewrite start points. Kerning, marks and all other OpenType layout come from each UFO's features.fea.
+# rewrite start points. --flatten-components: Google Fonts rejects components that are themselves composites. Kerning, marks and all other OpenType layout come from each UFO's features.fea.
 set -e
 rm -rf fonts/ttf fonts/webfonts
-fontmake -u sources/Sumire-Regular.ufo sources/Sumire-Medium.ufo -o ttf --keep-overlaps --output-dir fonts/ttf
+fontmake -u sources/Sumire-Regular.ufo sources/Sumire-Medium.ufo -o ttf --keep-overlaps --flatten-components --output-dir fonts/ttf
 mkdir -p fonts/webfonts
 for f in fonts/ttf/*.ttf; do
   python3 -c "import sys; from fontTools.ttLib import TTFont; f=TTFont(sys.argv[1]); f.flavor='woff2'; f.save(sys.argv[2])" \

@@ -1,7 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni03DB" format="2">
   <advance width="479"/>
-  <unicode hex="03DB"/>
   <outline>
     <contour>
       <point x="335" y="-229" type="line"/>
