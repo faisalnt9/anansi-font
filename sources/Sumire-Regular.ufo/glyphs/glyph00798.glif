@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glyph00798" format="2">
+  <anchor x="0" y="773" name="_Anchor-0"/>
+  <anchor x="0" y="1011" name="Anchor-5"/>
+  <anchor x="0" y="773" name="_Anchor-5"/>
+  <outline>
+    <contour>
+      <point x="0" y="810" type="qcurve"/>
+      <point x="-38" y="810"/>
+      <point x="-103" y="863"/>
+      <point x="-103" y="910" type="qcurve"/>
+      <point x="-103" y="957"/>
+      <point x="-39" y="1011"/>
+      <point x="0" y="1011" type="qcurve"/>
+      <point x="39" y="1011"/>
+      <point x="103" y="958"/>
+      <point x="103" y="910" type="qcurve"/>
+      <point x="103" y="864"/>
+      <point x="39" y="810"/>
+    </contour>
+    <contour>
+      <point x="0" y="841" type="qcurve"/>
+      <point x="31" y="841"/>
+      <point x="65" y="884"/>
+      <point x="65" y="910" type="qcurve"/>
+      <point x="65" y="937"/>
+      <point x="31" y="979"/>
+      <point x="0" y="979" type="qcurve"/>
+      <point x="-31" y="979"/>
+      <point x="-65" y="937"/>
+      <point x="-65" y="910" type="qcurve"/>
+      <point x="-65" y="884"/>
+      <point x="-31" y="841"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

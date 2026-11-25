@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emdash" format="2">
+  <advance width="884"/>
+  <unicode hex="2014"/>
+  <outline>
+    <contour>
+      <point x="43" y="240" type="line"/>
+      <point x="43" y="299" type="line"/>
+      <point x="841" y="299" type="line"/>
+      <point x="841" y="240" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

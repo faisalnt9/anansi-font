@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glyph00790" format="2">
+  <anchor x="0" y="772" name="_Anchor-0"/>
+  <anchor x="0" y="909" name="Anchor-5"/>
+  <anchor x="0" y="772" name="_Anchor-5"/>
+  <outline>
+    <contour>
+      <point x="-150" y="843" type="line"/>
+      <point x="-150" y="909" type="line"/>
+      <point x="150" y="909" type="line"/>
+      <point x="150" y="843" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

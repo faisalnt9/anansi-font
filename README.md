@@ -1,34 +1,37 @@
 # Sumire
 
-A display typeface in 2 weights (Regular 400, Medium 500).
-Scripts: Latin, with Greek and Cyrillic inherited from the base.
+Sumire is a display serif in two weights, Regular (400) and Medium (500). It has fine hairlines, tall capitals
+and close spacing, with its own Q, R and G.
 
-Sumire is a modified version of an open font, fitted to measured proportions, widths and spacing. Every
-outline comes from that base except Q, R and G, which were redrawn. FONTLOG.txt lists what changed.
+Scripts: Latin, with Greek and Cyrillic inherited from the base. Latin was fitted and checked; the widths and
+spacing of Greek and Cyrillic were not.
+
+## About
+
+Sumire is a modified version of [Source Serif 4](https://github.com/adobe-fonts/source-serif) by Frank Grießhammer
+for Adobe, released under the SIL Open Font License 1.1. Its proportions, widths and spacing were refitted for
+display use, and Q, R and G were redrawn. Every other outline comes from Source Serif 4. `FONTLOG.txt` lists
+every change.
 
 ## Files
 
-- `ttf/`: desktop fonts. Install by opening the file.
-- `webfonts/`: WOFF2 files for the web, with `fonts.css` beside them.
-- `OFL.txt`: the licence. `FONTLOG.txt`: the base and every change.
+- `fonts/ttf/`: desktop fonts.
+- `fonts/webfonts/`: WOFF2 files, with `fonts/fonts.css`.
+- `sources/`: the UFO sources, one per weight, and `build.sh`.
 
-## Use on the web
+## Building
 
-Copy `webfonts/` and `fonts.css` next to your stylesheet, then:
-
-```css
-@import url("fonts.css");
-body { font-family: "Sumire", serif; }
+```sh
+python3 -m venv venv
+. venv/bin/activate
+pip install -r requirements.txt
+sh sources/build.sh
 ```
 
-## Licence
+`sources/set_info.py` sets the copyright and version in both sources; run it before building when either changes.
 
-SIL Open Font License 1.1. You may use, embed, modify and redistribute the fonts, and sell them only as part of
-a larger work. A modified version keeps this licence and the copyright lines, and needs a new name.
-The base reserves the name "Source", so no modified version may use it.
+## License
 
-Copyright:
-
-    Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
-    © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.
-    Modifications Copyright 2026 Miinona Design Studio (https://miinona.com).
+This Font Software is licensed under the SIL Open Font License, Version 1.1. See `OFL.txt`, also available with
+a FAQ at https://openfontlicense.org. Source Serif 4 reserves the font name "Source", which no modified version may
+use.

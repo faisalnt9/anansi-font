@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brokenbar" format="2">
+  <advance width="325"/>
+  <unicode hex="00A6"/>
+  <outline>
+    <contour>
+      <point x="131" y="-282" type="line"/>
+      <point x="131" y="224" type="line"/>
+      <point x="194" y="224" type="line"/>
+      <point x="194" y="-282" type="line"/>
+    </contour>
+    <contour>
+      <point x="194" y="359" type="line"/>
+      <point x="131" y="359" type="line"/>
+      <point x="131" y="841" type="line"/>
+      <point x="194" y="841" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

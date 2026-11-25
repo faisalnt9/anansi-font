@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicron" format="2">
+  <advance width="571"/>
+  <unicode hex="03BF"/>
+  <anchor x="287" y="541" name="Anchor-0"/>
+  <outline>
+    <contour>
+      <point x="279" y="-14" type="qcurve"/>
+      <point x="216" y="-14"/>
+      <point x="110" y="46"/>
+      <point x="47" y="166"/>
+      <point x="47" y="254" type="qcurve"/>
+      <point x="47" y="319"/>
+      <point x="88" y="423"/>
+      <point x="158" y="495"/>
+      <point x="246" y="533"/>
+      <point x="294" y="533" type="qcurve"/>
+      <point x="357" y="533"/>
+      <point x="462" y="471"/>
+      <point x="524" y="352"/>
+      <point x="524" y="266" type="qcurve"/>
+      <point x="524" y="200"/>
+      <point x="483" y="96"/>
+      <point x="414" y="24"/>
+      <point x="326" y="-14"/>
+    </contour>
+    <contour>
+      <point x="291" y="22" type="qcurve"/>
+      <point x="341" y="22"/>
+      <point x="406" y="81"/>
+      <point x="437" y="180"/>
+      <point x="437" y="240" type="qcurve"/>
+      <point x="437" y="323"/>
+      <point x="396" y="437"/>
+      <point x="325" y="496"/>
+      <point x="279" y="496" type="qcurve"/>
+      <point x="230" y="496"/>
+      <point x="165" y="436"/>
+      <point x="133" y="337"/>
+      <point x="133" y="277" type="qcurve"/>
+      <point x="133" y="193"/>
+      <point x="176" y="79"/>
+      <point x="247" y="22"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

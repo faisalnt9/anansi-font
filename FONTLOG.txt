@@ -6,10 +6,20 @@ Sumire is a modified version of Source Serif 4, released under the SIL Open Font
 
 Use: display. Scripts: Latin (fitted and checked). Greek and Cyrillic are inherited from the base: their widths and spacing were not fitted or checked.
 
-Files: ttf/Sumire-Regular.ttf, webfonts/Sumire-Regular.woff2, ttf/Sumire-Medium.ttf, webfonts/Sumire-Medium.woff2, OFL.txt, FONTLOG.txt, fonts.css, README.md
+Files: fonts/ttf/, fonts/webfonts/, fonts/fonts.css, sources/ (UFO sources, build.sh, set_info.py), OFL.txt, AUTHORS.txt, CONTRIBUTORS.txt, FONTLOG.txt, README.md, requirements.txt
 
 ChangeLog
 ---------
+
+2026-11-25 (version 1.201)
+  1. Editable sources: one UFO per weight in sources/, made from the 1.200 fonts. Outlines are kept quadratic and
+     as drawn; OpenType layout is in each UFO's features.fea, with every script and language wired exactly as in
+     1.200. Rebuilt with fontmake (sources/build.sh), the fonts match 1.200 in every outline, advance, composite,
+     table and shaping test.
+  2. Copyright line in the Google Fonts form ("The Sumire Project Authors"), followed by the Source Serif 4
+     notices verbatim. Authors are listed in AUTHORS.txt.
+  3. Files moved to fonts/ttf and fonts/webfonts.
+
 2026-11-23 (version 1.200)
   1. Base: SourceSerif4[opsz,wght].ttf, axes {'wght': (200.0, 400.0, 900.0), 'opsz': (8.0, 20.0, 60.0)}.
   2. Regular: y coordinates from {'opsz': 40.0, 'wght': 389.36}; x per width class from its own location, factors {'lc_straight': 0.97, 'lc_bowl': 1.0091, 'lc_round': 1.03, 'lc_diagonal': 0.9806, 'lc_narrow': 0.97, 'uc_straight': 0.97, 'uc_round': 1.03, 'uc_diagonal': 1.0138, 'uc_wide': 0.9704, 'uc_narrow': 0.97, 'figures': 1.0228}.
@@ -34,8 +44,8 @@ ChangeLog
 Acknowledgements
 ----------------
 Original design: Frank Grießhammer.
-Copyright notices (the base's, verbatim, then ours):
+Copyright notices (ours in the Google Fonts form, then the base's, verbatim):
+  Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire)
   Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
   © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.
-  Modifications Copyright 2026 Miinona Design Studio (https://miinona.com).
 Modifications: Miinona Design Studio (Faisal Abdullateef Yusuf).

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="triagdn" format="2">
+  <advance width="653"/>
+  <unicode hex="25BC"/>
+  <outline>
+    <contour>
+      <point x="621" y="546" type="line"/>
+      <point x="334" y="48" type="line"/>
+      <point x="319" y="48" type="line"/>
+      <point x="31" y="546" type="line"/>
+      <point x="39" y="558" type="line"/>
+      <point x="614" y="558" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>
