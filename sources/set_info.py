@@ -29,7 +29,7 @@ for path in sys.argv[1:]:
     i.openTypeNameVersion = version
     i.openTypeNameUniqueID = unique
     i.openTypeNameManufacturer = "Miinona Design Studio"
-    i.openTypeNameDesigner = "Faisal Abdullateef Yusuf; Frank Grießhammer (Source Serif 4)"
+    i.openTypeNameDesigner = "Faisal Abdullateef Yusuf; Frank Grießhammer"   # the base name belongs only in the copyright line
     i.openTypeOS2WinAscent, i.openTypeOS2WinDescent = WIN_ASCENT, WIN_DESCENT
     ribbi = i.styleName in ("Regular", "Italic", "Bold", "Bold Italic")
     if ribbi:   # typographic family/subfamily names only on non-RIBBI styles

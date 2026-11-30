@@ -50,7 +50,7 @@
     <key>openTypeHheaLineGap</key>
     <integer>0</integer>
     <key>openTypeNameDesigner</key>
-    <string>Faisal Abdullateef Yusuf; Frank Grießhammer (Source Serif 4)</string>
+    <string>Faisal Abdullateef Yusuf; Frank Grießhammer</string>
     <key>openTypeNameDesignerURL</key>
     <string>https://faisalyusuf.com</string>
     <key>openTypeNameLicense</key>
@@ -169,7 +169,7 @@
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Faisal Abdullateef Yusuf; Frank Grießhammer (Source Serif 4)</string>
+        <string>Faisal Abdullateef Yusuf; Frank Grießhammer</string>
       </dict>
       <dict>
         <key>encodingID</key>
