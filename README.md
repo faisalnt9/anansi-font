@@ -1,7 +1,7 @@
 # Sumire
 
 Sumire is a display serif in two weights, Regular (400) and Medium (500). It has fine hairlines, tall capitals
-and close spacing, with its own Q, R and G.
+and close spacing, with its own Q, R, G, K and k.
 
 Scripts: Latin, with Greek and Cyrillic inherited from the base. Latin was fitted and checked; the widths and
 spacing of Greek and Cyrillic were not.
@@ -10,7 +10,7 @@ spacing of Greek and Cyrillic were not.
 
 Sumire is a modified version of [Source Serif 4](https://github.com/adobe-fonts/source-serif) by Frank Grießhammer
 for Adobe, released under the SIL Open Font License 1.1. Its proportions, widths and spacing were refitted for
-display use, and Q, R and G were redrawn. Every other outline comes from Source Serif 4. `FONTLOG.txt` lists
+display use, and Q, R, G, K and k were redrawn. Every other outline comes from Source Serif 4. `FONTLOG.txt` lists
 every change.
 
 ## Files

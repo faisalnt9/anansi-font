@@ -11,7 +11,7 @@ BASE = [
     "Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)",
     "© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
 ]
-MAJOR, MINOR = 1, 201
+MAJOR, MINOR = 1, 202
 # Google Fonts wants the same Windows ascent/descent across a family: the larger of the two weights.
 WIN_ASCENT, WIN_DESCENT = 1132, 364
 # Archaic Greek lowercase letters inherited from the base without their capitals; Google Fonts rejects unpaired

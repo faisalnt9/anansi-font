@@ -2,7 +2,7 @@ FONTLOG for Sumire
 
 Basic font information
 ----------------------
-Sumire is a modified version of Source Serif 4, released under the SIL Open Font License 1.1. Its proportions, widths and spacing were fitted to measurements of typefaces the requester chose. Every outline comes from the open base, except Q, R and G, which were redrawn for Sumire (see the ChangeLog). No outline, point or kerning pair was taken from any other font.
+Sumire is a modified version of Source Serif 4, released under the SIL Open Font License 1.1. Its proportions, widths and spacing were fitted to measurements of typefaces the requester chose. Every outline comes from the open base, except Q, R, G, K and k, which were redrawn for Sumire (see the ChangeLog). No outline, point or kerning pair was taken from any other font.
 
 Use: display. Scripts: Latin (fitted and checked). Greek and Cyrillic are inherited from the base: their widths and spacing were not fitted or checked.
 
@@ -10,6 +10,15 @@ Files: fonts/ttf/, fonts/webfonts/, fonts/fonts.css, sources/ (UFO sources, buil
 
 ChangeLog
 ---------
+
+2026-11-30 (version 1.202)
+  1. K and k: the leg is cut just below the crotch and replaced by a longer kicked leg that keeps the old leg's
+     angles at the junction, flattens onto the baseline and ends in a fine point with no foot serif, matching R.
+     Drawn from Sumire's own measurements in each weight; no outline was taken from any other font.
+     Advances: K 713 -> 753 (Regular), 714 -> 743 (Medium); k 581 -> 585, 587 -> 580. Greek Kappa and K/k with
+     cedilla follow; Kappa widened by the same amount as K. Cyrillic K and k are separate drawings, unchanged.
+  2. No new collisions: every pair with K or k on either side clears 12 units except f + k, which is unchanged
+     from 1.201.
 
 2026-11-25 (version 1.201)
   1. Editable sources: one UFO per weight in sources/, made from the 1.200 fonts. Outlines are kept quadratic and
