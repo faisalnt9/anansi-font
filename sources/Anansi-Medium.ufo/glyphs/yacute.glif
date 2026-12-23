@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="yacute" format="2">
-  <advance width="529"/>
+  <advance width="501"/>
   <unicode hex="00FD"/>
   <outline>
     <component base="y" identifier="component0"/>
-    <component base="acutecomb" xOffset="296" identifier="component1"/>
+    <component base="acutecomb" xOffset="295" identifier="component1"/>
   </outline>
   <lib>
     <dict>

@@ -4,12 +4,12 @@
   <unicode hex="0491"/>
   <outline>
     <contour>
-      <point x="45" y="0" type="line"/>
-      <point x="45" y="28" type="line"/>
-      <point x="125" y="41" type="line"/>
-      <point x="125" y="53"/>
-      <point x="125" y="66" type="qcurve"/>
-      <point x="127" y="108"/>
+      <point x="116" y="0" type="line"/>
+      <point x="123" y="24"/>
+      <point x="127" y="66"/>
+      <point x="127" y="121" type="qcurve"/>
+      <point x="127" y="136"/>
+      <point x="128" y="152" type="qcurve"/>
       <point x="128" y="197"/>
       <point x="128" y="232" type="qcurve"/>
       <point x="128" y="287" type="line"/>
@@ -20,10 +20,10 @@
       <point x="125" y="478" type="qcurve"/>
       <point x="45" y="490" type="line"/>
       <point x="45" y="518" type="line"/>
-      <point x="378" y="518" type="line"/>
-      <point x="422" y="660" type="line"/>
-      <point x="457" y="660" type="line"/>
-      <point x="446" y="484" type="line"/>
+      <point x="203" y="518" type="line"/>
+      <point x="370" y="518"/>
+      <point x="457" y="542" type="qcurve"/>
+      <point x="445" y="484" type="line"/>
       <point x="212" y="484" type="line"/>
       <point x="211" y="469"/>
       <point x="211" y="452" type="qcurve"/>
@@ -32,12 +32,12 @@
       <point x="208" y="287" type="qcurve"/>
       <point x="208" y="232" type="line"/>
       <point x="208" y="197"/>
-      <point x="209" y="108"/>
-      <point x="211" y="66" type="qcurve"/>
-      <point x="211" y="53"/>
-      <point x="211" y="40" type="qcurve"/>
-      <point x="296" y="28" type="line"/>
-      <point x="296" y="0" type="line"/>
+      <point x="208" y="152" type="qcurve"/>
+      <point x="209" y="136"/>
+      <point x="209" y="121" type="qcurve"/>
+      <point x="209" y="66"/>
+      <point x="213" y="24"/>
+      <point x="220" y="0" type="qcurve"/>
     </contour>
   </outline>
 </glyph>

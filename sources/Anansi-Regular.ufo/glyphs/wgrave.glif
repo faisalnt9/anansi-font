@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="wgrave" format="2">
-  <advance width="792"/>
+  <advance width="745"/>
   <unicode hex="1E81"/>
   <outline>
     <component base="w" identifier="component0"/>
-    <component base="gravecomb" xOffset="420" identifier="component1"/>
+    <component base="gravecomb" xOffset="399" identifier="component1"/>
   </outline>
   <lib>
     <dict>

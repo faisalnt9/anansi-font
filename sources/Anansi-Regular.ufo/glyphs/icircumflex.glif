@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="icircumflex" format="2">
-  <advance width="327"/>
+  <advance width="240"/>
   <unicode hex="00EE"/>
   <outline>
     <component base="dotlessi" xOffset="4" identifier="component0"/>
-    <component base="uni0302" xOffset="166" identifier="component1"/>
+    <component base="uni0302" xOffset="116" identifier="component1"/>
   </outline>
   <lib>
     <dict>

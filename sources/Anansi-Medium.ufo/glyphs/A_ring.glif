@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Aring" format="2">
-  <advance width="699"/>
+  <advance width="611"/>
   <unicode hex="00C5"/>
   <outline>
     <component base="A" identifier="component0"/>
-    <component base="glyph00798" xOffset="349" identifier="component1"/>
+    <component base="glyph00798" xOffset="284" identifier="component1"/>
   </outline>
   <lib>
     <dict>

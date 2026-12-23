@@ -2565,55 +2565,69 @@ lookup MarkToBase1 {
     lookupflag 0;
     ;
             pos base A
-            <anchor 348 773> mark @Anchor2__Anchor2;
+            <anchor 284 773> mark @Anchor2__Anchor2;
         pos base B
-            <anchor 315 773> mark @Anchor2__Anchor2;
+            <anchor 265 773> mark @Anchor2__Anchor2;
         pos base C
             <anchor 396 773> mark @Anchor2__Anchor2;
         pos base D
-            <anchor 349 773> mark @Anchor2__Anchor2;
+            <anchor 299 773> mark @Anchor2__Anchor2;
         pos base E
-            <anchor 343 773> mark @Anchor2__Anchor2;
-        pos base [F R uni018F]
+            <anchor 293 773> mark @Anchor2__Anchor2;
+        pos base [F R]
+            <anchor 292 773> mark @Anchor2__Anchor2;
+        pos base uni018F
             <anchor 342 773> mark @Anchor2__Anchor2;
-        pos base [G U Uogonek Uhorn]
+        pos base G
             <anchor 401 773> mark @Anchor2__Anchor2;
+        pos base [U Uogonek Uhorn]
+            <anchor 360 773> mark @Anchor2__Anchor2;
         pos base H
-            <anchor 406 773> mark @Anchor2__Anchor2;
+            <anchor 356 773> mark @Anchor2__Anchor2;
         pos base I
-            <anchor 188 773> mark @Anchor2__Anchor2;
-        pos base [J uni0406]
+            <anchor 138 773> mark @Anchor2__Anchor2;
+        pos base J
             <anchor 186 773> mark @Anchor2__Anchor2;
+        pos base uni0406
+            <anchor 136 773> mark @Anchor2__Anchor2;
         pos base K
-            <anchor 376 773> mark @Anchor2__Anchor2;
+            <anchor 319 773> mark @Anchor2__Anchor2;
         pos base [L Lcaron]
-            <anchor 196 773> mark @Anchor2__Anchor2;
+            <anchor 146 773> mark @Anchor2__Anchor2;
         pos base M
-            <anchor 460 773> mark @Anchor2__Anchor2;
-        pos base [N uni041E]
+            <anchor 410 773> mark @Anchor2__Anchor2;
+        pos base N
+            <anchor 341 773> mark @Anchor2__Anchor2;
+        pos base uni041E
             <anchor 389 773> mark @Anchor2__Anchor2;
-        pos base [O Q X Y Ohorn]
+        pos base [O Q Ohorn]
             <anchor 364 773> mark @Anchor2__Anchor2;
+        pos base X
+            <anchor 316 773> mark @Anchor2__Anchor2;
+        pos base Y
+            <anchor 319 773> mark @Anchor2__Anchor2;
         pos base P
-            <anchor 310 773> mark @Anchor2__Anchor2;
+            <anchor 260 773> mark @Anchor2__Anchor2;
         pos base S
             <anchor 293 773> mark @Anchor2__Anchor2;
         pos base T
             <anchor 306 773> mark @Anchor2__Anchor2;
-        pos base [V uni04B0]
-            <anchor 372 773> mark @Anchor2__Anchor2;
+        pos base V
+            <anchor 325 773> mark @Anchor2__Anchor2;
+        pos base uni04B0
+            <anchor 338 773> mark @Anchor2__Anchor2;
         pos base W
-            <anchor 514 773> mark @Anchor2__Anchor2;
+            <anchor 464 773> mark @Anchor2__Anchor2;
         pos base Z
-            <anchor 280 773> mark @Anchor2__Anchor2;
+            <anchor 291 773> mark @Anchor2__Anchor2;
         pos base [a aogonek]
             <anchor 246 541> mark @Anchor2__Anchor2;
         pos base b
-            <anchor 177 832> mark @Anchor2__Anchor2;
+            <anchor 124 832> mark @Anchor2__Anchor2;
         pos base [c o ohorn]
             <anchor 283 541> mark @Anchor2__Anchor2;
         pos base [d dcaron]
-            <anchor 441 832> mark @Anchor2__Anchor2;
+            <anchor 445 832> mark @Anchor2__Anchor2;
         pos base [e eogonek]
             <anchor 280 541> mark @Anchor2__Anchor2;
         pos base f
@@ -2621,43 +2635,47 @@ lookup MarkToBase1 {
         pos base g
             <anchor 266 541> mark @Anchor2__Anchor2;
         pos base h
-            <anchor 165 832> mark @Anchor2__Anchor2;
+            <anchor 117 832> mark @Anchor2__Anchor2;
         pos base i
-            <anchor 165 778> mark @Anchor2__Anchor2;
+            <anchor 115 778> mark @Anchor2__Anchor2;
         pos base j
             <anchor 155 778> mark @Anchor2__Anchor2;
         pos base k
-            <anchor 175 832> mark @Anchor2__Anchor2;
+            <anchor 125 832> mark @Anchor2__Anchor2;
         pos base [l lcaron]
-            <anchor 166 832> mark @Anchor2__Anchor2;
+            <anchor 118 832> mark @Anchor2__Anchor2;
         pos base m
-            <anchor 485 541> mark @Anchor2__Anchor2;
+            <anchor 434 541> mark @Anchor2__Anchor2;
         pos base n
-            <anchor 329 541> mark @Anchor2__Anchor2;
+            <anchor 278 541> mark @Anchor2__Anchor2;
         pos base p
-            <anchor 342 541> mark @Anchor2__Anchor2;
+            <anchor 284 541> mark @Anchor2__Anchor2;
         pos base q
-            <anchor 306 541> mark @Anchor2__Anchor2;
-        pos base [r uni0430]
+            <anchor 310 541> mark @Anchor2__Anchor2;
+        pos base r
+            <anchor 214 541> mark @Anchor2__Anchor2;
+        pos base uni0430
             <anchor 265 541> mark @Anchor2__Anchor2;
         pos base [s uni044D]
             <anchor 242 541> mark @Anchor2__Anchor2;
         pos base [t tcaron]
             <anchor 153 657> mark @Anchor2__Anchor2;
-        pos base [u uogonek uhorn glyph01091]
-            <anchor 307 541> mark @Anchor2__Anchor2;
+        pos base [u uogonek uhorn]
+            <anchor 267 541> mark @Anchor2__Anchor2;
+        pos base glyph01091
+            <anchor 263 541> mark @Anchor2__Anchor2;
         pos base v
-            <anchor 286 541> mark @Anchor2__Anchor2;
+            <anchor 267 541> mark @Anchor2__Anchor2;
         pos base w
-            <anchor 419 541> mark @Anchor2__Anchor2;
+            <anchor 398 541> mark @Anchor2__Anchor2;
         pos base x
-            <anchor 281 541> mark @Anchor2__Anchor2;
+            <anchor 262 541> mark @Anchor2__Anchor2;
         pos base y
-            <anchor 295 541> mark @Anchor2__Anchor2;
+            <anchor 294 541> mark @Anchor2__Anchor2;
         pos base z
-            <anchor 235 541> mark @Anchor2__Anchor2;
+            <anchor 237 541> mark @Anchor2__Anchor2;
         pos base AE
-            <anchor 660 773> mark @Anchor2__Anchor2;
+            <anchor 620 773> mark @Anchor2__Anchor2;
         pos base [Oslash uni0472 uni04E8]
             <anchor 377 773> mark @Anchor2__Anchor2;
         pos base OE
@@ -2667,7 +2685,7 @@ lookup MarkToBase1 {
         pos base uni0123
             <anchor 257 832> mark @Anchor2__Anchor2;
         pos base dotlessi
-            <anchor 161 541> mark @Anchor2__Anchor2;
+            <anchor 111 541> mark @Anchor2__Anchor2;
         pos base uni0237
             <anchor 165 541> mark @Anchor2__Anchor2;
         pos base [oslash uni0473 uni04E9]
@@ -2675,13 +2693,15 @@ lookup MarkToBase1 {
         pos base oe
             <anchor 483 541> mark @Anchor2__Anchor2;
         pos base thorn
-            <anchor 152 832> mark @Anchor2__Anchor2;
+            <anchor 98 832> mark @Anchor2__Anchor2;
         pos base uni0259
             <anchor 268 541> mark @Anchor2__Anchor2;
         pos base [uni0251 uni043E uni0441]
             <anchor 302 541> mark @Anchor2__Anchor2;
-        pos base [uni0261 glyph01083]
+        pos base uni0261
             <anchor 298 541> mark @Anchor2__Anchor2;
+        pos base glyph01083
+            <anchor 258 541> mark @Anchor2__Anchor2;
         pos base alpha
             <anchor 292 541> mark @Anchor2__Anchor2;
         pos base epsilon
@@ -2690,44 +2710,52 @@ lookup MarkToBase1 {
             <anchor 324 541> mark @Anchor2__Anchor2;
         pos base iota
             <anchor 158 541> mark @Anchor2__Anchor2;
-        pos base [omicron upsilon uni03D9 uni0447 glyph01092]
+        pos base [omicron upsilon uni03D9]
             <anchor 287 541> mark @Anchor2__Anchor2;
+        pos base uni0447
+            <anchor 250 541> mark @Anchor2__Anchor2;
+        pos base glyph01092
+            <anchor 246 541> mark @Anchor2__Anchor2;
         pos base rho
             <anchor 315 541> mark @Anchor2__Anchor2;
         pos base omega
             <anchor 402 541> mark @Anchor2__Anchor2;
-        pos base [uni03DD uni0433]
+        pos base uni03DD
             <anchor 274 541> mark @Anchor2__Anchor2;
+        pos base uni0433
+            <anchor 229 541> mark @Anchor2__Anchor2;
         pos base uni0410
-            <anchor 359 773> mark @Anchor2__Anchor2;
+            <anchor 310 773> mark @Anchor2__Anchor2;
         pos base uni0415
-            <anchor 340 773> mark @Anchor2__Anchor2;
+            <anchor 290 773> mark @Anchor2__Anchor2;
         pos base uni0416
-            <anchor 502 773> mark @Anchor2__Anchor2;
+            <anchor 494 773> mark @Anchor2__Anchor2;
         pos base uni0417
             <anchor 299 773> mark @Anchor2__Anchor2;
-        pos base [uni0418 glyph01073]
-            <anchor 423 773> mark @Anchor2__Anchor2;
+        pos base uni0418
+            <anchor 374 773> mark @Anchor2__Anchor2;
+        pos base glyph01073
+            <anchor 373 773> mark @Anchor2__Anchor2;
         pos base uni041A
-            <anchor 381 773> mark @Anchor2__Anchor2;
+            <anchor 331 773> mark @Anchor2__Anchor2;
         pos base uni0420
-            <anchor 308 773> mark @Anchor2__Anchor2;
+            <anchor 258 773> mark @Anchor2__Anchor2;
         pos base uni0421
             <anchor 421 773> mark @Anchor2__Anchor2;
         pos base uni0423
-            <anchor 385 773> mark @Anchor2__Anchor2;
+            <anchor 347 773> mark @Anchor2__Anchor2;
         pos base uni0426
-            <anchor 409 773> mark @Anchor2__Anchor2;
+            <anchor 359 773> mark @Anchor2__Anchor2;
         pos base uni0427
-            <anchor 366 773> mark @Anchor2__Anchor2;
+            <anchor 322 773> mark @Anchor2__Anchor2;
         pos base uni042A
             <anchor 305 773> mark @Anchor2__Anchor2;
         pos base uni042B
-            <anchor 483 773> mark @Anchor2__Anchor2;
+            <anchor 433 773> mark @Anchor2__Anchor2;
         pos base uni042D
             <anchor 289 773> mark @Anchor2__Anchor2;
         pos base uni042E
-            <anchor 450 773> mark @Anchor2__Anchor2;
+            <anchor 400 773> mark @Anchor2__Anchor2;
         pos base uni042F
             <anchor 378 773> mark @Anchor2__Anchor2;
         pos base uni0404
@@ -2735,121 +2763,125 @@ lookup MarkToBase1 {
         pos base uni0462
             <anchor 319 832> mark @Anchor2__Anchor2;
         pos base uni0474
-            <anchor 408 773> mark @Anchor2__Anchor2;
+            <anchor 366 773> mark @Anchor2__Anchor2;
         pos base uni04AE
-            <anchor 375 773> mark @Anchor2__Anchor2;
+            <anchor 330 773> mark @Anchor2__Anchor2;
         pos base [uni0435 uni0454]
             <anchor 299 541> mark @Anchor2__Anchor2;
         pos base uni0436
-            <anchor 408 541> mark @Anchor2__Anchor2;
+            <anchor 374 541> mark @Anchor2__Anchor2;
         pos base uni0437
             <anchor 239 541> mark @Anchor2__Anchor2;
         pos base uni0438
-            <anchor 343 541> mark @Anchor2__Anchor2;
+            <anchor 299 541> mark @Anchor2__Anchor2;
         pos base uni043A
-            <anchor 316 541> mark @Anchor2__Anchor2;
-        pos base [uni0440 uni0446]
-            <anchor 333 541> mark @Anchor2__Anchor2;
+            <anchor 271 541> mark @Anchor2__Anchor2;
+        pos base uni0440
+            <anchor 275 541> mark @Anchor2__Anchor2;
+        pos base uni0446
+            <anchor 288 541> mark @Anchor2__Anchor2;
         pos base uni0443
-            <anchor 300 541> mark @Anchor2__Anchor2;
+            <anchor 299 541> mark @Anchor2__Anchor2;
         pos base [uni044A glyph01095]
             <anchor 279 541> mark @Anchor2__Anchor2;
         pos base uni044B
-            <anchor 405 541> mark @Anchor2__Anchor2;
+            <anchor 360 541> mark @Anchor2__Anchor2;
         pos base uni044E
-            <anchor 383 541> mark @Anchor2__Anchor2;
+            <anchor 338 541> mark @Anchor2__Anchor2;
         pos base uni044F
             <anchor 311 541> mark @Anchor2__Anchor2;
         pos base uni0456
-            <anchor 156 778> mark @Anchor2__Anchor2;
+            <anchor 106 778> mark @Anchor2__Anchor2;
         pos base uni0463
             <anchor 278 712> mark @Anchor2__Anchor2;
         pos base uni0475
-            <anchor 308 541> mark @Anchor2__Anchor2;
+            <anchor 288 541> mark @Anchor2__Anchor2;
         pos base [uni04AF uni04B1]
-            <anchor 305 541> mark @Anchor2__Anchor2;
+            <anchor 286 541> mark @Anchor2__Anchor2;
         pos base glyph01079
             <anchor 240 541> mark @Anchor2__Anchor2;
         pos base glyph01081
-            <anchor 408 832> mark @Anchor2__Anchor2;
+            <anchor 379 832> mark @Anchor2__Anchor2;
         pos base glyph01082
             <anchor 244 541> mark @Anchor2__Anchor2;
         pos base glyph01085
-            <anchor 316 832> mark @Anchor2__Anchor2;
+            <anchor 267 832> mark @Anchor2__Anchor2;
         pos base glyph01097
-            <anchor 383 832> mark @Anchor2__Anchor2;
+            <anchor 334 832> mark @Anchor2__Anchor2;
         pos base [glyph01112 glyph01159 glyph01375]
-            <anchor 321 630> mark @Anchor2__Anchor2;
+            <anchor 281 630> mark @Anchor2__Anchor2;
         pos base glyph01113
-            <anchor 307 630> mark @Anchor2__Anchor2;
+            <anchor 265 630> mark @Anchor2__Anchor2;
         pos base [glyph01114 glyph01118 glyph01392]
             <anchor 376 630> mark @Anchor2__Anchor2;
-        pos base [glyph01115 glyph01135]
-            <anchor 337 630> mark @Anchor2__Anchor2;
+        pos base glyph01115
+            <anchor 295 630> mark @Anchor2__Anchor2;
+        pos base glyph01135
+            <anchor 299 630> mark @Anchor2__Anchor2;
         pos base [glyph01116 glyph01117 glyph01177 glyph01380]
-            <anchor 330 630> mark @Anchor2__Anchor2;
+            <anchor 288 630> mark @Anchor2__Anchor2;
         pos base glyph01119
-            <anchor 384 630> mark @Anchor2__Anchor2;
+            <anchor 342 630> mark @Anchor2__Anchor2;
         pos base [glyph01120 glyph01413]
-            <anchor 188 630> mark @Anchor2__Anchor2;
+            <anchor 146 630> mark @Anchor2__Anchor2;
         pos base glyph01121
             <anchor 202 630> mark @Anchor2__Anchor2;
         pos base glyph01122
-            <anchor 347 630> mark @Anchor2__Anchor2;
+            <anchor 305 630> mark @Anchor2__Anchor2;
         pos base [glyph01123 glyph01213]
-            <anchor 193 630> mark @Anchor2__Anchor2;
+            <anchor 151 630> mark @Anchor2__Anchor2;
         pos base glyph01124
-            <anchor 438 630> mark @Anchor2__Anchor2;
+            <anchor 395 630> mark @Anchor2__Anchor2;
         pos base glyph01125
-            <anchor 363 630> mark @Anchor2__Anchor2;
+            <anchor 322 630> mark @Anchor2__Anchor2;
         pos base [glyph01126 glyph01128 glyph01246 glyph01252 glyph01389 glyph01424 glyph01447]
             <anchor 352 630> mark @Anchor2__Anchor2;
         pos base [glyph01127 glyph01391]
-            <anchor 309 630> mark @Anchor2__Anchor2;
+            <anchor 267 630> mark @Anchor2__Anchor2;
         pos base glyph01129
-            <anchor 334 630> mark @Anchor2__Anchor2;
+            <anchor 292 630> mark @Anchor2__Anchor2;
         pos base glyph01130
             <anchor 279 630> mark @Anchor2__Anchor2;
         pos base glyph01131
             <anchor 301 630> mark @Anchor2__Anchor2;
         pos base [glyph01132 glyph01280 glyph01289]
-            <anchor 377 630> mark @Anchor2__Anchor2;
-        pos base glyph01133
-            <anchor 354 630> mark @Anchor2__Anchor2;
-        pos base glyph01134
-            <anchor 489 630> mark @Anchor2__Anchor2;
-        pos base [glyph01136 glyph01434 glyph01435]
             <anchor 340 630> mark @Anchor2__Anchor2;
+        pos base glyph01133
+            <anchor 321 630> mark @Anchor2__Anchor2;
+        pos base glyph01134
+            <anchor 451 630> mark @Anchor2__Anchor2;
+        pos base [glyph01136 glyph01434 glyph01435]
+            <anchor 310 630> mark @Anchor2__Anchor2;
         pos base glyph01137
             <anchor 268 630> mark @Anchor2__Anchor2;
         pos base glyph01160
-            <anchor 572 630> mark @Anchor2__Anchor2;
+            <anchor 536 630> mark @Anchor2__Anchor2;
         pos base glyph01253
             <anchor 507 630> mark @Anchor2__Anchor2;
         pos base glyph01315
             <anchor 319 630> mark @Anchor2__Anchor2;
         pos base glyph01381
-            <anchor 447 630> mark @Anchor2__Anchor2;
+            <anchor 420 630> mark @Anchor2__Anchor2;
         pos base glyph01382
             <anchor 272 630> mark @Anchor2__Anchor2;
         pos base [glyph01383 glyph01450]
-            <anchor 390 630> mark @Anchor2__Anchor2;
+            <anchor 348 630> mark @Anchor2__Anchor2;
         pos base glyph01385
-            <anchor 361 630> mark @Anchor2__Anchor2;
+            <anchor 319 630> mark @Anchor2__Anchor2;
         pos base glyph01394
-            <anchor 349 630> mark @Anchor2__Anchor2;
+            <anchor 321 630> mark @Anchor2__Anchor2;
         pos base glyph01397
-            <anchor 378 630> mark @Anchor2__Anchor2;
+            <anchor 336 630> mark @Anchor2__Anchor2;
         pos base glyph01398
-            <anchor 328 630> mark @Anchor2__Anchor2;
+            <anchor 291 630> mark @Anchor2__Anchor2;
         pos base glyph01401
             <anchor 300 630> mark @Anchor2__Anchor2;
         pos base glyph01402
-            <anchor 450 630> mark @Anchor2__Anchor2;
+            <anchor 408 630> mark @Anchor2__Anchor2;
         pos base glyph01404
             <anchor 267 630> mark @Anchor2__Anchor2;
         pos base glyph01405
-            <anchor 408 630> mark @Anchor2__Anchor2;
+            <anchor 365 630> mark @Anchor2__Anchor2;
         pos base glyph01406
             <anchor 362 630> mark @Anchor2__Anchor2;
         pos base glyph01411
@@ -2857,7 +2889,7 @@ lookup MarkToBase1 {
         pos base glyph01423
             <anchor 290 686> mark @Anchor2__Anchor2;
         pos base glyph01425
-            <anchor 359 630> mark @Anchor2__Anchor2;
+            <anchor 325 630> mark @Anchor2__Anchor2;
 
 } MarkToBase1;
 
@@ -2891,61 +2923,79 @@ lookup MarkToBase5 {
     ;
     # Original source: 2 
             pos base A
-            <anchor 331 -22> mark @Anchor6__Anchor6;
+            <anchor 282 -22> mark @Anchor6__Anchor6;
         pos base B
-            <anchor 335 -22> mark @Anchor6__Anchor6;
+            <anchor 285 -22> mark @Anchor6__Anchor6;
         pos base C
             <anchor 394 -22> mark @Anchor6__Anchor6;
         pos base D
-            <anchor 339 -22> mark @Anchor6__Anchor6;
-        pos base [E uni018F]
+            <anchor 289 -22> mark @Anchor6__Anchor6;
+        pos base E
+            <anchor 296 -22> mark @Anchor6__Anchor6;
+        pos base uni018F
             <anchor 346 -22> mark @Anchor6__Anchor6;
         pos base F
-            <anchor 189 -22> mark @Anchor6__Anchor6;
+            <anchor 139 -22> mark @Anchor6__Anchor6;
         pos base G
             <anchor 404 -22> mark @Anchor6__Anchor6;
-        pos base [H thorn]
-            <anchor 406 -22> mark @Anchor6__Anchor6;
-        pos base [I glyph01117 glyph01120 glyph01127]
-            <anchor 188 -22> mark @Anchor6__Anchor6;
+        pos base H
+            <anchor 356 -22> mark @Anchor6__Anchor6;
+        pos base thorn
+            <anchor 352 -22> mark @Anchor6__Anchor6;
+        pos base I
+            <anchor 138 -22> mark @Anchor6__Anchor6;
+        pos base [glyph01117 glyph01120 glyph01127]
+            <anchor 146 -22> mark @Anchor6__Anchor6;
         pos base J
             <anchor 131 -159> mark @Anchor6__Anchor6;
-        pos base [K N]
-            <anchor 385 -22> mark @Anchor6__Anchor6;
-        pos base [L Lcaron]
+        pos base K
             <anchor 328 -22> mark @Anchor6__Anchor6;
+        pos base N
+            <anchor 337 -22> mark @Anchor6__Anchor6;
+        pos base [L Lcaron]
+            <anchor 278 -22> mark @Anchor6__Anchor6;
         pos base M
-            <anchor 448 -22> mark @Anchor6__Anchor6;
+            <anchor 398 -22> mark @Anchor6__Anchor6;
         pos base [O Ohorn]
             <anchor 365 -22> mark @Anchor6__Anchor6;
         pos base P
-            <anchor 190 -22> mark @Anchor6__Anchor6;
+            <anchor 140 -22> mark @Anchor6__Anchor6;
         pos base R
-            <anchor 371 -22> mark @Anchor6__Anchor6;
+            <anchor 321 -22> mark @Anchor6__Anchor6;
         pos base S
             <anchor 258 -22> mark @Anchor6__Anchor6;
         pos base T
             <anchor 306 -22> mark @Anchor6__Anchor6;
-        pos base [U Uhorn ae glyph01119]
+        pos base [U Uhorn]
+            <anchor 343 -22> mark @Anchor6__Anchor6;
+        pos base ae
             <anchor 384 -22> mark @Anchor6__Anchor6;
+        pos base glyph01119
+            <anchor 342 -22> mark @Anchor6__Anchor6;
         pos base V
-            <anchor 361 -22> mark @Anchor6__Anchor6;
+            <anchor 314 -22> mark @Anchor6__Anchor6;
         pos base W
-            <anchor 499 -22> mark @Anchor6__Anchor6;
-        pos base [X glyph01115]
-            <anchor 326 -22> mark @Anchor6__Anchor6;
+            <anchor 449 -22> mark @Anchor6__Anchor6;
+        pos base X
+            <anchor 278 -22> mark @Anchor6__Anchor6;
+        pos base glyph01115
+            <anchor 284 -22> mark @Anchor6__Anchor6;
         pos base Y
-            <anchor 338 -22> mark @Anchor6__Anchor6;
+            <anchor 293 -22> mark @Anchor6__Anchor6;
         pos base Z
-            <anchor 300 -22> mark @Anchor6__Anchor6;
+            <anchor 311 -22> mark @Anchor6__Anchor6;
         pos base a
             <anchor 248 -22> mark @Anchor6__Anchor6;
-        pos base [b n glyph01133]
-            <anchor 334 -22> mark @Anchor6__Anchor6;
+        pos base b
+            <anchor 281 -22> mark @Anchor6__Anchor6;
+        pos base n
+            <anchor 283 -22> mark @Anchor6__Anchor6;
+        pos base glyph01133
+            <anchor 301 -22> mark @Anchor6__Anchor6;
         pos base c
             <anchor 280 -22> mark @Anchor6__Anchor6;
         pos base d
-            <anchor 285 -22> mark @Anchor6__Anchor6;
+            <anchor 289 -22> mark @Anchor6__Anchor6;
         pos base e
             <anchor 279 -22> mark @Anchor6__Anchor6;
         pos base f
@@ -2953,45 +3003,45 @@ lookup MarkToBase5 {
         pos base [g uni0123]
             <anchor 259 -297> mark @Anchor6__Anchor6;
         pos base h
-            <anchor 327 -22> mark @Anchor6__Anchor6;
+            <anchor 279 -22> mark @Anchor6__Anchor6;
         pos base i
-            <anchor 169 -22> mark @Anchor6__Anchor6;
+            <anchor 119 -22> mark @Anchor6__Anchor6;
         pos base j
             <anchor 72 -297> mark @Anchor6__Anchor6;
         pos base k
-            <anchor 323 -22> mark @Anchor6__Anchor6;
+            <anchor 273 -22> mark @Anchor6__Anchor6;
         pos base [l lcaron]
-            <anchor 166 -22> mark @Anchor6__Anchor6;
+            <anchor 118 -22> mark @Anchor6__Anchor6;
         pos base m
-            <anchor 489 -22> mark @Anchor6__Anchor6;
+            <anchor 438 -22> mark @Anchor6__Anchor6;
         pos base [o ohorn]
             <anchor 283 -22> mark @Anchor6__Anchor6;
         pos base p
-            <anchor 181 -302> mark @Anchor6__Anchor6;
+            <anchor 123 -302> mark @Anchor6__Anchor6;
         pos base q
-            <anchor 444 -302> mark @Anchor6__Anchor6;
+            <anchor 448 -302> mark @Anchor6__Anchor6;
         pos base r
-            <anchor 179 -22> mark @Anchor6__Anchor6;
+            <anchor 128 -22> mark @Anchor6__Anchor6;
         pos base s
             <anchor 228 -22> mark @Anchor6__Anchor6;
         pos base [t tcaron]
             <anchor 204 -22> mark @Anchor6__Anchor6;
         pos base [u uhorn]
-            <anchor 329 -22> mark @Anchor6__Anchor6;
+            <anchor 289 -22> mark @Anchor6__Anchor6;
         pos base v
-            <anchor 262 -22> mark @Anchor6__Anchor6;
-        pos base w
-            <anchor 401 -22> mark @Anchor6__Anchor6;
-        pos base x
-            <anchor 245 -22> mark @Anchor6__Anchor6;
-        pos base y
-            <anchor 127 -296> mark @Anchor6__Anchor6;
-        pos base z
             <anchor 243 -22> mark @Anchor6__Anchor6;
+        pos base w
+            <anchor 380 -22> mark @Anchor6__Anchor6;
+        pos base x
+            <anchor 226 -22> mark @Anchor6__Anchor6;
+        pos base y
+            <anchor 126 -296> mark @Anchor6__Anchor6;
+        pos base z
+            <anchor 245 -22> mark @Anchor6__Anchor6;
         pos base dcaron
-            <anchor 276 -22> mark @Anchor6__Anchor6;
+            <anchor 280 -22> mark @Anchor6__Anchor6;
         pos base dotlessi
-            <anchor 161 -22> mark @Anchor6__Anchor6;
+            <anchor 111 -22> mark @Anchor6__Anchor6;
         pos base uni0237
             <anchor 80 -297> mark @Anchor6__Anchor6;
         pos base uni0259
@@ -3008,40 +3058,44 @@ lookup MarkToBase5 {
             <anchor 144 -22> mark @Anchor6__Anchor6;
         pos base omega
             <anchor 399 -22> mark @Anchor6__Anchor6;
-        pos base [glyph01112 glyph01131]
+        pos base glyph01112
+            <anchor 261 -22> mark @Anchor6__Anchor6;
+        pos base glyph01131
             <anchor 301 -22> mark @Anchor6__Anchor6;
         pos base glyph01113
-            <anchor 316 -22> mark @Anchor6__Anchor6;
+            <anchor 274 -22> mark @Anchor6__Anchor6;
         pos base glyph01114
             <anchor 376 -22> mark @Anchor6__Anchor6;
         pos base glyph01116
-            <anchor 333 -22> mark @Anchor6__Anchor6;
+            <anchor 291 -22> mark @Anchor6__Anchor6;
         pos base glyph01118
             <anchor 378 -22> mark @Anchor6__Anchor6;
         pos base glyph01121
             <anchor 135 -133> mark @Anchor6__Anchor6;
         pos base glyph01122
-            <anchor 345 -22> mark @Anchor6__Anchor6;
-        pos base [glyph01123 glyph01213 glyph01315]
+            <anchor 303 -22> mark @Anchor6__Anchor6;
+        pos base [glyph01123 glyph01213]
+            <anchor 279 -22> mark @Anchor6__Anchor6;
+        pos base glyph01315
             <anchor 321 -22> mark @Anchor6__Anchor6;
         pos base glyph01124
-            <anchor 418 -22> mark @Anchor6__Anchor6;
+            <anchor 375 -22> mark @Anchor6__Anchor6;
         pos base glyph01125
-            <anchor 367 -22> mark @Anchor6__Anchor6;
+            <anchor 326 -22> mark @Anchor6__Anchor6;
         pos base [glyph01126 glyph01246]
             <anchor 352 -22> mark @Anchor6__Anchor6;
         pos base glyph01129
-            <anchor 349 -22> mark @Anchor6__Anchor6;
+            <anchor 307 -22> mark @Anchor6__Anchor6;
         pos base glyph01130
             <anchor 241 -22> mark @Anchor6__Anchor6;
         pos base [glyph01132 glyph01289]
-            <anchor 363 -22> mark @Anchor6__Anchor6;
+            <anchor 326 -22> mark @Anchor6__Anchor6;
         pos base glyph01134
-            <anchor 467 -22> mark @Anchor6__Anchor6;
+            <anchor 429 -22> mark @Anchor6__Anchor6;
         pos base glyph01135
-            <anchor 298 -22> mark @Anchor6__Anchor6;
+            <anchor 260 -22> mark @Anchor6__Anchor6;
         pos base glyph01136
-            <anchor 308 -22> mark @Anchor6__Anchor6;
+            <anchor 278 -22> mark @Anchor6__Anchor6;
         pos base glyph01137
             <anchor 278 -22> mark @Anchor6__Anchor6;
 
@@ -3054,15 +3108,15 @@ lookup MarkToBase7 {
             pos base O
             <anchor 560 653> mark @Anchor8__Anchor8;
         pos base U
-            <anchor 619 666> mark @Anchor8__Anchor8;
+            <anchor 578 666> mark @Anchor8__Anchor8;
         pos base o
             <anchor 421 423> mark @Anchor8__Anchor8;
         pos base u
-            <anchor 479 475> mark @Anchor8__Anchor8;
+            <anchor 439 475> mark @Anchor8__Anchor8;
         pos base glyph01126
             <anchor 531 511> mark @Anchor8__Anchor8;
         pos base glyph01132
-            <anchor 581 527> mark @Anchor8__Anchor8;
+            <anchor 544 527> mark @Anchor8__Anchor8;
 
 } MarkToBase7;
 
@@ -3071,35 +3125,35 @@ lookup MarkToBase9 {
     ;
     # Original source: 4 
             pos base A
-            <anchor 579 0> mark @Anchor10__Anchor10;
+            <anchor 530 0> mark @Anchor10__Anchor10;
         pos base E
-            <anchor 483 0> mark @Anchor10__Anchor10;
+            <anchor 433 0> mark @Anchor10__Anchor10;
         pos base I
-            <anchor 215 0> mark @Anchor10__Anchor10;
+            <anchor 165 0> mark @Anchor10__Anchor10;
         pos base O
             <anchor 457 0> mark @Anchor10__Anchor10;
         pos base U
-            <anchor 469 0> mark @Anchor10__Anchor10;
+            <anchor 428 0> mark @Anchor10__Anchor10;
         pos base a
             <anchor 451 0> mark @Anchor10__Anchor10;
         pos base e
             <anchor 349 0> mark @Anchor10__Anchor10;
         pos base i
-            <anchor 205 0> mark @Anchor10__Anchor10;
+            <anchor 155 0> mark @Anchor10__Anchor10;
         pos base o
             <anchor 357 0> mark @Anchor10__Anchor10;
         pos base [u glyph01112]
-            <anchor 518 0> mark @Anchor10__Anchor10;
+            <anchor 478 0> mark @Anchor10__Anchor10;
         pos base dotlessi
-            <anchor 207 0> mark @Anchor10__Anchor10;
+            <anchor 157 0> mark @Anchor10__Anchor10;
         pos base glyph01116
-            <anchor 452 0> mark @Anchor10__Anchor10;
+            <anchor 410 0> mark @Anchor10__Anchor10;
         pos base glyph01120
-            <anchor 213 0> mark @Anchor10__Anchor10;
+            <anchor 171 0> mark @Anchor10__Anchor10;
         pos base glyph01126
             <anchor 428 0> mark @Anchor10__Anchor10;
         pos base glyph01132
-            <anchor 439 0> mark @Anchor10__Anchor10;
+            <anchor 402 0> mark @Anchor10__Anchor10;
 
 } MarkToBase9;
 
@@ -15343,6 +15397,956 @@ feature locl {
         lookup SingleSubstitution7;
 } locl;
 
+lookup FlareKern {
+    lookupflag 0;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [phi theta] -45;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [uni043E uni04E7] -40;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [sigma1] -39;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [uni0473 uni04E9] -37;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [oe] -36;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [uni0435 uni0450 uni0451 uni04D7] -35;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [xi] -32;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [uni0441] -31;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [uni04AB zeta] -30;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [uni0454] -28;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [omicron omicrontonos] -27;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [sigma] -26;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -21;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [alpha alphatonos delta omega omegatonos] -18;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -16;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron uni1E0D uni1E0F] -12;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [q] -11;
+    enum pos [E Egrave Eacute Ecircumflex Edieresis Emacron Ebreve Edotaccent Ecaron uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6] [itilde] 2;
+    enum pos [F] [a aacute acircumflex ae agrave alpha alphatonos amacron aogonek aring chi delta eta etatonos gamma iota iotatonos j kappa mu nu omega omegatonos omicron omicrontonos phi sigma sigma1 theta uni01CE uni0430 uni0432 uni0433 uni0434 uni0435 uni0436 uni0437 uni0438 uni0439 uni043A uni043B uni043C uni043D uni043E uni043F uni0441 uni0442 uni0443 uni0445 uni0446 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni0450 uni0451 uni0453 uni0454 uni0458 uni0459 uni045A uni045C uni045D uni045E uni045F uni0473 uni0491 uni049B uni04A3 uni04AB uni04B3 uni04C2 uni04D1 uni04D7 uni04E3 uni04E7 uni04E9 uni04EF uni04F3 uni1E93 uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EAD upsilon upsilondieresis upsilondieresistonos upsilontonos x xi z zacute zcaron zdotaccent zeta] -60;
+    enum pos [F] [uni1E8F uni1EF5 uni1EF7 uni1EF9 y yacute ycircumflex ydieresis ygrave] -57;
+    enum pos [F] [uni0475] -55;
+    enum pos [F] [abreve uni1EB3 uni1EB7] -54;
+    enum pos [F] [uni1EAF uni1EB1 uni1EB5] -53;
+    enum pos [F] [uni0440] -52;
+    enum pos [F] [uni04AF] -50;
+    enum pos [F] [iacute uni1EC9] -48;
+    enum pos [F] [uni1EAB] -44;
+    enum pos [F] [oe oslash uni0456] -43;
+    enum pos [F] [i iogonek s sacute scaron scedilla scircumflex uni0219 uni1E61 uni1E63 uni1ECB] -41;
+    enum pos [F] [m n nacute ncaron ntilde r racute rcaron uni0146 uni0157 uni01F9 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5D uni1E5F] -39;
+    enum pos [F] [v] -36;
+    enum pos [F] [adieresis] -34;
+    enum pos [F] [dotlessi] -33;
+    enum pos [F] [uni0447 uni04B7] -32;
+    enum pos [F] [eng u uacute ubreve ucircumflex udieresis ugrave uhorn uhungarumlaut umacron uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EEF uni1EF1 uogonek uring utilde w wacute wcircumflex wdieresis wgrave] -31;
+    enum pos [F] [d dcaron q uni1E0D uni1E0F] -29;
+    enum pos [F] [atilde e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek lambda uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -28;
+    enum pos [F] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -26;
+    enum pos [F] [c cacute ccaron ccedilla ccircumflex cdotaccent] -25;
+    enum pos [F] [p] -23;
+    enum pos [F] [jcircumflex] -21;
+    enum pos [F] [uni01D0] -16;
+    enum pos [F] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -14;
+    enum pos [F] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -10;
+    enum pos [F] [icircumflex imacron] -9;
+    enum pos [F] [idieresis] -7;
+    enum pos [F] [g gbreve gcaron gcircumflex gdotaccent uni0123 uni1E21 uni1EA7] -4;
+    enum pos [F] [uni0457] 1;
+    enum pos [F] [itilde] 12;
+    enum pos [K uni0136] [omicron omicrontonos phi sigma sigma1 theta uni0435 uni043E uni0441 uni0450 uni0451 uni0454 uni0473 uni04AB uni04D7 uni04E7 uni04E9 xi zeta] -45;
+    enum pos [K uni0136] [alpha alphatonos delta] -42;
+    enum pos [K uni0136] [omega omegatonos] -41;
+    enum pos [K uni0136] [oe] -38;
+    enum pos [K uni0136] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -30;
+    enum pos [K uni0136] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -22;
+    enum pos [K uni0136] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -18;
+    enum pos [K uni0136] [c cacute ccaron ccedilla ccircumflex cdotaccent] -15;
+    enum pos [K uni0136] [d dcaron q uni1E0D uni1E0F] -14;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [Gamma T Tau Tcaron theta uni0162 uni021A uni0403 uni0413 uni0422 uni0490 uni1E6C uni1E6E] -40;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [phi] -35;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [oe] -33;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [uni043E uni04E7] -28;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [sigma1] -27;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [uni0473 uni04E9] -25;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -24;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [uni0435 uni0450 uni0451 uni04D7] -23;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [xi] -20;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [uni0441] -19;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [Upsilon Upsilondieresis Upsilontonos V Y Yacute Ycircumflex Ydieresis Ygrave o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni040E uni0423 uni0474 uni04AB uni04AE uni04EE uni04F2 uni1E8E uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 uni1EF4 uni1EF6 uni1EF8 zeta] -18;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [uni0454] -16;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [omicron omicrontonos] -15;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [sigma] -14;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -13;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron uni1E0D uni1E0F] -9;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [q] -8;
+    enum pos [L Lacute uni013B uni1E36 uni1E38 uni1E3A] [alpha alphatonos delta omega omegatonos] -6;
+    enum pos [R Racute uni0156 Rcaron uni1E5A uni1E5E] [oe omicron omicrontonos phi sigma sigma1 theta uni0435 uni043E uni0441 uni0450 uni0451 uni0454 uni0473 uni04AB uni04D7 uni04E7 uni04E9 xi zeta] -45;
+    enum pos [R Racute uni0156 Rcaron uni1E5A uni1E5E] [delta] -44;
+    enum pos [R Racute uni0156 Rcaron uni1E5A uni1E5E] [alpha alphatonos omega omegatonos] -43;
+    enum pos [R Racute uni0156 Rcaron uni1E5A uni1E5E] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -31;
+    enum pos [R Racute uni0156 Rcaron uni1E5A uni1E5E] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -27;
+    enum pos [R Racute uni0156 Rcaron uni1E5A uni1E5E] [c cacute ccaron ccedilla ccircumflex cdotaccent] -23;
+    enum pos [R Racute uni0156 Rcaron uni1E5A uni1E5E] [d dcaron q uni1E0D uni1E0F] -22;
+    enum pos [R Racute uni0156 Rcaron uni1E5A uni1E5E] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -15;
+    enum pos [R Racute uni0156 Rcaron uni1E5A uni1E5E] [Gamma T Tau Tcaron uni0162 uni021A uni0403 uni0413 uni0422 uni0490 uni1E6C uni1E6E] -12;
+    enum pos [R Racute uni0156 Rcaron uni1E5A uni1E5E] [Upsilon Upsilondieresis Upsilontonos Y Yacute Ycircumflex Ydieresis Ygrave uni040E uni0423 uni04AE uni04EE uni04F2 uni1E8E uni1EF4 uni1EF6 uni1EF8] -10;
+    enum pos [R Racute uni0156 Rcaron uni1E5A uni1E5E] [V uni0474] -8;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [alpha alphatonos iota iotatonos mu omega omegatonos omicron omicrontonos phi sigma sigma1 uni0430 uni0432 uni0433 uni0435 uni0437 uni0438 uni043A uni043C uni043D uni043E uni043F uni0440 uni0441 uni0443 uni0446 uni0447 uni0448 uni0449 uni044B uni044C uni044D uni044E uni0450 uni0453 uni0454 uni045A uni045C uni045D uni045F uni0473 uni0491 uni049B uni04A3 uni04AB uni04B7 uni04E3 uni04E9 uni04EF uni04F3] -135;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [u uacute uhorn uhungarumlaut uni1EE5 uni1EE7 uni1EE9 uni1EED uni1EF1 uogonek] -129;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni04E7] -125;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni0439 uni045E uni04D7 uring] -124;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni044A uni0451] -122;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni0442] -119;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [m n nacute r racute uni0146 uni0157 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5F] -116;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [ae] -115;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni0475 uni04AF] -114;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni043B uni0459] -113;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [ncaron] -112;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [upsilon upsilontonos] -111;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [dotlessi g gdotaccent uni0123 uni01D4 uni0434 upsilondieresis] -110;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [eng eta etatonos kappa] -109;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni01F9 uni1E8F uni1EF5 uni1EF7 y yacute ycircumflex ygrave] -108;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [p s sacute scedilla ugrave uni0219 uni1E61 uni1E63 uni1EEB] -106;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni0445 uni04B3] -105;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [ucircumflex umacron upsilondieresistonos] -103;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [chi uni044F] -98;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [a aacute aogonek uni1EA1 uni1EA3] -96;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [gamma nu uni0436 uni04C2 ydieresis] -95;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [delta] -91;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [oe uni04D1] -90;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [oslash uni1EF9] -89;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [v] -87;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [w wacute wcircumflex wdieresis wgrave] -86;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [gcaron ubreve] -85;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [aring uni0458] -83;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [theta] -81;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [zeta] -79;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [gcircumflex uni1E21 uni1EA5 uni1EA9] -78;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [j uni1E93 z zacute zdotaccent] -76;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [d dcaron q uni1E0D uni1E0F] -75;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [x] -74;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [e eacute ecaron edotaccent eogonek o oacute ograve ohorn ohungarumlaut uni01D2 uni1EB9 uni1EBB uni1EBF uni1EC3 uni1ECD uni1ECF uni1ED1 uni1ED5 uni1EDB uni1EDD uni1EDF uni1EE3] -72;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [ocircumflex omacron uni1ED9] -71;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [c cacute ccaron ccedilla ccircumflex cdotaccent] -70;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [egrave uni01CE zcaron] -69;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [ecircumflex emacron uni01DA uni1EC7] -68;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni01D6 uni01D8 uni01DC] -67;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [udieresis] -65;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [agrave] -63;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [acircumflex amacron uni1EAD] -62;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [ntilde] -61;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [gbreve] -60;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni1EEF utilde] -59;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [iacute] -58;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [scaron xi] -55;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [obreve] -53;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [ebreve] -50;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [rcaron scircumflex] -48;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [abreve uni1EB3 uni1EB7 uni1EC9] -44;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni1EAF uni1EB1 uni1EB5 uni1ED7] -43;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni1E5D] -41;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni1EC5] -40;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni1EAB] -34;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [odieresis] -33;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni0456] -32;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [b edieresis h hcircumflex i iogonek k l lacute lcaron uni0137 uni013C uni1E25 uni1E2B uni1E37 uni1E39 uni1E3B uni1ECB] -30;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [otilde uni1EE1] -27;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [germandbls] -25;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde adieresis uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6 uni1EBD] -24;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [J Jcircumflex] -20;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [atilde] -18;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [lambda] -17;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [jcircumflex] -15;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -14;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni01D0] -12;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [thorn] -6;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [icircumflex imacron] -5;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [iotadieresistonos] 4;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [uni0457] 12;
+    enum pos [T Tcaron uni021A uni1E6C uni1E6E] [itilde] 16;
+    enum pos [V] [ae alpha alphatonos chi delta eta etatonos gamma iacute iota iotatonos j kappa mu nu omega omegatonos omicron omicrontonos phi sigma sigma1 theta uni0430 uni0432 uni0433 uni0434 uni0435 uni0436 uni0437 uni0438 uni0439 uni043A uni043B uni043C uni043D uni043E uni043F uni0440 uni0441 uni0442 uni0443 uni0445 uni0446 uni0447 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni0450 uni0451 uni0453 uni0454 uni0458 uni0459 uni045A uni045C uni045D uni045E uni045F uni0473 uni0475 uni0491 uni049B uni04A3 uni04AB uni04AF uni04B3 uni04B7 uni04C2 uni04D1 uni04D7 uni04E3 uni04E7 uni04E9 uni04EF uni04F3 uni1E93 upsilon upsilondieresis upsilondieresistonos upsilontonos z zacute zdotaccent zeta] -45;
+    enum pos [V] [a aacute aogonek uni1EA1 uni1EA3] -44;
+    enum pos [V] [xi] -42;
+    enum pos [V] [aring] -39;
+    enum pos [V] [uni0456 uni1EA5 uni1EA9] -32;
+    enum pos [V] [uni1E8F uni1EF5 uni1EF7 uni1EF9 y yacute ycircumflex ydieresis ygrave] -31;
+    enum pos [V] [acircumflex uni1EAD] -30;
+    enum pos [V] [m n nacute ncaron ntilde oslash r racute uni0146 uni0157 uni01F9 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5F] -27;
+    enum pos [V] [oe] -26;
+    enum pos [V] [amacron] -24;
+    enum pos [V] [zcaron] -23;
+    enum pos [V] [dotlessi s sacute scedilla uni0219 uni1E61 uni1E63 v] -22;
+    enum pos [V] [eng uhorn uni1EE9 uni1EEB uni1EED uni1EEF uni1EF1] -20;
+    enum pos [V] [u uacute ubreve ucircumflex udieresis ugrave uhungarumlaut umacron uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni1EE5 uni1EE7 uogonek uring utilde] -19;
+    enum pos [V] [atilde] -18;
+    enum pos [V] [w wacute wcircumflex wdieresis wgrave] -17;
+    enum pos [V] [scircumflex uni1E5D] -16;
+    enum pos [V] [p] -15;
+    enum pos [V] [uni1EC9] -12;
+    enum pos [V] [d dcaron e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek g gcaron gcircumflex gdotaccent q uni0123 uni01CE uni1E0D uni1E0F uni1E21 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC3 uni1EC7] -11;
+    enum pos [V] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -10;
+    enum pos [V] [c cacute ccaron ccedilla ccircumflex cdotaccent lambda] -9;
+    enum pos [V] [uni1EC5] -8;
+    enum pos [V] [i iogonek uni1ECB] -7;
+    enum pos [V] [x] -6;
+    enum pos [V] [agrave jcircumflex] -5;
+    enum pos [V] [igrave] 5;
+    enum pos [V] [uni0457] 6;
+    enum pos [V] [itilde] 9;
+    enum pos [V] [uni1EA7] 18;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [ae alpha alphatonos chi delta eta etatonos gamma iacute iota iotatonos j kappa mu nu omega omegatonos omicron omicrontonos phi sigma sigma1 theta uni0430 uni0432 uni0433 uni0434 uni0435 uni0436 uni0437 uni0438 uni0439 uni043A uni043B uni043C uni043D uni043E uni043F uni0440 uni0441 uni0442 uni0443 uni0445 uni0446 uni0447 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni0450 uni0451 uni0453 uni0454 uni0458 uni0459 uni045A uni045C uni045D uni045E uni045F uni0473 uni0475 uni0491 uni049B uni04A3 uni04AB uni04AF uni04B3 uni04B7 uni04C2 uni04D1 uni04D7 uni04E3 uni04E7 uni04E9 uni04EF uni04F3 upsilon upsilondieresis upsilondieresistonos upsilontonos zeta] -45;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [xi] -42;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [uni1E8F uni1EF5 uni1EF7 uni1EF9 y yacute ycircumflex ydieresis ygrave] -36;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [uni1E93 z zacute zdotaccent] -35;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [a aacute amacron aogonek aring uni1EA1 uni1EA3 uni1EA5 uni1EA9] -34;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [acircumflex uni1EAD] -33;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [s sacute scedilla uni0219 uni1E61 uni1E63] -32;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [uni0456] -31;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [scircumflex] -30;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [uni1EC9] -24;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [zcaron] -23;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [uni01CE] -21;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [atilde] -19;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [i iogonek scaron uni1ECB] -18;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [oslash] -17;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [oe] -16;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [agrave v] -15;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [x] -12;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [m n nacute ncaron ntilde r racute uni0146 uni0157 uni01F9 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5D uni1E5F] -11;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [w wacute wcircumflex wdieresis wgrave] -10;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [lambda] -8;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [dotlessi rcaron] -6;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [eng] -4;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [uni0457] 7;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [uni1EA7] 8;
+    enum pos [W Wcircumflex Wgrave Wacute Wdieresis] [igrave itilde] 21;
+    enum pos [X] [alpha alphatonos delta omega omegatonos omicron omicrontonos phi sigma sigma1 theta uni0435 uni043E uni0441 uni0450 uni0451 uni0454 uni0473 uni04AB uni04D7 uni04E7 uni04E9 xi zeta] -45;
+    enum pos [X] [oe] -29;
+    enum pos [X] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -13;
+    enum pos [X] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -10;
+    enum pos [X] [d dcaron q uni1E0D uni1E0F] -8;
+    enum pos [X] [c cacute ccaron ccedilla ccircumflex cdotaccent] -7;
+    enum pos [X] [ae uni0430 uni04D1] -6;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [a aacute acircumflex ae alpha alphatonos aogonek chi delta dotlessi eng eta etatonos gamma iacute iota iotatonos j kappa m mu n nacute ncaron nu omega omegatonos omicron omicrontonos phi r racute s sacute scedilla sigma sigma1 theta uni0146 uni0157 uni01F9 uni0219 uni0430 uni0432 uni0433 uni0434 uni0435 uni0436 uni0437 uni0438 uni0439 uni043A uni043B uni043C uni043D uni043E uni043F uni0440 uni0441 uni0442 uni0443 uni0445 uni0446 uni0447 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni0450 uni0451 uni0453 uni0454 uni0458 uni0459 uni045A uni045C uni045D uni045E uni045F uni0473 uni0475 uni0491 uni049B uni04A3 uni04AB uni04AF uni04B3 uni04B7 uni04C2 uni04D1 uni04D7 uni04E3 uni04E7 uni04E9 uni04EF uni04F3 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5F uni1E61 uni1E63 uni1E8F uni1E93 uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EAD uni1EF5 uni1EF7 uni1EF9 upsilon upsilondieresis upsilondieresistonos upsilontonos x y yacute ycircumflex ygrave z zacute zdotaccent zeta] -45;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [xi] -42;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [oe ydieresis] -40;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [aring oslash] -39;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [ntilde scircumflex] -38;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [u uacute ucircumflex uhorn uhungarumlaut umacron uni1EE5 uni1EE7 uni1EE9 uni1EED uni1EF1 uogonek uring] -37;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [uni01D4] -33;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [uni0456] -32;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [p] -31;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [v] -30;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [w wacute wcircumflex wdieresis wgrave] -29;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [g gcircumflex gdotaccent ugrave uni0123 uni1E21 uni1EEB] -28;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [amacron egrave] -27;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [d dcaron e eacute ecircumflex edotaccent emacron eogonek q uni1E0D uni1E0F uni1EB9 uni1EBB uni1EBF uni1EC3 uni1EC7] -24;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [ecaron o oacute ocircumflex ohorn ohungarumlaut omacron uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED5 uni1ED9 uni1EDB uni1EDF uni1EE3] -23;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [c cacute ccaron ccedilla ccircumflex cdotaccent] -22;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [jcircumflex uni01D6 uni01D8 uni01DA uni01DC] -20;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [ograve uni1EDD] -19;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [gcaron uni1EEF utilde] -13;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [uni01CE] -12;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [uni1EC9] -11;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -10;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [lambda uni1E5D] -9;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [atilde] -8;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [ubreve] -7;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [i iogonek otilde uni1ECB uni1EE1] -6;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [agrave scaron] -5;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [odieresis] -4;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [itilde] 1;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [uni1ED3] 4;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [uni0457] 5;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [uni1EC1] 7;
+    enum pos [Y Yacute Ycircumflex Ydieresis uni1E8E Ygrave uni1EF4 uni1EF6] [uni1EA7] 18;
+    enum pos [f] [omega omegatonos omicron omicrontonos phi sigma sigma1 uni0435 uni043E uni0441 uni0450 uni0451 uni0473 uni04AB uni04E7 uni04E9] -45;
+    enum pos [f] [uni0454] -44;
+    enum pos [f] [alpha alphatonos] -42;
+    enum pos [f] [uni04D7] -36;
+    enum pos [f] [oslash] -31;
+    enum pos [f] [delta] -29;
+    enum pos [f] [oe] -28;
+    enum pos [f] [e eacute ecircumflex edotaccent emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC3 uni1EC7] -20;
+    enum pos [f] [c cacute ccedilla ccircumflex cdotaccent] -19;
+    enum pos [f] [o oacute ocircumflex ohorn ohungarumlaut omacron otilde uni1ECD uni1ECF uni1ED1 uni1ED5 uni1ED9 uni1EDB uni1EDF uni1EE1 uni1EE3] -16;
+    enum pos [f] [odieresis] -12;
+    enum pos [f] [d dcaron ograve q uni1E0D uni1E0F uni1EDD] -11;
+    enum pos [f] [edieresis] -9;
+    enum pos [f] [egrave] -8;
+    enum pos [f] [ccaron uni01D2] -5;
+    enum pos [f] [idieresis] 1;
+    enum pos [f] [uni1EAB] 9;
+    enum pos [f] [uni0456 zeta] 13;
+    enum pos [f] [uni1EB5] 17;
+    enum pos [f] [rcaron] 19;
+    enum pos [f] [uni045B] 20;
+    enum pos [f] [napostrophe] 23;
+    enum pos [f] [uni04BB] 25;
+    enum pos [f] [lslash] 26;
+    enum pos [f] [h hcircumflex l lacute uni013C uni1E25 uni1E2B uni1E37 uni1E39 uni1E3B] 27;
+    enum pos [f] [b lcaron uni04CF] 28;
+    enum pos [f] [k uni0137] 29;
+    enum pos [f] [hbar itilde] 31;
+    enum pos [f] [igrave] 34;
+    enum pos [f] [ldot] 36;
+    enum pos [f] [xi] 37;
+    enum pos [f] [iotadieresis lambda] 48;
+    enum pos [f] [thorn] 51;
+    enum pos [f] [iotadieresistonos] 59;
+    enum pos [f] [uni01D0] 63;
+    enum pos [f] [uni1ED3] 68;
+    enum pos [f] [uni1EC1] 71;
+    enum pos [f] [uni0457] 74;
+    enum pos [f] [uni1E97] 89;
+    enum pos [f] [uni1EA7] 91;
+    enum pos [k uni0137] [alpha alphatonos delta omega omegatonos omicron omicrontonos phi sigma sigma1 uni0435 uni043E uni0441 uni0450 uni0451 uni0454 uni0473 uni04AB uni04D7 uni04E7 uni04E9 xi zeta] -45;
+    enum pos [k uni0137] [oe] -43;
+    enum pos [k uni0137] [theta] -41;
+    enum pos [k uni0137] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -28;
+    enum pos [k uni0137] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -23;
+    enum pos [k uni0137] [c cacute ccaron ccedilla ccircumflex cdotaccent] -20;
+    enum pos [k uni0137] [d dcaron uni1E0D uni1E0F] -19;
+    enum pos [k uni0137] [q] -18;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [delta omega omegatonos phi sigma uni0435 uni0450 uni0451 uni04D7 zeta] -45;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [uni0441] -44;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [uni04AB] -43;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [uni043E uni04E7] -42;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [sigma1] -41;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [omicron omicrontonos] -40;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [uni0473 uni04E9] -39;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [uni0454] -34;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [alpha alphatonos] -33;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [oslash] -27;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [oe] -25;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [xi] -17;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -14;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [c cacute ccaron ccedilla ccircumflex cdotaccent] -13;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -11;
+    enum pos [r racute uni0157 uni1E5B uni1E5D uni1E5F] [d dcaron q uni1E0D uni1E0F] -9;
+    enum pos [x] [omicron omicrontonos phi sigma sigma1 uni0435 uni043E uni0441 uni0450 uni0451 uni0454 uni0473 uni04AB uni04D7 uni04E7 uni04E9 zeta] -45;
+    enum pos [x] [alpha alphatonos omega omegatonos] -44;
+    enum pos [x] [delta] -43;
+    enum pos [x] [oe] -36;
+    enum pos [x] [xi] -21;
+    enum pos [x] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -20;
+    enum pos [x] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -16;
+    enum pos [x] [d dcaron q uni1E0D uni1E0F] -14;
+    enum pos [x] [c cacute ccaron ccedilla ccircumflex cdotaccent] -13;
+    enum pos [Eogonek] [phi theta] -45;
+    enum pos [Eogonek] [uni043E uni04E7] -40;
+    enum pos [Eogonek] [sigma1] -39;
+    enum pos [Eogonek] [uni0473 uni04E9] -37;
+    enum pos [Eogonek] [oe] -36;
+    enum pos [Eogonek] [uni0435 uni0450 uni0451 uni04D7] -35;
+    enum pos [Eogonek] [xi] -32;
+    enum pos [Eogonek] [uni0441] -31;
+    enum pos [Eogonek] [uni04AB zeta] -30;
+    enum pos [Eogonek] [uni0454] -28;
+    enum pos [Eogonek] [omicron omicrontonos] -27;
+    enum pos [Eogonek] [sigma] -26;
+    enum pos [Eogonek] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -21;
+    enum pos [Eogonek] [alpha alphatonos delta omega omegatonos] -18;
+    enum pos [Eogonek] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -16;
+    enum pos [Eogonek] [c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron uni1E0D uni1E0F] -12;
+    enum pos [Eogonek] [q] -11;
+    enum pos [Eogonek] [itilde] 2;
+    enum pos [Eogonek] [j jcircumflex] 6;
+    enum pos [Lcaron] [Gamma Tau theta uni0403 uni0413 uni0422 uni0490] -40;
+    enum pos [Lcaron] [phi] -35;
+    enum pos [Lcaron] [oe] -33;
+    enum pos [Lcaron] [uni043E uni04E7] -28;
+    enum pos [Lcaron] [T Tcaron sigma1 uni0162 uni021A uni1E6C uni1E6E] -27;
+    enum pos [Lcaron] [uni0473 uni04E9] -25;
+    enum pos [Lcaron] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -24;
+    enum pos [Lcaron] [uni0435 uni0450 uni0451 uni04D7] -23;
+    enum pos [Lcaron] [xi] -20;
+    enum pos [Lcaron] [uni0441] -19;
+    enum pos [Lcaron] [Upsilon Upsilondieresis Upsilontonos o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni040E uni0423 uni0474 uni04AB uni04AE uni04EE uni04F2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 zeta] -18;
+    enum pos [Lcaron] [uni0454] -16;
+    enum pos [Lcaron] [omicron omicrontonos] -15;
+    enum pos [Lcaron] [sigma] -14;
+    enum pos [Lcaron] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -13;
+    enum pos [Lcaron] [c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron uni1E0D uni1E0F] -9;
+    enum pos [Lcaron] [q] -8;
+    enum pos [Lcaron] [V Y Yacute Ycircumflex Ydieresis Ygrave alpha alphatonos delta omega omegatonos uni1E8E uni1EF4 uni1EF6 uni1EF8] -6;
+    enum pos [rcaron] [delta omega omegatonos phi sigma uni0435 uni0450 uni0451 uni04D7 zeta] -45;
+    enum pos [rcaron] [uni0441] -44;
+    enum pos [rcaron] [uni04AB] -43;
+    enum pos [rcaron] [uni043E uni04E7] -42;
+    enum pos [rcaron] [sigma1] -41;
+    enum pos [rcaron] [omicron omicrontonos] -40;
+    enum pos [rcaron] [uni0473 uni04E9] -39;
+    enum pos [rcaron] [uni0454] -34;
+    enum pos [rcaron] [alpha alphatonos] -33;
+    enum pos [rcaron] [oslash] -27;
+    enum pos [rcaron] [oe] -25;
+    enum pos [rcaron] [xi] -17;
+    enum pos [rcaron] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -14;
+    enum pos [rcaron] [c cacute ccaron ccedilla ccircumflex cdotaccent] -13;
+    enum pos [rcaron] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -11;
+    enum pos [rcaron] [d dcaron q uni1E0D uni1E0F] -9;
+    enum pos [rcaron] [igrave] 3;
+    enum pos [rcaron] [uni01D0] 13;
+    enum pos [uni0162] [omicron omicrontonos phi sigma sigma1 uni0435 uni043E uni0441 uni0443 uni0447 uni0450 uni0454 uni0473 uni04AB uni04B7 uni04E9 uni04EF uni04F3] -135;
+    enum pos [uni0162] [alpha alphatonos] -134;
+    enum pos [uni0162] [omega omegatonos] -132;
+    enum pos [uni0162] [uni04E7] -125;
+    enum pos [uni0162] [uni045E uni04D7] -124;
+    enum pos [uni0162] [uni044A uni0451] -122;
+    enum pos [uni0162] [uni0442] -119;
+    enum pos [uni0162] [uni0475 uni04AF] -114;
+    enum pos [uni0162] [upsilon upsilontonos] -111;
+    enum pos [uni0162] [upsilondieresis] -110;
+    enum pos [uni0162] [iota iotatonos uni1E8F uni1EF5 uni1EF7 y yacute ycircumflex ygrave] -108;
+    enum pos [uni0162] [upsilondieresistonos] -103;
+    enum pos [uni0162] [uni0491] -99;
+    enum pos [uni0162] [chi] -98;
+    enum pos [uni0162] [gamma nu ydieresis] -95;
+    enum pos [uni0162] [delta] -91;
+    enum pos [uni0162] [uni1EF9] -89;
+    enum pos [uni0162] [v] -87;
+    enum pos [uni0162] [mu w wacute wcircumflex wdieresis wgrave] -86;
+    enum pos [uni0162] [eta etatonos kappa oe uni0430 uni04D1] -84;
+    enum pos [uni0162] [uni0458] -83;
+    enum pos [uni0162] [theta] -81;
+    enum pos [uni0162] [zeta] -79;
+    enum pos [uni0162] [j] -76;
+    enum pos [uni0162] [uni044D] -74;
+    enum pos [uni0162] [o oacute ocircumflex ograve ohorn ohungarumlaut omacron uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED5 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE3] -71;
+    enum pos [uni0162] [e eacute ecaron ecircumflex edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBF uni1EC3 uni1EC7] -67;
+    enum pos [uni0162] [u uacute ubreve ucircumflex udieresis ugrave uhorn uhungarumlaut umacron uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EF1 uogonek uring] -63;
+    enum pos [uni0162] [c cacute ccaron ccedilla ccircumflex cdotaccent] -62;
+    enum pos [uni0162] [uni1EEF utilde] -59;
+    enum pos [uni0162] [d dcaron q uni1E0D uni1E0F] -57;
+    enum pos [uni0162] [xi] -55;
+    enum pos [uni0162] [uni043C uni0449 uni045A] -54;
+    enum pos [uni0162] [obreve uni0432 uni0433 uni0438 uni0439 uni043A uni043D uni043F uni0440 uni0446 uni0448 uni044B uni044C uni044E uni0453 uni045C uni045D uni045F uni049B uni04A3 uni04E3] -53;
+    enum pos [uni0162] [ebreve] -50;
+    enum pos [uni0162] [uni1ED7] -43;
+    enum pos [uni0162] [uni0437] -41;
+    enum pos [uni0162] [uni1EC5] -40;
+    enum pos [uni0162] [ae] -39;
+    enum pos [uni0162] [iacute uni1EC9] -38;
+    enum pos [uni0162] [odieresis] -33;
+    enum pos [uni0162] [uni0456] -32;
+    enum pos [uni0162] [b edieresis h hcircumflex i iogonek k l lacute lcaron uni0137 uni013C uni1E25 uni1E2B uni1E37 uni1E39 uni1E3B uni1ECB] -30;
+    enum pos [uni0162] [otilde uni1EE1] -27;
+    enum pos [uni0162] [germandbls] -25;
+    enum pos [uni0162] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6 uni1EBD] -24;
+    enum pos [uni0162] [J Jcircumflex a aacute abreve acircumflex adieresis agrave amacron aogonek aring uni01CE uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EAB uni1EAD uni1EAF uni1EB1 uni1EB3 uni1EB5 uni1EB7] -20;
+    enum pos [uni0162] [atilde] -18;
+    enum pos [uni0162] [m n nacute ncaron ntilde r racute rcaron uni0146 uni0157 uni01F9 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5D uni1E5F] -17;
+    enum pos [uni0162] [g gbreve gcaron gcircumflex gdotaccent jcircumflex uni0123 uni1E21] -15;
+    enum pos [uni0162] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni043B uni0459 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -14;
+    enum pos [uni0162] [uni01D0] -12;
+    enum pos [uni0162] [dotlessi lambda] -11;
+    enum pos [uni0162] [uni0434] -10;
+    enum pos [uni0162] [eng] -9;
+    enum pos [uni0162] [p] -7;
+    enum pos [uni0162] [thorn uni0445 uni04B3] -6;
+    enum pos [uni0162] [icircumflex imacron] -5;
+    enum pos [uni0162] [iotadieresistonos] 4;
+    enum pos [uni0162] [uni0457] 12;
+    enum pos [uni0162] [itilde] 16;
+    enum pos [Upsilontonos] [a aacute abreve acircumflex adieresis ae agrave amacron aogonek aring atilde c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron delta dotlessi e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek eta etatonos g gamma gbreve gcaron gcircumflex gdotaccent i iacute iogonek iota iotatonos j jcircumflex kappa m mu n nacute ncaron ntilde nu o oacute obreve ocircumflex odieresis oe ograve ohorn ohungarumlaut omacron omega omegatonos omicron omicrontonos oslash otilde p phi q r racute rcaron s sacute scaron scedilla scircumflex sigma sigma1 theta u uacute ubreve ucircumflex udieresis ugrave uhorn uhungarumlaut umacron uni0123 uni0146 uni0157 uni01CE uni01D2 uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni01F9 uni0219 uni0430 uni0432 uni0433 uni0434 uni0435 uni0436 uni0437 uni0438 uni0439 uni043A uni043B uni043C uni043D uni043E uni043F uni0440 uni0441 uni0442 uni0443 uni0445 uni0446 uni0447 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni0450 uni0451 uni0453 uni0454 uni0458 uni0459 uni045A uni045C uni045D uni045E uni045F uni0473 uni0475 uni0491 uni049B uni04A3 uni04AB uni04AF uni04B3 uni04B7 uni04C2 uni04D1 uni04D7 uni04E3 uni04E7 uni04E9 uni04EF uni04F3 uni1E0D uni1E0F uni1E21 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5D uni1E5F uni1E61 uni1E63 uni1E8F uni1E93 uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EAB uni1EAD uni1EAF uni1EB1 uni1EB3 uni1EB5 uni1EB7 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1EC9 uni1ECB uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EEF uni1EF1 uni1EF5 uni1EF7 uni1EF9 uogonek upsilon upsilontonos uring utilde v w wacute wcircumflex wdieresis wgrave x xi y yacute ycircumflex ydieresis ygrave z zacute zcaron zdotaccent zeta] -45;
+    enum pos [Upsilontonos] [alpha alphatonos] -44;
+    enum pos [Upsilontonos] [chi uni0456] -42;
+    enum pos [Upsilontonos] [upsilondieresis] -40;
+    enum pos [Upsilontonos] [iotadieresis uni1EA7] -36;
+    enum pos [Upsilontonos] [upsilondieresistonos] -35;
+    enum pos [Upsilontonos] [lambda] -26;
+    enum pos [Upsilontonos] [iotadieresistonos] -20;
+    enum pos [Upsilontonos] [icircumflex] -15;
+    enum pos [Upsilontonos] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -10;
+    enum pos [Upsilontonos] [itilde] 6;
+    enum pos [Gamma] [a aacute ae alpha alphatonos aogonek aring c cacute ccaron ccedilla ccircumflex cdotaccent chi d dcaron dotlessi e eacute ebreve ecaron ecircumflex edotaccent egrave emacron eng eogonek eta etatonos g gamma gcaron gcircumflex gdotaccent iota kappa m mu n nacute ncaron nu o oacute obreve ocircumflex oe ograve ohorn ohungarumlaut omacron omega omegatonos omicron omicrontonos oslash p phi q r racute s sacute scedilla sigma sigma1 u uacute ucircumflex ugrave uhorn uhungarumlaut umacron uni0123 uni0146 uni0157 uni01D2 uni01D4 uni01F9 uni0219 uni0430 uni0432 uni0433 uni0434 uni0435 uni0436 uni0437 uni0438 uni0439 uni043A uni043B uni043C uni043D uni043E uni043F uni0440 uni0441 uni0442 uni0443 uni0445 uni0446 uni0447 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni0450 uni0451 uni0453 uni0454 uni0459 uni045A uni045C uni045D uni045E uni045F uni0473 uni0475 uni0491 uni049B uni04A3 uni04AB uni04AF uni04B3 uni04B7 uni04C2 uni04D7 uni04E3 uni04E7 uni04E9 uni04EF uni04F3 uni1E0D uni1E0F uni1E21 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5F uni1E61 uni1E63 uni1E8F uni1E93 uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EB9 uni1EBB uni1EBF uni1EC3 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED5 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE3 uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EF1 uni1EF5 uni1EF7 uogonek upsilon upsilontonos uring v w wacute wcircumflex wdieresis wgrave x y yacute ycircumflex ygrave z zacute zdotaccent] -135;
+    enum pos [Gamma] [ydieresis] -134;
+    enum pos [Gamma] [uni1ED7] -133;
+    enum pos [Gamma] [uni01CE] -131;
+    enum pos [Gamma] [uni1EC5] -130;
+    enum pos [Gamma] [scaron uni1EF9] -128;
+    enum pos [Gamma] [ubreve] -127;
+    enum pos [Gamma] [gbreve] -126;
+    enum pos [Gamma] [agrave] -125;
+    enum pos [Gamma] [acircumflex amacron uni1EAD] -124;
+    enum pos [Gamma] [odieresis] -123;
+    enum pos [Gamma] [scircumflex zcaron] -121;
+    enum pos [Gamma] [edieresis] -120;
+    enum pos [Gamma] [iotatonos] -119;
+    enum pos [Gamma] [otilde uni1EE1] -117;
+    enum pos [Gamma] [uni1EBD] -114;
+    enum pos [Gamma] [ntilde] -112;
+    enum pos [Gamma] [uni01DA] -110;
+    enum pos [Gamma] [uni01D6 uni01D8 uni01DC] -109;
+    enum pos [Gamma] [udieresis uni04D1] -107;
+    enum pos [Gamma] [abreve uni1EB3 uni1EB7] -106;
+    enum pos [Gamma] [uni1EAF uni1EB1 uni1EB5] -105;
+    enum pos [Gamma] [upsilondieresis] -102;
+    enum pos [Gamma] [uni1EEF utilde] -101;
+    enum pos [Gamma] [uni0458] -100;
+    enum pos [Gamma] [rcaron] -99;
+    enum pos [Gamma] [theta] -98;
+    enum pos [Gamma] [uni1EAB] -96;
+    enum pos [Gamma] [upsilondieresistonos] -95;
+    enum pos [Gamma] [j] -94;
+    enum pos [Gamma] [uni1ED3] -93;
+    enum pos [Gamma] [uni1E5D] -92;
+    enum pos [Gamma] [uni1EC1] -90;
+    enum pos [Gamma] [adieresis iacute] -86;
+    enum pos [Gamma] [zeta] -85;
+    enum pos [Gamma] [delta] -84;
+    enum pos [Gamma] [atilde] -80;
+    enum pos [Gamma] [uni1EC9] -72;
+    enum pos [Gamma] [xi] -65;
+    enum pos [Gamma] [i iogonek uni1ECB] -58;
+    enum pos [Gamma] [uni1EA7] -56;
+    enum pos [Gamma] [uni0456] -49;
+    enum pos [Gamma] [lambda] -34;
+    enum pos [Gamma] [jcircumflex] -33;
+    enum pos [Gamma] [b germandbls h hcircumflex k l lacute lcaron uni0137 uni013C uni1E25 uni1E2B uni1E37 uni1E39 uni1E3B] -30;
+    enum pos [Gamma] [iotadieresis] -27;
+    enum pos [Gamma] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde thorn uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -24;
+    enum pos [Gamma] [J Jcircumflex] -20;
+    enum pos [Gamma] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -14;
+    enum pos [Gamma] [iotadieresistonos] -9;
+    enum pos [Gamma] [itilde] 27;
+    enum pos [Kappa] [o oacute obreve ocircumflex odieresis oe ograve ohorn ohungarumlaut omacron otilde phi theta uni01D2 uni0435 uni043E uni0441 uni0450 uni0451 uni0454 uni0473 uni04AB uni04D7 uni04E7 uni04E9 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 xi] -45;
+    enum pos [Kappa] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 zeta] -43;
+    enum pos [Kappa] [sigma1] -41;
+    enum pos [Kappa] [c cacute ccaron ccedilla ccircumflex cdotaccent] -40;
+    enum pos [Kappa] [d dcaron q uni1E0D uni1E0F] -39;
+    enum pos [Kappa] [omicron omicrontonos] -33;
+    enum pos [Kappa] [sigma] -31;
+    enum pos [Kappa] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -30;
+    enum pos [Kappa] [delta] -28;
+    enum pos [Kappa] [alpha alphatonos] -23;
+    enum pos [Kappa] [omega omegatonos] -22;
+    enum pos [Tau] [a aacute ae aogonek aring c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron dotlessi e eacute ecaron ecircumflex edotaccent egrave emacron eng eogonek g gcaron gcircumflex gdotaccent iota m mu n nacute ncaron o oacute obreve ocircumflex oe ograve ohorn ohungarumlaut omacron oslash p q r racute s sacute scedilla u uacute ucircumflex ugrave uhorn uhungarumlaut umacron uni0123 uni0146 uni0157 uni01D2 uni01D4 uni01F9 uni0219 uni0430 uni0432 uni0433 uni0435 uni0437 uni0438 uni0439 uni043A uni043C uni043D uni043E uni043F uni0440 uni0441 uni0443 uni0446 uni0447 uni0448 uni0449 uni044B uni044C uni044D uni044E uni0450 uni0453 uni0454 uni045A uni045C uni045D uni045E uni045F uni0473 uni0491 uni049B uni04A3 uni04AB uni04B7 uni04D7 uni04E3 uni04E7 uni04E9 uni04EF uni04F3 uni1E0D uni1E0F uni1E21 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5F uni1E61 uni1E63 uni1E8F uni1EA1 uni1EA3 uni1EB9 uni1EBB uni1EBF uni1EC3 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED5 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE3 uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EF1 uni1EF5 uni1EF7 uogonek uring y yacute ycircumflex ygrave] -135;
+    enum pos [Tau] [ebreve uni1EA5 uni1EA9] -134;
+    enum pos [Tau] [uni044A uni0451] -133;
+    enum pos [Tau] [uni0442] -130;
+    enum pos [Tau] [ydieresis] -128;
+    enum pos [Tau] [uni1ED7] -127;
+    enum pos [Tau] [uni01CE uni0475 uni04AF] -125;
+    enum pos [Tau] [uni043B uni0459 uni1EC5] -124;
+    enum pos [Tau] [scaron uni1E93 uni1EF9 z zacute zdotaccent] -122;
+    enum pos [Tau] [ubreve uni0434] -121;
+    enum pos [Tau] [gbreve v] -120;
+    enum pos [Tau] [agrave w wacute wcircumflex wdieresis wgrave] -119;
+    enum pos [Tau] [acircumflex amacron uni1EAD] -118;
+    enum pos [Tau] [odieresis] -117;
+    enum pos [Tau] [uni0445 uni04B3] -116;
+    enum pos [Tau] [scircumflex zcaron] -115;
+    enum pos [Tau] [edieresis] -114;
+    enum pos [Tau] [iotatonos] -113;
+    enum pos [Tau] [omega omegatonos] -112;
+    enum pos [Tau] [otilde uni1EE1] -111;
+    enum pos [Tau] [x] -110;
+    enum pos [Tau] [uni044F] -109;
+    enum pos [Tau] [uni1EBD] -108;
+    enum pos [Tau] [ntilde uni0436 uni04C2] -106;
+    enum pos [Tau] [sigma1] -105;
+    enum pos [Tau] [alpha alphatonos omicron omicrontonos phi sigma uni01DA] -104;
+    enum pos [Tau] [uni01D6 uni01D8 uni01DC] -103;
+    enum pos [Tau] [udieresis uni04D1] -101;
+    enum pos [Tau] [abreve uni1EB3 uni1EB7] -100;
+    enum pos [Tau] [uni1EAF uni1EB1 uni1EB5] -99;
+    enum pos [Tau] [upsilon upsilontonos] -97;
+    enum pos [Tau] [upsilondieresis] -96;
+    enum pos [Tau] [uni1EEF utilde] -95;
+    enum pos [Tau] [gamma nu uni0458] -94;
+    enum pos [Tau] [rcaron] -93;
+    enum pos [Tau] [eta etatonos kappa theta] -92;
+    enum pos [Tau] [uni1EAB] -90;
+    enum pos [Tau] [upsilondieresistonos] -89;
+    enum pos [Tau] [j] -88;
+    enum pos [Tau] [uni1ED3] -87;
+    enum pos [Tau] [uni1E5D] -86;
+    enum pos [Tau] [chi uni1EC1] -84;
+    enum pos [Tau] [adieresis iacute] -80;
+    enum pos [Tau] [zeta] -79;
+    enum pos [Tau] [delta] -78;
+    enum pos [Tau] [atilde] -74;
+    enum pos [Tau] [uni1EC9] -66;
+    enum pos [Tau] [xi] -59;
+    enum pos [Tau] [i iogonek uni1ECB] -52;
+    enum pos [Tau] [uni1EA7] -50;
+    enum pos [Tau] [uni0456] -43;
+    enum pos [Tau] [b germandbls h hcircumflex k l lacute lcaron uni0137 uni013C uni1E25 uni1E2B uni1E37 uni1E39 uni1E3B] -30;
+    enum pos [Tau] [lambda] -28;
+    enum pos [Tau] [jcircumflex] -27;
+    enum pos [Tau] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -24;
+    enum pos [Tau] [iotadieresis] -21;
+    enum pos [Tau] [J Jcircumflex] -20;
+    enum pos [Tau] [thorn] -18;
+    enum pos [Tau] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -14;
+    enum pos [Tau] [uni0457] 1;
+    enum pos [Tau] [itilde] 33;
+    enum pos [Upsilon Upsilondieresis] [a aacute abreve acircumflex adieresis ae agrave alpha alphatonos amacron aogonek aring atilde c cacute ccaron ccedilla ccircumflex cdotaccent chi d dcaron delta dotlessi e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek eta etatonos g gamma gbreve gcaron gcircumflex gdotaccent i iacute iogonek iota iotatonos j jcircumflex kappa m mu n nacute ncaron ntilde nu o oacute obreve ocircumflex odieresis oe ograve ohorn ohungarumlaut omacron omega omegatonos omicron omicrontonos oslash otilde p phi q r racute rcaron s sacute scaron scedilla scircumflex sigma sigma1 theta u uacute ubreve ucircumflex udieresis ugrave uhorn uhungarumlaut umacron uni0123 uni0146 uni0157 uni01CE uni01D2 uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni01F9 uni0219 uni0430 uni0432 uni0433 uni0434 uni0435 uni0436 uni0437 uni0438 uni0439 uni043A uni043B uni043C uni043D uni043E uni043F uni0440 uni0441 uni0442 uni0443 uni0445 uni0446 uni0447 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni0450 uni0451 uni0453 uni0454 uni0458 uni0459 uni045A uni045C uni045D uni045E uni045F uni0473 uni0475 uni0491 uni049B uni04A3 uni04AB uni04AF uni04B3 uni04B7 uni04C2 uni04D1 uni04D7 uni04E3 uni04E7 uni04E9 uni04EF uni04F3 uni1E0D uni1E0F uni1E21 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5D uni1E5F uni1E61 uni1E63 uni1E8F uni1E93 uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EAB uni1EAD uni1EAF uni1EB1 uni1EB3 uni1EB5 uni1EB7 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1EC9 uni1ECB uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EEF uni1EF1 uni1EF5 uni1EF7 uni1EF9 uogonek upsilon upsilontonos uring utilde v w wacute wcircumflex wdieresis wgrave x xi y yacute ycircumflex ydieresis ygrave z zacute zcaron zdotaccent zeta] -45;
+    enum pos [Upsilon Upsilondieresis] [uni0456] -44;
+    enum pos [Upsilon Upsilondieresis] [upsilondieresis] -42;
+    enum pos [Upsilon Upsilondieresis] [iotadieresis uni1EA7] -38;
+    enum pos [Upsilon Upsilondieresis] [upsilondieresistonos] -37;
+    enum pos [Upsilon Upsilondieresis] [lambda] -28;
+    enum pos [Upsilon Upsilondieresis] [iotadieresistonos] -22;
+    enum pos [Upsilon Upsilondieresis] [icircumflex] -17;
+    enum pos [Upsilon Upsilondieresis] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -10;
+    enum pos [Upsilon Upsilondieresis] [itilde] 4;
+    enum pos [Chi] [c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek o oacute obreve ocircumflex odieresis oe ograve ohorn ohungarumlaut omacron otilde q theta uni01D2 uni0435 uni043E uni0441 uni0450 uni0451 uni0454 uni0473 uni04AB uni04D7 uni04E7 uni04E9 uni1E0D uni1E0F uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 xi] -45;
+    enum pos [Chi] [phi] -44;
+    enum pos [Chi] [zeta] -41;
+    enum pos [Chi] [sigma1] -38;
+    enum pos [Chi] [delta] -36;
+    enum pos [Chi] [omicron omicrontonos] -33;
+    enum pos [Chi] [sigma] -32;
+    enum pos [Chi] [alpha alphatonos omega omegatonos] -26;
+    enum pos [Chi] [ae] -18;
+    enum pos [Chi] [uni0430 uni04D1] -17;
+    enum pos [Chi] [uni044D] -9;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [oe phi sigma1 theta uni0435 uni043E uni0450 uni0451 uni0473 uni04D7 uni04E7 uni04E9] -45;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [xi] -43;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [uni0441] -42;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [uni04AB zeta] -41;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [uni0454] -39;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [omicron omicrontonos] -38;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [sigma] -37;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -32;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [alpha alphatonos delta omega omegatonos] -29;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -27;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron uni1E0D uni1E0F] -23;
+    enum pos [uni0400 uni0401 uni0415 uni04D6] [q] -22;
+    enum pos [uni0403 uni0413] [a aacute ae alpha alphatonos aogonek aring c cacute ccaron ccedilla ccircumflex cdotaccent chi d dcaron dotlessi e eacute ebreve ecaron ecircumflex edotaccent egrave emacron eng eogonek eta etatonos g gamma gcaron gcircumflex gdotaccent iota iotatonos kappa m mu n nacute ncaron nu o oacute obreve ocircumflex oe ograve ohorn ohungarumlaut omacron omega omegatonos omicron omicrontonos oslash p phi q r racute s sacute scedilla sigma sigma1 u uacute ucircumflex ugrave uhorn uhungarumlaut umacron uni0123 uni0146 uni0157 uni01D2 uni01D4 uni01F9 uni0219 uni0430 uni0432 uni0433 uni0435 uni0436 uni0437 uni0438 uni043A uni043C uni043D uni043E uni043F uni0440 uni0441 uni0442 uni0443 uni0445 uni0446 uni0447 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni0453 uni0454 uni045A uni045C uni045D uni045F uni0473 uni0475 uni0491 uni049B uni04A3 uni04AB uni04AF uni04B3 uni04B7 uni04C2 uni04E3 uni04E9 uni04EF uni04F3 uni1E0D uni1E0F uni1E21 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5F uni1E61 uni1E63 uni1E8F uni1E93 uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EB9 uni1EBB uni1EBF uni1EC3 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED5 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE3 uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EF1 uni1EF5 uni1EF7 uogonek upsilon upsilontonos uring v w wacute wcircumflex wdieresis wgrave x y yacute ycircumflex ygrave z zacute zdotaccent] -135;
+    enum pos [uni0403 uni0413] [ydieresis] -134;
+    enum pos [uni0403 uni0413] [uni1ED7] -133;
+    enum pos [uni0403 uni0413] [uni01CE] -131;
+    enum pos [uni0403 uni0413] [uni1EC5] -130;
+    enum pos [uni0403 uni0413] [scaron uni1EF9] -128;
+    enum pos [uni0403 uni0413] [ubreve upsilondieresis] -127;
+    enum pos [uni0403 uni0413] [gbreve] -126;
+    enum pos [uni0403 uni0413] [agrave] -125;
+    enum pos [uni0403 uni0413] [acircumflex amacron uni1EAD] -124;
+    enum pos [uni0403 uni0413] [odieresis] -123;
+    enum pos [uni0403 uni0413] [scircumflex zcaron] -121;
+    enum pos [uni0403 uni0413] [edieresis upsilondieresistonos] -120;
+    enum pos [uni0403 uni0413] [uni045E] -119;
+    enum pos [uni0403 uni0413] [otilde uni1EE1] -117;
+    enum pos [uni0403 uni0413] [uni0434] -115;
+    enum pos [uni0403 uni0413] [uni1EBD] -114;
+    enum pos [uni0403 uni0413] [ntilde] -112;
+    enum pos [uni0403 uni0413] [uni01DA] -110;
+    enum pos [uni0403 uni0413] [uni01D6 uni01D8 uni01DC] -109;
+    enum pos [uni0403 uni0413] [delta uni043B uni0459] -108;
+    enum pos [uni0403 uni0413] [udieresis] -107;
+    enum pos [uni0403 uni0413] [abreve uni0439 uni1EB3 uni1EB7] -106;
+    enum pos [uni0403 uni0413] [uni1EAF uni1EB1 uni1EB5] -105;
+    enum pos [uni0403 uni0413] [uni044F] -104;
+    enum pos [uni0403 uni0413] [uni1EEF utilde] -101;
+    enum pos [uni0403 uni0413] [uni0458] -100;
+    enum pos [uni0403 uni0413] [rcaron] -99;
+    enum pos [uni0403 uni0413] [theta uni0450] -98;
+    enum pos [uni0403 uni0413] [uni1EAB zeta] -96;
+    enum pos [uni0403 uni0413] [j] -94;
+    enum pos [uni0403 uni0413] [uni1ED3] -93;
+    enum pos [uni0403 uni0413] [uni1E5D] -92;
+    enum pos [uni0403 uni0413] [uni1EC1] -90;
+    enum pos [uni0403 uni0413] [adieresis iacute] -86;
+    enum pos [uni0403 uni0413] [atilde] -80;
+    enum pos [uni0403 uni0413] [uni1EC9 xi] -72;
+    enum pos [uni0403 uni0413] [uni04E7] -62;
+    enum pos [uni0403 uni0413] [uni04D7] -61;
+    enum pos [uni0403 uni0413] [uni04D1] -60;
+    enum pos [uni0403 uni0413] [uni0451] -59;
+    enum pos [uni0403 uni0413] [i iogonek uni1ECB] -58;
+    enum pos [uni0403 uni0413] [uni1EA7] -56;
+    enum pos [uni0403 uni0413] [uni0456] -50;
+    enum pos [uni0403 uni0413] [lambda] -34;
+    enum pos [uni0403 uni0413] [jcircumflex] -33;
+    enum pos [uni0403 uni0413] [b germandbls h hcircumflex k l lacute lcaron uni0137 uni013C uni1E25 uni1E2B uni1E37 uni1E39 uni1E3B] -30;
+    enum pos [uni0403 uni0413] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde thorn uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -24;
+    enum pos [uni0403 uni0413] [J Jcircumflex] -20;
+    enum pos [uni0403 uni0413] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -14;
+    enum pos [uni0403 uni0413] [iotadieresis] -9;
+    enum pos [uni0403 uni0413] [itilde] 27;
+    enum pos [uni040C uni041A] [alpha alphatonos c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron delta e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek o oacute obreve ocircumflex odieresis oe ograve ohorn ohungarumlaut omacron omega omegatonos omicron omicrontonos otilde phi q sigma sigma1 theta uni01D2 uni1E0D uni1E0F uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 xi zeta] -45;
+    enum pos [uni040C uni041A] [uni043E uni04E7] -39;
+    enum pos [uni040C uni041A] [uni0473 uni04E9] -36;
+    enum pos [uni040C uni041A] [uni0435 uni0450 uni0451 uni04D7] -34;
+    enum pos [uni040C uni041A] [uni0441] -31;
+    enum pos [uni040C uni041A] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni04AB uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -30;
+    enum pos [uni040C uni041A] [uni0454] -27;
+    enum pos [uni040C uni041A] [itilde] 6;
+    enum pos [uni040C uni041A] [uni04B1] 13;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [a aacute abreve acircumflex adieresis ae agrave alpha alphatonos amacron aogonek aring atilde c cacute ccaron ccedilla ccircumflex cdotaccent chi d dcaron delta dotlessi e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek eta etatonos g gamma gbreve gcaron gcircumflex gdotaccent i iacute iogonek iota iotatonos j jcircumflex kappa m mu n nacute ncaron ntilde nu o oacute obreve ocircumflex odieresis oe ograve ohorn ohungarumlaut omacron omega omegatonos omicron omicrontonos oslash otilde p phi q r racute rcaron s sacute scaron scedilla scircumflex sigma sigma1 theta u uacute ubreve ucircumflex udieresis ugrave uhorn uhungarumlaut umacron uni0123 uni0146 uni0157 uni01CE uni01D2 uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni01F9 uni0219 uni0430 uni0432 uni0433 uni0434 uni0435 uni0437 uni0438 uni0439 uni043A uni043B uni043C uni043D uni043E uni043F uni0441 uni0442 uni0443 uni0446 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni0450 uni0451 uni0453 uni0454 uni0458 uni0459 uni045A uni045C uni045D uni045E uni045F uni0473 uni0475 uni0491 uni049B uni04A3 uni04AB uni04AF uni04D7 uni04E3 uni04E7 uni04E9 uni04EF uni04F3 uni1E0D uni1E0F uni1E21 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5D uni1E5F uni1E61 uni1E63 uni1E8F uni1E93 uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EAB uni1EAD uni1EAF uni1EB1 uni1EB3 uni1EB5 uni1EB7 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1EC9 uni1ECB uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EEF uni1EF1 uni1EF5 uni1EF7 uni1EF9 uogonek upsilon upsilondieresis upsilondieresistonos upsilontonos uring utilde v w wacute wcircumflex wdieresis wgrave x xi y yacute ycircumflex ydieresis ygrave z zacute zcaron zdotaccent zeta] -45;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [uni04B3] -44;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [uni0445] -42;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [uni1EA7] -37;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [uni0440] -34;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [uni0447 uni04B7] -30;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [uni0436 uni04C2] -29;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [uni0456] -27;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [lambda] -20;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde icircumflex uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -10;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [uni04D1] -5;
+    enum pos [uni040E uni0423 uni04EE uni04F2] [itilde] 5;
+    enum pos [uni0422] [a aacute ae alpha alphatonos aogonek aring c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron dotlessi e eacute ecaron ecircumflex edotaccent egrave emacron eng eogonek g gcaron gcircumflex gdotaccent iota iotatonos m mu n nacute ncaron o oacute obreve ocircumflex oe ograve ohorn ohungarumlaut omacron omega omegatonos omicron omicrontonos oslash p phi q r racute s sacute scedilla sigma sigma1 u uacute ucircumflex ugrave uhorn uhungarumlaut umacron uni0123 uni0146 uni0157 uni01D2 uni01D4 uni01F9 uni0219 uni0437 uni0447 uni044D uni04B7 uni1E0D uni1E0F uni1E21 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5F uni1E61 uni1E63 uni1E8F uni1EA1 uni1EA3 uni1EB9 uni1EBB uni1EBF uni1EC3 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED5 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE3 uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EF1 uni1EF5 uni1EF7 uogonek uring y yacute ycircumflex ygrave] -135;
+    enum pos [uni0422] [ebreve uni1EA5 uni1EA9] -134;
+    enum pos [uni0422] [uni0432 uni0433 uni043A uni043C uni043D uni043F uni0446 uni0448 uni0449 uni044B uni044C uni044E uni0453 uni045A uni045C uni045F uni049B uni04A3] -130;
+    enum pos [uni0422] [uni0438 uni045D uni04E3] -129;
+    enum pos [uni0422] [ydieresis] -128;
+    enum pos [uni0422] [uni1ED7] -127;
+    enum pos [uni0422] [uni0430] -126;
+    enum pos [uni0422] [uni01CE uni0443 uni04EF uni04F3] -125;
+    enum pos [uni0422] [uni1EC5] -124;
+    enum pos [uni0422] [scaron uni1E93 uni1EF9 upsilon upsilontonos z zacute zdotaccent] -122;
+    enum pos [uni0422] [ubreve upsilondieresis] -121;
+    enum pos [uni0422] [eta etatonos gbreve kappa v] -120;
+    enum pos [uni0422] [agrave w wacute wcircumflex wdieresis wgrave] -119;
+    enum pos [uni0422] [acircumflex amacron uni1EAD] -118;
+    enum pos [uni0422] [odieresis] -117;
+    enum pos [uni0422] [scircumflex zcaron] -115;
+    enum pos [uni0422] [edieresis uni0491 upsilondieresistonos] -114;
+    enum pos [uni0422] [uni045E] -113;
+    enum pos [uni0422] [otilde uni1EE1] -111;
+    enum pos [uni0422] [x] -110;
+    enum pos [uni0422] [chi] -109;
+    enum pos [uni0422] [uni0440 uni1EBD] -108;
+    enum pos [uni0422] [gamma ntilde nu] -106;
+    enum pos [uni0422] [uni01DA] -104;
+    enum pos [uni0422] [uni01D6 uni01D8 uni01DC uni0454 uni0475 uni04AF] -103;
+    enum pos [uni0422] [delta uni0435 uni043E] -102;
+    enum pos [uni0422] [udieresis uni0439 uni0473 uni04E9] -101;
+    enum pos [uni0422] [abreve uni0441 uni1EB3 uni1EB7] -100;
+    enum pos [uni0422] [uni044A uni0450 uni04AB uni1EAF uni1EB1 uni1EB5] -99;
+    enum pos [uni0422] [uni0442] -96;
+    enum pos [uni0422] [uni1EEF utilde] -95;
+    enum pos [uni0422] [rcaron uni0458] -93;
+    enum pos [uni0422] [theta] -92;
+    enum pos [uni0422] [uni0445 uni04B3] -91;
+    enum pos [uni0422] [uni1EAB zeta] -90;
+    enum pos [uni0422] [j] -88;
+    enum pos [uni0422] [uni1ED3] -87;
+    enum pos [uni0422] [uni1E5D] -86;
+    enum pos [uni0422] [uni1EC1] -84;
+    enum pos [uni0422] [uni0436 uni04C2] -81;
+    enum pos [uni0422] [adieresis iacute] -80;
+    enum pos [uni0422] [atilde] -74;
+    enum pos [uni0422] [uni1EC9 xi] -66;
+    enum pos [uni0422] [uni04E7] -63;
+    enum pos [uni0422] [uni04D7] -62;
+    enum pos [uni0422] [uni0451] -60;
+    enum pos [uni0422] [uni04D1] -56;
+    enum pos [uni0422] [uni0434] -53;
+    enum pos [uni0422] [i iogonek uni1ECB] -52;
+    enum pos [uni0422] [uni1EA7] -50;
+    enum pos [uni0422] [uni044F] -42;
+    enum pos [uni0422] [uni043B uni0459] -33;
+    enum pos [uni0422] [uni0456] -32;
+    enum pos [uni0422] [b germandbls h hcircumflex k l lacute lcaron uni0137 uni013C uni1E25 uni1E2B uni1E37 uni1E39 uni1E3B] -30;
+    enum pos [uni0422] [lambda] -28;
+    enum pos [uni0422] [jcircumflex] -27;
+    enum pos [uni0422] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -24;
+    enum pos [uni0422] [J Jcircumflex] -20;
+    enum pos [uni0422] [thorn] -18;
+    enum pos [uni0422] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -14;
+    enum pos [uni0422] [uni0457] -5;
+    enum pos [uni0422] [itilde] 33;
+    enum pos [uni0425] [alpha alphatonos c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron delta e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek o oacute obreve ocircumflex odieresis oe ograve ohorn ohungarumlaut omacron omega omegatonos omicron omicrontonos otilde phi q sigma sigma1 theta uni01D2 uni1E0D uni1E0F uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 xi zeta] -45;
+    enum pos [uni0425] [uni043E uni04E7] -43;
+    enum pos [uni0425] [uni0473 uni04E9] -41;
+    enum pos [uni0425] [uni0435 uni0450 uni0451 uni04D7] -40;
+    enum pos [uni0425] [uni0441] -37;
+    enum pos [uni0425] [uni04AB] -36;
+    enum pos [uni0425] [uni0454] -35;
+    enum pos [uni0425] [ae] -18;
+    enum pos [uni0425] [uni0430 uni04D1] -16;
+    enum pos [uni0425] [uni044D] -5;
+    enum pos [uni0425] [uni04B1] 1;
+    enum pos [uni0474] [a aacute abreve acircumflex adieresis ae agrave alpha alphatonos amacron aogonek aring atilde c cacute ccaron ccedilla ccircumflex cdotaccent chi d dcaron delta dotlessi e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek eta etatonos g gamma gbreve gcaron gcircumflex gdotaccent iacute iota iotatonos j kappa m mu n nacute ncaron ntilde nu o oacute obreve ocircumflex odieresis oe ograve ohorn ohungarumlaut omacron omega omegatonos omicron omicrontonos oslash otilde p phi q r racute rcaron s sacute scaron scedilla scircumflex sigma sigma1 theta u uacute ubreve ucircumflex udieresis ugrave uhorn uhungarumlaut umacron uni0123 uni0146 uni0157 uni01CE uni01D2 uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni01F9 uni0219 uni0430 uni0432 uni0433 uni0434 uni0435 uni0436 uni0437 uni0438 uni043A uni043B uni043C uni043D uni043E uni043F uni0440 uni0441 uni0442 uni0443 uni0445 uni0446 uni0447 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni0450 uni0453 uni0454 uni0458 uni0459 uni045A uni045C uni045D uni045F uni0473 uni0475 uni0491 uni049B uni04A3 uni04AB uni04AF uni04B3 uni04B7 uni04C2 uni04E3 uni04E9 uni04EF uni04F3 uni1E0D uni1E0F uni1E21 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5D uni1E5F uni1E61 uni1E63 uni1E8F uni1E93 uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EAB uni1EAD uni1EAF uni1EB1 uni1EB3 uni1EB5 uni1EB7 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EEF uni1EF1 uni1EF5 uni1EF7 uni1EF9 uogonek upsilon upsilondieresis upsilondieresistonos upsilontonos uring utilde v w wacute wcircumflex wdieresis wgrave x y yacute ycircumflex ydieresis ygrave z zacute zcaron zdotaccent zeta] -45;
+    enum pos [uni0474] [uni0439] -43;
+    enum pos [uni0474] [uni045E] -42;
+    enum pos [uni0474] [uni1EC9] -37;
+    enum pos [uni0474] [uni04E7] -35;
+    enum pos [uni0474] [xi] -33;
+    enum pos [uni0474] [i iogonek jcircumflex uni0451 uni1ECB] -32;
+    enum pos [uni0474] [uni04D7] -28;
+    enum pos [uni0474] [uni1EA7] -13;
+    enum pos [uni0474] [uni0456] -7;
+    enum pos [uni0474] [imacron] 3;
+    enum pos [uni0474] [uni01D0] 4;
+    enum pos [uni0474] [uni0457] 8;
+    enum pos [uni0474] [idieresis iotadieresistonos] 9;
+    enum pos [uni0474] [igrave] 10;
+    enum pos [uni0474] [itilde] 35;
+    enum pos [uni0490] [a aacute acircumflex ae alpha alphatonos aogonek aring c cacute ccaron ccedilla ccircumflex cdotaccent chi d dcaron dotlessi e eacute ecircumflex edotaccent egrave emacron eng eogonek eta etatonos g gamma gcircumflex gdotaccent iota iotatonos kappa m mu n nacute nu o oacute ocircumflex oe ograve ohorn ohungarumlaut omacron omega omegatonos omicron omicrontonos oslash p phi q r racute s sacute scedilla scircumflex sigma sigma1 u uacute ucircumflex uhorn uhungarumlaut umacron uni0123 uni0146 uni0157 uni01D2 uni01F9 uni0219 uni0430 uni0432 uni0433 uni0438 uni043A uni043C uni043D uni043F uni0440 uni0443 uni0446 uni0448 uni0449 uni044B uni044C uni044D uni044E uni045A uni045C uni045F uni049B uni04A3 uni04F3 uni1E0D uni1E0F uni1E21 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5F uni1E61 uni1E63 uni1E8F uni1E93 uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EAD uni1EB9 uni1EBB uni1EBF uni1EC3 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED5 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE3 uni1EE5 uni1EE7 uni1EE9 uni1EED uni1EF1 uni1EF5 uni1EF7 uni1EF9 uogonek upsilon upsilontonos uring v w wacute wcircumflex wdieresis wgrave x y yacute ycircumflex ydieresis ygrave z zacute zdotaccent] -135;
+    enum pos [uni0490] [ecaron otilde uni1EE1] -134;
+    enum pos [uni0490] [uni0453] -133;
+    enum pos [uni0490] [ncaron] -132;
+    enum pos [uni0490] [amacron uni0491 uni1EBD upsilondieresis] -131;
+    enum pos [uni0490] [ntilde ugrave uni1EEB] -129;
+    enum pos [uni0490] [obreve] -128;
+    enum pos [uni0490] [odieresis uni0437] -127;
+    enum pos [uni0490] [ebreve upsilondieresistonos] -125;
+    enum pos [uni0490] [edieresis] -124;
+    enum pos [uni0490] [uni01D4 uni01DA] -121;
+    enum pos [uni0490] [delta gcaron theta uni01D6 uni01D8 uni01DC] -120;
+    enum pos [uni0490] [uni0447 uni04B7 uni1EEF utilde] -118;
+    enum pos [uni0490] [iacute uni1ED7] -117;
+    enum pos [uni0490] [uni0454] -116;
+    enum pos [uni0490] [uni0435 uni043E] -115;
+    enum pos [uni0490] [uni0473 uni04E9 uni1EC5] -114;
+    enum pos [uni0490] [uni0441] -113;
+    enum pos [uni0490] [ubreve uni04AB] -112;
+    enum pos [uni0490] [gbreve udieresis] -111;
+    enum pos [uni0490] [uni0475 uni04AF] -107;
+    enum pos [uni0490] [agrave] -106;
+    enum pos [uni0490] [uni0458] -101;
+    enum pos [uni0490] [uni01CE uni044A] -100;
+    enum pos [uni0490] [uni1E5D] -99;
+    enum pos [uni0490] [atilde j scaron uni0442] -97;
+    enum pos [uni0490] [uni04EF] -96;
+    enum pos [uni0490] [uni1EAF uni1EB1 uni1EB3] -95;
+    enum pos [uni0490] [abreve uni1EB7] -91;
+    enum pos [uni0490] [adieresis zcaron] -90;
+    enum pos [uni0490] [uni04E3] -84;
+    enum pos [uni0490] [uni043B uni0459] -83;
+    enum pos [uni0490] [zeta] -82;
+    enum pos [uni0490] [uni0434] -81;
+    enum pos [uni0490] [uni1EAB] -80;
+    enum pos [uni0490] [uni0445 uni04B3] -79;
+    enum pos [uni0490] [uni1EB5] -78;
+    enum pos [uni0490] [uni0436 uni04C2] -69;
+    enum pos [uni0490] [rcaron uni044F] -68;
+    enum pos [uni0490] [jcircumflex] -66;
+    enum pos [uni0490] [uni1EC9] -62;
+    enum pos [uni0490] [i iogonek uni1ECB] -61;
+    enum pos [uni0490] [uni045D] -60;
+    enum pos [uni0490] [xi] -58;
+    enum pos [uni0490] [uni1ED3] -56;
+    enum pos [uni0490] [uni1EC1] -53;
+    enum pos [uni0490] [uni0456] -52;
+    enum pos [uni0490] [uni045E] -46;
+    enum pos [uni0490] [uni0439] -34;
+    enum pos [uni0490] [b germandbls h hcircumflex k l lacute lcaron uni0137 uni013C uni1E25 uni1E2B uni1E37 uni1E39 uni1E3B] -30;
+    enum pos [uni0490] [icircumflex] -27;
+    enum pos [uni0490] [lambda] -25;
+    enum pos [uni0490] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -24;
+    enum pos [uni0490] [J Jcircumflex] -20;
+    enum pos [uni0490] [uni1EA7] -19;
+    enum pos [uni0490] [thorn] -18;
+    enum pos [uni0490] [uni0450] -16;
+    enum pos [uni0490] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -14;
+    enum pos [uni0490] [iotadieresis] -13;
+    enum pos [uni0490] [uni04D1] -8;
+    enum pos [uni0490] [itilde] 6;
+    enum pos [uni04AE] [a aacute abreve acircumflex adieresis ae agrave alpha alphatonos amacron aogonek aring atilde c cacute ccaron ccedilla ccircumflex cdotaccent chi d dcaron delta dotlessi e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eng eogonek eta etatonos g gamma gbreve gcaron gcircumflex gdotaccent i iacute iogonek iota iotatonos j jcircumflex kappa m mu n nacute ncaron ntilde nu o oacute obreve ocircumflex odieresis oe ograve ohorn ohungarumlaut omacron omega omegatonos omicron omicrontonos oslash otilde p phi q r racute rcaron s sacute scaron scedilla scircumflex sigma sigma1 theta u uacute ubreve ucircumflex udieresis ugrave uhorn uhungarumlaut umacron uni0123 uni0146 uni0157 uni01CE uni01D2 uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni01F9 uni0219 uni0430 uni0432 uni0433 uni0434 uni0435 uni0436 uni0437 uni0438 uni0439 uni043A uni043B uni043C uni043D uni043E uni043F uni0441 uni0442 uni0443 uni0445 uni0446 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni0450 uni0453 uni0454 uni0458 uni0459 uni045A uni045C uni045D uni045E uni045F uni0473 uni0475 uni0491 uni049B uni04A3 uni04AB uni04AF uni04B3 uni04C2 uni04E3 uni04E9 uni04EF uni04F3 uni1E0D uni1E0F uni1E21 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5D uni1E5F uni1E61 uni1E63 uni1E8F uni1E93 uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EAB uni1EAD uni1EAF uni1EB1 uni1EB3 uni1EB5 uni1EB7 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1EC9 uni1ECB uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EEF uni1EF1 uni1EF5 uni1EF7 uni1EF9 uogonek upsilon upsilondieresis upsilondieresistonos upsilontonos uring utilde v w wacute wcircumflex wdieresis wgrave x xi y yacute ycircumflex ydieresis ygrave z zacute zcaron zdotaccent zeta] -45;
+    enum pos [uni04AE] [uni1EA7] -38;
+    enum pos [uni04AE] [uni04E7] -35;
+    enum pos [uni04AE] [uni0440] -34;
+    enum pos [uni04AE] [uni0451] -32;
+    enum pos [uni04AE] [uni0447 uni04B7] -27;
+    enum pos [uni04AE] [lambda] -21;
+    enum pos [uni04AE] [icircumflex uni04D7] -17;
+    enum pos [uni04AE] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -10;
+    enum pos [uni04AE] [uni0456] -9;
+    enum pos [uni04AE] [uni04D1] -6;
+    enum pos [uni04AE] [iotadieresis] -4;
+    enum pos [uni04AE] [itilde] 4;
+    enum pos [uni1E5C] [phi uni043E uni04E7] -45;
+    enum pos [uni1E5C] [uni0473 uni04E9] -44;
+    enum pos [uni1E5C] [sigma1 uni0435 uni0450 uni0451 uni04D7] -43;
+    enum pos [uni1E5C] [theta] -42;
+    enum pos [uni1E5C] [uni0441] -39;
+    enum pos [uni1E5C] [uni04AB] -38;
+    enum pos [uni1E5C] [uni0454] -36;
+    enum pos [uni1E5C] [omicron omicrontonos] -35;
+    enum pos [uni1E5C] [sigma xi] -34;
+    enum pos [uni1E5C] [zeta] -33;
+    enum pos [uni1E5C] [oe] -28;
+    enum pos [uni1E5C] [delta] -26;
+    enum pos [uni1E5C] [alpha alphatonos omega omegatonos] -25;
+    enum pos [uni1E5C] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q uni0122 uni01D1 uni1E20 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -15;
+    enum pos [uni1E5C] [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -13;
+    enum pos [uni1E5C] [Gamma T Tau Tcaron uni0162 uni021A uni0403 uni0413 uni0422 uni0490 uni1E6C uni1E6E] -12;
+    enum pos [uni1E5C] [Upsilon Upsilondieresis Upsilontonos Y Yacute Ycircumflex Ydieresis Ygrave uni040E uni0423 uni04AE uni04EE uni04F2 uni1E8E uni1EF4 uni1EF6 uni1EF8] -10;
+    enum pos [uni1E5C] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7] -9;
+    enum pos [uni1E5C] [V uni0474] -8;
+    enum pos [uni1E5C] [c cacute ccaron ccedilla ccircumflex cdotaccent] -5;
+    enum pos [uni1E5C] [d dcaron q uni1E0D uni1E0F] -4;
+    enum pos [uni1EF8] [a aacute acircumflex ae alpha alphatonos aogonek chi delta dotlessi eng eta etatonos gamma iacute iota iotatonos j kappa m mu n nacute ncaron nu omega omegatonos omicron omicrontonos phi r racute s sacute scedilla sigma sigma1 theta uni0146 uni0157 uni01F9 uni0219 uni0430 uni0432 uni0433 uni0434 uni0435 uni0436 uni0437 uni0438 uni0439 uni043A uni043B uni043C uni043D uni043E uni043F uni0440 uni0441 uni0442 uni0443 uni0445 uni0446 uni0447 uni0448 uni0449 uni044A uni044B uni044C uni044D uni044E uni044F uni0450 uni0451 uni0453 uni0454 uni0458 uni0459 uni045A uni045C uni045D uni045E uni045F uni0473 uni0475 uni0491 uni049B uni04A3 uni04AB uni04AF uni04B3 uni04B7 uni04C2 uni04D1 uni04D7 uni04E3 uni04E7 uni04E9 uni04EF uni04F3 uni1E3F uni1E43 uni1E45 uni1E47 uni1E49 uni1E5B uni1E5F uni1E61 uni1E63 uni1E8F uni1E93 uni1EA1 uni1EA3 uni1EA5 uni1EA9 uni1EAD uni1EF5 uni1EF7 uni1EF9 upsilon upsilondieresis upsilondieresistonos upsilontonos x y yacute ycircumflex ygrave z zacute zdotaccent zeta] -45;
+    enum pos [uni1EF8] [xi] -42;
+    enum pos [uni1EF8] [oe ydieresis] -40;
+    enum pos [uni1EF8] [aring oslash] -39;
+    enum pos [uni1EF8] [ntilde scircumflex] -38;
+    enum pos [uni1EF8] [u uacute ucircumflex uhorn uhungarumlaut umacron uni1EE5 uni1EE7 uni1EE9 uni1EED uni1EF1 uogonek uring] -37;
+    enum pos [uni1EF8] [uni01D4] -33;
+    enum pos [uni1EF8] [uni0456] -32;
+    enum pos [uni1EF8] [p] -31;
+    enum pos [uni1EF8] [v] -30;
+    enum pos [uni1EF8] [w wacute wcircumflex wdieresis wgrave] -29;
+    enum pos [uni1EF8] [g gcircumflex gdotaccent ugrave uni0123 uni1E21 uni1EEB] -28;
+    enum pos [uni1EF8] [amacron egrave] -27;
+    enum pos [uni1EF8] [d dcaron e eacute ecircumflex edotaccent emacron eogonek q uni1E0D uni1E0F uni1EB9 uni1EBB uni1EBF uni1EC3 uni1EC7] -24;
+    enum pos [uni1EF8] [ecaron o oacute ocircumflex ohorn ohungarumlaut omacron uni01D2 uni1ECD uni1ECF uni1ED1 uni1ED5 uni1ED9 uni1EDB uni1EDF uni1EE3] -23;
+    enum pos [uni1EF8] [c cacute ccaron ccedilla ccircumflex cdotaccent] -22;
+    enum pos [uni1EF8] [jcircumflex uni01D6 uni01D8 uni01DA uni01DC] -20;
+    enum pos [uni1EF8] [ograve uni1EDD] -19;
+    enum pos [uni1EF8] [gcaron uni1EEF utilde] -13;
+    enum pos [uni1EF8] [uni01CE] -12;
+    enum pos [uni1EF8] [uni1EC9] -11;
+    enum pos [uni1EF8] [A Aacute Abreve Acircumflex Adieresis Agrave Alpha Alphatonos Amacron Aogonek Aring Atilde uni01CD uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] -10;
+    enum pos [uni1EF8] [lambda uni1E5D] -9;
+    enum pos [uni1EF8] [atilde] -8;
+    enum pos [uni1EF8] [ubreve] -7;
+    enum pos [uni1EF8] [i iogonek otilde uni1ECB uni1EE1] -6;
+    enum pos [uni1EF8] [agrave scaron] -5;
+    enum pos [uni1EF8] [odieresis] -4;
+    enum pos [uni1EF8] [itilde] 1;
+    enum pos [uni1EF8] [uni1ED3] 4;
+    enum pos [uni1EF8] [uni0457] 5;
+    enum pos [uni1EF8] [uni1EC1] 7;
+    enum pos [uni1EF8] [uni1EA7] 18;
+    enum pos [A Agrave Aacute Acircumflex Atilde Adieresis Aring Amacron Abreve uni01CD Alphatonos Alpha uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] [Gamma T Tau Tcaron uni0162 uni021A uni0403 uni0413 uni0422 uni0490 uni1E6C uni1E6E] -25;
+    enum pos [A Agrave Aacute Acircumflex Atilde Adieresis Aring Amacron Abreve uni01CD Alphatonos Alpha uni0410 uni04D0 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6] [Upsilon Upsilondieresis Upsilontonos Y Yacute Ycircumflex Ydieresis Ygrave uni040E uni0423 uni04AE uni04EE uni04F2 uni1E8E uni1EF4 uni1EF6 uni1EF8] -14;
+    enum pos [glyph01112 glyph01138 glyph01139 glyph01140 glyph01141 glyph01142 glyph01158 glyph01143 glyph01144 glyph01159 glyph01150 glyph01316 glyph01375 glyph01441 glyph01156 glyph01157 glyph01151 glyph01153 glyph01154 glyph01155 glyph01152 glyph01145 glyph01147 glyph01148 glyph01149 glyph01146] [glyph01131 glyph01267 glyph01268 glyph01269 glyph01271 glyph01272 glyph01318 glyph01334 glyph01378 glyph01393 glyph01410 glyph01426] -20;
+    enum pos [glyph01112 glyph01138 glyph01139 glyph01140 glyph01141 glyph01142 glyph01158 glyph01143 glyph01144 glyph01159 glyph01150 glyph01316 glyph01375 glyph01441 glyph01156 glyph01157 glyph01151 glyph01153 glyph01154 glyph01155 glyph01152 glyph01145 glyph01147 glyph01148 glyph01149 glyph01146] [glyph01136 glyph01300 glyph01301 glyph01302 glyph01303 glyph01304 glyph01305 glyph01306 glyph01307 glyph01335 glyph01341 glyph01394 glyph01421 glyph01434 glyph01448 glyph01449] -11;
+    enum pos [glyph01117] [glyph01114 glyph01118 glyph01126 glyph01161 glyph01162 glyph01163 glyph01164 glyph01165 glyph01187 glyph01188 glyph01189 glyph01190 glyph01191 glyph01193 glyph01230 glyph01231 glyph01232 glyph01233 glyph01234 glyph01235 glyph01236 glyph01237 glyph01238 glyph01239 glyph01240 glyph01241 glyph01242 glyph01243 glyph01244 glyph01245 glyph01246 glyph01247 glyph01248 glyph01249 glyph01250 glyph01251] -11;
+    enum pos [glyph01117] [glyph01112 glyph01138 glyph01139 glyph01140 glyph01141 glyph01142 glyph01143 glyph01144 glyph01145 glyph01146 glyph01147 glyph01148 glyph01149 glyph01150 glyph01151 glyph01152 glyph01153 glyph01154 glyph01155 glyph01156 glyph01157 glyph01158 glyph01159 glyph01316 glyph01375 glyph01441] -8;
+    enum pos [glyph01122 glyph01211 glyph01325 glyph01419 glyph01385] [glyph01114 glyph01118 glyph01126 glyph01128 glyph01161 glyph01162 glyph01163 glyph01164 glyph01165 glyph01187 glyph01188 glyph01189 glyph01190 glyph01191 glyph01193 glyph01230 glyph01231 glyph01232 glyph01233 glyph01234 glyph01235 glyph01236 glyph01237 glyph01238 glyph01239 glyph01240 glyph01241 glyph01242 glyph01243 glyph01244 glyph01245 glyph01246 glyph01247 glyph01248 glyph01249 glyph01250 glyph01251] -24;
+    enum pos [glyph01123 glyph01212 glyph01214 glyph01216 glyph01217 glyph01218] [glyph01131 glyph01267 glyph01268 glyph01269 glyph01271 glyph01272 glyph01318 glyph01334 glyph01378 glyph01393 glyph01410 glyph01426] -32;
+    enum pos [glyph01123 glyph01212 glyph01214 glyph01216 glyph01217 glyph01218] [glyph01114 glyph01118 glyph01126 glyph01128 glyph01161 glyph01162 glyph01163 glyph01164 glyph01165 glyph01187 glyph01188 glyph01189 glyph01190 glyph01191 glyph01193 glyph01230 glyph01231 glyph01232 glyph01233 glyph01234 glyph01235 glyph01236 glyph01237 glyph01238 glyph01239 glyph01240 glyph01241 glyph01242 glyph01243 glyph01244 glyph01245 glyph01246 glyph01247 glyph01248 glyph01249 glyph01250 glyph01251] -19;
+    enum pos [glyph01123 glyph01212 glyph01214 glyph01216 glyph01217 glyph01218] [glyph01133 glyph01136 glyph01300 glyph01301 glyph01302 glyph01303 glyph01304 glyph01305 glyph01306 glyph01307 glyph01335 glyph01341 glyph01394 glyph01421 glyph01425 glyph01434 glyph01448 glyph01449] -14;
+    enum pos [glyph01129 glyph01254 glyph01256 glyph01255 glyph01257 glyph01258 glyph01259] [glyph01114 glyph01118 glyph01126 glyph01128 glyph01161 glyph01162 glyph01163 glyph01164 glyph01165 glyph01187 glyph01188 glyph01189 glyph01190 glyph01191 glyph01193 glyph01230 glyph01231 glyph01232 glyph01233 glyph01234 glyph01235 glyph01236 glyph01237 glyph01238 glyph01239 glyph01240 glyph01241 glyph01242 glyph01243 glyph01244 glyph01245 glyph01246 glyph01247 glyph01248 glyph01249 glyph01250 glyph01251] -12;
+    enum pos [glyph01129 glyph01254 glyph01256 glyph01255 glyph01257 glyph01258 glyph01259] [glyph01131 glyph01267 glyph01268 glyph01269 glyph01271 glyph01272 glyph01318 glyph01334 glyph01378 glyph01393 glyph01410 glyph01426] -10;
+    enum pos [glyph01129 glyph01254 glyph01256 glyph01255 glyph01257 glyph01258 glyph01259] [glyph01136 glyph01300 glyph01301 glyph01302 glyph01303 glyph01304 glyph01305 glyph01306 glyph01307 glyph01335 glyph01341 glyph01394 glyph01421 glyph01434 glyph01448 glyph01449] -8;
+    enum pos [glyph01129 glyph01254 glyph01256 glyph01255 glyph01257 glyph01258 glyph01259] [glyph01133 glyph01425] -6;
+    enum pos [glyph01131 glyph01268 glyph01267 glyph01269 glyph01318 glyph01334 glyph01410 glyph01378 glyph01393 glyph01426 glyph01271 glyph01272] [glyph01112 glyph01138 glyph01139 glyph01140 glyph01141 glyph01142 glyph01143 glyph01144 glyph01145 glyph01146 glyph01147 glyph01148 glyph01149 glyph01150 glyph01151 glyph01152 glyph01153 glyph01154 glyph01155 glyph01156 glyph01157 glyph01158 glyph01159 glyph01316 glyph01375 glyph01441] -19;
+    enum pos [glyph01131 glyph01268 glyph01267 glyph01269 glyph01318 glyph01334 glyph01410 glyph01378 glyph01393 glyph01426 glyph01271 glyph01272] [glyph01121 glyph01210] -16;
+    enum pos [glyph01131 glyph01268 glyph01267 glyph01269 glyph01318 glyph01334 glyph01410 glyph01378 glyph01393 glyph01426 glyph01271 glyph01272] [glyph01114 glyph01118 glyph01126 glyph01128 glyph01161 glyph01162 glyph01163 glyph01164 glyph01165 glyph01187 glyph01188 glyph01189 glyph01190 glyph01191 glyph01193 glyph01230 glyph01231 glyph01232 glyph01233 glyph01234 glyph01235 glyph01236 glyph01237 glyph01238 glyph01239 glyph01240 glyph01241 glyph01242 glyph01243 glyph01244 glyph01245 glyph01246 glyph01247 glyph01248 glyph01249 glyph01250 glyph01251] -11;
+    enum pos [glyph01136 glyph01300 glyph01302 glyph01301 glyph01335 glyph01341 glyph01421 glyph01394 glyph01434 glyph01448 glyph01449 glyph01303 glyph01305 glyph01304 glyph01306] [glyph01112 glyph01138 glyph01139 glyph01140 glyph01141 glyph01142 glyph01143 glyph01144 glyph01145 glyph01146 glyph01147 glyph01148 glyph01149 glyph01150 glyph01151 glyph01152 glyph01153 glyph01154 glyph01155 glyph01156 glyph01157 glyph01158 glyph01159 glyph01316 glyph01375 glyph01441] -8;
+    enum pos [Aogonek] [Gamma T Tau Tcaron uni0162 uni021A uni0403 uni0413 uni0422 uni0490 uni1E6C uni1E6E] -25;
+    enum pos [Aogonek] [Upsilon Upsilondieresis Upsilontonos Y Yacute Ycircumflex Ydieresis Ygrave uni040E uni0423 uni04AE uni04EE uni04F2 uni1E8E uni1EF4 uni1EF6 uni1EF8] -14;
+    enum pos [Aogonek] [uni0443 uni045E uni04EF uni04F3] 10;
+    enum pos [glyph01213] [glyph01131 glyph01267 glyph01268 glyph01269 glyph01271 glyph01272 glyph01318 glyph01334 glyph01378 glyph01393 glyph01410 glyph01426] -32;
+    enum pos [glyph01213] [glyph01114 glyph01118 glyph01126 glyph01128 glyph01161 glyph01162 glyph01163 glyph01164 glyph01165 glyph01187 glyph01188 glyph01189 glyph01190 glyph01191 glyph01193 glyph01230 glyph01231 glyph01232 glyph01233 glyph01234 glyph01235 glyph01236 glyph01237 glyph01238 glyph01239 glyph01240 glyph01241 glyph01242 glyph01243 glyph01244 glyph01245 glyph01246 glyph01247 glyph01248 glyph01249 glyph01250 glyph01251] -19;
+    enum pos [glyph01213] [glyph01335 glyph01341 glyph01394 glyph01421 glyph01425 glyph01434 glyph01448 glyph01449] -14;
+    enum pos [glyph01213] [glyph01133] -4;
+    enum pos [glyph01307] [glyph01112 glyph01138 glyph01139 glyph01140 glyph01141 glyph01142 glyph01143 glyph01144 glyph01145 glyph01146 glyph01147 glyph01148 glyph01149 glyph01150 glyph01151 glyph01152 glyph01154 glyph01155 glyph01156 glyph01157 glyph01158 glyph01159 glyph01316 glyph01375 glyph01441] -8;
+    enum pos [Ohorn uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] [uni01D0] 4;
+    enum pos [glyph01200] [glyph01209] 1;
+    enum pos [glyph01201] [glyph01201] 39;
+    enum pos [glyph01201] [glyph01209] 66;
+    enum pos [glyph01202] [glyph01209] 24;
+    enum pos [glyph01191] [glyph01209] 5;
+    enum pos [glyph01209] [glyph01201] 10;
+    enum pos [glyph01209] [glyph01202] 32;
+    enum pos [glyph01209] [glyph01199 glyph01203] 42;
+    enum pos [glyph01209] [glyph01209] 62;
+    enum pos [glyph01203] [glyph01203] 12;
+    enum pos [glyph01203] [glyph01209] 48;
+    enum pos [glyph01210] [glyph01203] 8;
+    enum pos [glyph01210] [glyph01201] 47;
+    enum pos [glyph01210] [glyph01209] 74;
+    enum pos [glyph01290 glyph01292 glyph01293 glyph01294 glyph01291] [glyph01152] 2;
+    enum pos [glyph01290 glyph01292 glyph01293 glyph01294 glyph01291] [glyph01340 glyph01414] 21;
+    enum pos [glyph01290 glyph01292 glyph01293 glyph01294 glyph01291] [glyph01217] 50;
+} FlareKern;
+
 feature kern {
     script DFLT;
     language dflt;
@@ -15350,60 +16354,70 @@ feature kern {
         lookup ChainedContextualGPOS20;
         lookup PairPositioning24;
         lookup PairPositioning25;
+        lookup FlareKern;
     script cyrl;
     language dflt;
         lookup Extension19;
         lookup ChainedContextualGPOS20;
         lookup PairPositioning24;
         lookup PairPositioning25;
+        lookup FlareKern;
     script cyrl;
     language BGR exclude_dflt;
         lookup Extension19;
         lookup ChainedContextualGPOS20;
         lookup PairPositioning24;
         lookup PairPositioning25;
+        lookup FlareKern;
     script cyrl;
     language SRB exclude_dflt;
         lookup Extension19;
         lookup ChainedContextualGPOS20;
         lookup PairPositioning24;
         lookup PairPositioning25;
+        lookup FlareKern;
     script grek;
     language dflt;
         lookup Extension19;
         lookup ChainedContextualGPOS20;
         lookup PairPositioning24;
         lookup PairPositioning25;
+        lookup FlareKern;
     script latn;
     language dflt;
         lookup Extension19;
         lookup ChainedContextualGPOS20;
         lookup PairPositioning24;
         lookup PairPositioning25;
+        lookup FlareKern;
     script latn;
     language AZE exclude_dflt;
         lookup Extension19;
         lookup ChainedContextualGPOS20;
         lookup PairPositioning24;
         lookup PairPositioning25;
+        lookup FlareKern;
     script latn;
     language CRT exclude_dflt;
         lookup Extension19;
         lookup ChainedContextualGPOS20;
         lookup PairPositioning24;
         lookup PairPositioning25;
+        lookup FlareKern;
     script latn;
     language NLD exclude_dflt;
         lookup Extension19;
         lookup ChainedContextualGPOS20;
         lookup PairPositioning24;
         lookup PairPositioning25;
+        lookup FlareKern;
     script latn;
     language TRK exclude_dflt;
         lookup Extension19;
         lookup ChainedContextualGPOS20;
         lookup PairPositioning24;
         lookup PairPositioning25;
+        lookup FlareKern;
 } kern;
 
 feature mark {

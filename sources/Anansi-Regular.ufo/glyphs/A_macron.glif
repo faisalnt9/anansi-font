@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Amacron" format="2">
-  <advance width="701"/>
+  <advance width="607"/>
   <unicode hex="0100"/>
   <outline>
     <component base="A" identifier="component0"/>
-    <component base="glyph00790" xOffset="348" identifier="component1"/>
+    <component base="glyph00790" xOffset="284" identifier="component1"/>
   </outline>
   <lib>
     <dict>

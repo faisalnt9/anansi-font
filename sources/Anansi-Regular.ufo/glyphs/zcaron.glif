@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zcaron" format="2">
-  <advance width="466"/>
+  <advance width="471"/>
   <unicode hex="017E"/>
   <outline>
     <component base="z" identifier="component0"/>
-    <component base="uni030C" xOffset="234" identifier="component1"/>
+    <component base="uni030C" xOffset="236" identifier="component1"/>
   </outline>
   <lib>
     <dict>

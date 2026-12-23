@@ -4,12 +4,25 @@
   <unicode hex="0402"/>
   <outline>
     <contour>
-      <point x="32" y="546" type="line"/>
-      <point x="43" y="750" type="line"/>
-      <point x="613" y="750" type="line"/>
-      <point x="624" y="548" type="line"/>
-      <point x="585" y="548" type="line"/>
-      <point x="542" y="711" type="line"/>
+      <point x="251" y="0" type="line"/>
+      <point x="259" y="28"/>
+      <point x="263" y="78"/>
+      <point x="263" y="142" type="qcurve"/>
+      <point x="263" y="185"/>
+      <point x="263" y="231" type="qcurve"/>
+      <point x="263" y="522" type="line"/>
+      <point x="263" y="582"/>
+      <point x="263" y="642" type="qcurve"/>
+      <point x="262" y="677"/>
+      <point x="261" y="711" type="qcurve"/>
+      <point x="173" y="711" type="line"/>
+      <point x="80" y="711"/>
+      <point x="32" y="684" type="qcurve"/>
+      <point x="45" y="750" type="line"/>
+      <point x="611" y="750" type="line"/>
+      <point x="624" y="684" type="line"/>
+      <point x="568" y="711"/>
+      <point x="458" y="711" type="qcurve"/>
       <point x="355" y="711" type="line"/>
       <point x="354" y="677"/>
       <point x="353" y="642" type="qcurve"/>
@@ -46,20 +59,6 @@
       <point x="352" y="169"/>
       <point x="354" y="52"/>
       <point x="356" y="0" type="qcurve"/>
-      <point x="151" y="0" type="line"/>
-      <point x="151" y="31" type="line"/>
-      <point x="261" y="43" type="line"/>
-      <point x="262" y="75"/>
-      <point x="263" y="110" type="qcurve"/>
-      <point x="263" y="168"/>
-      <point x="263" y="231" type="qcurve"/>
-      <point x="263" y="522" type="line"/>
-      <point x="263" y="582"/>
-      <point x="263" y="642" type="qcurve"/>
-      <point x="262" y="677"/>
-      <point x="261" y="711" type="qcurve"/>
-      <point x="113" y="711" type="line"/>
-      <point x="72" y="546" type="line"/>
     </contour>
   </outline>
 </glyph>

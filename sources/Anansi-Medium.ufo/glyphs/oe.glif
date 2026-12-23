@@ -5,11 +5,35 @@
   <anchor x="483" y="543" name="Anchor-0"/>
   <outline>
     <contour>
+      <point x="613" y="78" type="qcurve"/>
+      <point x="644" y="58"/>
+      <point x="684" y="54" type="qcurve"/>
+      <point x="716" y="51"/>
+      <point x="767" y="52"/>
+      <point x="810" y="63"/>
+      <point x="849" y="85"/>
+      <point x="870" y="103" type="qcurve"/>
+      <point x="854" y="29" type="line"/>
+      <point x="832" y="17"/>
+      <point x="795" y="1"/>
+      <point x="758" y="-9"/>
+      <point x="714" y="-14"/>
+      <point x="684" y="-15" type="qcurve"/>
+      <point x="681" y="-15"/>
+      <point x="677" y="-15" type="qcurve"/>
+      <point x="625" y="-15"/>
+      <point x="540" y="20"/>
+      <point x="508" y="53" type="qcurve"/>
+      <point x="494" y="68"/>
+      <point x="481" y="89" type="qcurve"/>
+      <point x="468" y="68"/>
+      <point x="451" y="52" type="qcurve"/>
+      <point x="419" y="19"/>
+      <point x="338" y="-15"/>
       <point x="292" y="-15" type="qcurve"/>
       <point x="226" y="-15"/>
       <point x="116" y="48"/>
       <point x="48" y="169"/>
-      <point x="48" y="259" type="qcurve"/>
       <point x="48" y="349"/>
       <point x="117" y="471"/>
       <point x="228" y="535"/>
@@ -36,25 +60,6 @@
       <point x="529" y="269" type="qcurve"/>
       <point x="529" y="201"/>
       <point x="574" y="103"/>
-      <point x="652" y="53"/>
-      <point x="705" y="53" type="qcurve"/>
-      <point x="755" y="53"/>
-      <point x="831" y="91"/>
-      <point x="860" y="127" type="qcurve"/>
-      <point x="880" y="112" type="line"/>
-      <point x="859" y="71"/>
-      <point x="801" y="15"/>
-      <point x="726" y="-15"/>
-      <point x="677" y="-15" type="qcurve"/>
-      <point x="625" y="-15"/>
-      <point x="540" y="20"/>
-      <point x="508" y="53" type="qcurve"/>
-      <point x="494" y="68"/>
-      <point x="481" y="89" type="qcurve"/>
-      <point x="468" y="68"/>
-      <point x="451" y="52" type="qcurve"/>
-      <point x="419" y="19"/>
-      <point x="338" y="-15"/>
     </contour>
     <contour>
       <point x="292" y="24" type="qcurve"/>

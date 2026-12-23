@@ -4,12 +4,11 @@
   <unicode hex="20B1"/>
   <outline>
     <contour>
-      <point x="22" y="0" type="line"/>
-      <point x="22" y="30" type="line"/>
-      <point x="118" y="41" type="line"/>
-      <point x="119" y="73"/>
-      <point x="120" y="106" type="qcurve"/>
-      <point x="120" y="162"/>
+      <point x="109" y="0" type="line"/>
+      <point x="116" y="27"/>
+      <point x="120" y="75"/>
+      <point x="120" y="136" type="qcurve"/>
+      <point x="120" y="178"/>
       <point x="120" y="222" type="qcurve"/>
       <point x="120" y="430" type="line"/>
       <point x="17" y="430" type="line"/>
@@ -21,12 +20,11 @@
       <point x="17" y="549" type="line"/>
       <point x="17" y="588" type="line"/>
       <point x="120" y="588" type="line"/>
-      <point x="120" y="604"/>
-      <point x="120" y="619" type="qcurve"/>
-      <point x="119" y="653"/>
-      <point x="118" y="684" type="qcurve"/>
-      <point x="22" y="694" type="line"/>
-      <point x="22" y="726" type="line"/>
+      <point x="120" y="589"/>
+      <point x="120" y="590" type="qcurve"/>
+      <point x="120" y="651"/>
+      <point x="116" y="699"/>
+      <point x="109" y="726" type="qcurve"/>
       <point x="239" y="726" type="line"/>
       <point x="316" y="726"/>
       <point x="421" y="672"/>
@@ -48,14 +46,12 @@
       <point x="422" y="356"/>
       <point x="305" y="295"/>
       <point x="208" y="295" type="qcurve"/>
-      <point x="200" y="295" type="line"/>
       <point x="200" y="219" type="line"/>
-      <point x="200" y="161"/>
-      <point x="202" y="105" type="qcurve"/>
-      <point x="203" y="73"/>
-      <point x="204" y="41" type="qcurve"/>
-      <point x="305" y="30" type="line"/>
-      <point x="305" y="0" type="line"/>
+      <point x="200" y="177"/>
+      <point x="201" y="136" type="qcurve"/>
+      <point x="201" y="75"/>
+      <point x="205" y="27"/>
+      <point x="212" y="0" type="qcurve"/>
     </contour>
     <contour>
       <point x="200" y="469" type="line"/>

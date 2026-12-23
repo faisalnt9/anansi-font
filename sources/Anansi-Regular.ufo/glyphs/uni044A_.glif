@@ -5,14 +5,11 @@
   <anchor x="279" y="541" name="Anchor-0"/>
   <outline>
     <contour>
-      <point x="30" y="342" type="line"/>
-      <point x="40" y="518" type="line"/>
-      <point x="402" y="518" type="line"/>
-      <point x="402" y="490" type="line"/>
-      <point x="321" y="478" type="line"/>
-      <point x="321" y="466"/>
-      <point x="321" y="452" type="qcurve"/>
-      <point x="320" y="411"/>
+      <point x="331" y="518" type="line"/>
+      <point x="324" y="494"/>
+      <point x="320" y="452"/>
+      <point x="320" y="397" type="qcurve"/>
+      <point x="319" y="382"/>
       <point x="319" y="366" type="qcurve"/>
       <point x="319" y="336"/>
       <point x="319" y="310" type="qcurve"/>
@@ -29,12 +26,12 @@
       <point x="534" y="26"/>
       <point x="454" y="0"/>
       <point x="399" y="0" type="qcurve"/>
-      <point x="150" y="0" type="line"/>
-      <point x="150" y="28" type="line"/>
-      <point x="235" y="40" type="line"/>
-      <point x="236" y="53"/>
-      <point x="236" y="66" type="qcurve"/>
-      <point x="236" y="108"/>
+      <point x="225" y="0" type="line"/>
+      <point x="232" y="24"/>
+      <point x="236" y="66"/>
+      <point x="236" y="121" type="qcurve"/>
+      <point x="236" y="136"/>
+      <point x="236" y="152" type="qcurve"/>
       <point x="237" y="197"/>
       <point x="237" y="232" type="qcurve"/>
       <point x="237" y="287" type="line"/>
@@ -43,8 +40,10 @@
       <point x="236" y="452" type="qcurve"/>
       <point x="236" y="469"/>
       <point x="235" y="484" type="qcurve"/>
-      <point x="104" y="484" type="line"/>
-      <point x="64" y="342" type="line"/>
+      <point x="156" y="484" type="line"/>
+      <point x="73" y="484"/>
+      <point x="30" y="460" type="qcurve"/>
+      <point x="42" y="518" type="line"/>
     </contour>
     <contour>
       <point x="319" y="274" type="qcurve"/>
@@ -57,7 +56,6 @@
       <point x="392" y="35" type="line"/>
       <point x="462" y="35"/>
       <point x="527" y="101"/>
-      <point x="527" y="160" type="qcurve"/>
       <point x="527" y="219"/>
       <point x="465" y="281"/>
       <point x="395" y="281" type="qcurve"/>

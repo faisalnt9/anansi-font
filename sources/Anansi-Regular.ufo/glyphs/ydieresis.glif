@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ydieresis" format="2">
-  <advance width="525"/>
+  <advance width="499"/>
   <unicode hex="00FF"/>
   <outline>
     <component base="y" identifier="component0"/>
-    <component base="uni0308" xOffset="295" identifier="component1"/>
+    <component base="uni0308" xOffset="294" identifier="component1"/>
   </outline>
   <lib>
     <dict>

@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0456" format="2">
-  <advance width="309"/>
+  <advance width="222"/>
   <unicode hex="0456"/>
-  <anchor x="156" y="778" name="Anchor-0"/>
+  <anchor x="106" y="778" name="Anchor-0"/>
   <outline>
     <component base="i" xOffset="-9" identifier="component0"/>
   </outline>

@@ -2,16 +2,39 @@ FONTLOG for Anansi
 
 Basic font information
 ----------------------
-Anansi is a modified version of Source Serif 4, released under the SIL Open Font License 1.1. Its proportions, widths and spacing were fitted to measurements of typefaces the requester chose. Every outline comes from the open base, except Q, R, G, K and k, which were redrawn for Anansi (see the ChangeLog). No outline, point or kerning pair was taken from any other font.
+Anansi is a modified version of Source Serif 4, released under the SIL Open Font License 1.1. Its proportions, widths and spacing were changed for display use, its serifs were replaced by flared stroke ends, and about two thirds of its glyphs were redrawn or rebuilt (see the ChangeLog). No outline, point or kerning pair was taken from any other font.
 
-Use: display. Scripts: Latin (fitted and checked). Greek and Cyrillic are inherited from the base: their widths and spacing were not fitted or checked.
+Use: display. Weights: Light, Regular, Medium. Scripts: Latin, Greek and Cyrillic. Widths were fitted for Latin only.
 
-Files: fonts/ttf/, fonts/webfonts/, fonts/fonts.css, sources/ (UFO sources, build.sh, set_info.py), OFL.txt, AUTHORS.txt, CONTRIBUTORS.txt, FONTLOG.txt, README.md, requirements.txt
+Files: fonts/ttf/, fonts/webfonts/, fonts/SHA256SUMS, anansi.css, sources/ (one UFO per weight), build.py, release.json, requirements.txt, documentation/, OFL.txt, AUTHORS.txt, CONTRIBUTORS.txt, FONTLOG.txt, README.md
 
 ChangeLog
 ---------
 
-2026-12-23 (version 1.202, new name)
+2026-12-23 (version 1.401)
+  1. Kerning retuned for the shapes without serifs: T, F, Y, V, W, K, R, X, L and their relatives sit closer to the
+     next letter, in Latin, Greek, Cyrillic and small capitals. Accents that touched a neighbour were opened to at
+     least 8 units; A with ogonek before y or j still touches.
+  2. Repository: a single build command (build.py) with the version in release.json replaces sources/build.sh and
+     sources/set_info.py; anansi.css moved to the top folder; checksums and a download zip added.
+
+2026-12-23 (version 1.400)
+  1. Serifs removed throughout, in Latin, Greek, Cyrillic, small capitals, figures and symbols. Stems now end in a
+     slight flare. Side spacing and advances follow the new shapes (H 814 -> 714 in Regular).
+  2. Accented and other composite letters repositioned; ogonek letters rebuilt on the new shapes.
+
+2026-12-23 (version 1.301)
+  1. New tops for T and A.
+
+2026-12-23 (version 1.300)
+  1. New weight: Light (300).
+  2. Curved strokes such as those of e, c, y and r end in straight, angled cuts.
+  3. K, k, R and G redrawn again with straight legs and stems to match the cuts, replacing the kicked legs of 1.202.
+     Cyrillic Ka, Zhe and their relatives, the guarani and registered signs and kra follow.
+
+  Versions 1.300 to 1.400 were working versions and were not published here.
+
+2026-12-23 (version 1.202)
   1. The family is now called Anansi: font names, file names, sources and documents. No outline, width or
      kerning value changed.
 

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bullet" format="2">
+  <advance width="338"/>
+  <unicode hex="2022"/>
+  <outline>
+    <contour>
+      <point x="170" y="254" type="qcurve"/>
+      <point x="128" y="254"/>
+      <point x="65" y="314"/>
+      <point x="65" y="361" type="qcurve"/>
+      <point x="65" y="409"/>
+      <point x="128" y="468"/>
+      <point x="169" y="468" type="qcurve"/>
+      <point x="212" y="468"/>
+      <point x="274" y="409"/>
+      <point x="274" y="361" type="qcurve"/>
+      <point x="274" y="314"/>
+      <point x="212" y="254"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

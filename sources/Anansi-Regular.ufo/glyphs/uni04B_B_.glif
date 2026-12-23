@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni04BB" format="2">
-  <advance width="629"/>
+  <advance width="538"/>
   <unicode hex="04BB"/>
   <outline>
     <component base="h" xOffset="-9" identifier="component0"/>

@@ -4,8 +4,8 @@
   <unicode hex="00BD"/>
   <outline>
     <component base="glyph00600" identifier="component0"/>
-    <component base="fraction" xOffset="393" identifier="component1"/>
-    <component base="glyph00585" xOffset="552" identifier="component2"/>
+    <component base="fraction" xOffset="431" identifier="component1"/>
+    <component base="glyph00585" xOffset="590" identifier="component2"/>
   </outline>
   <lib>
     <dict>

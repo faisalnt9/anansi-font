@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="glyph01257" format="2">
-  <advance width="655"/>
+  <advance width="585"/>
   <outline>
     <component base="glyph01129" identifier="component0"/>
-    <component base="dotbelowcomb" xOffset="353" identifier="component1"/>
+    <component base="dotbelowcomb" xOffset="313" identifier="component1"/>
   </outline>
   <lib>
     <dict>

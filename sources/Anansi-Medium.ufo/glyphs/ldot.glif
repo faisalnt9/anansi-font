@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ldot" format="2">
-  <advance width="331"/>
+  <advance width="250"/>
   <unicode hex="0140"/>
   <outline>
     <component base="l" xOffset="-10" identifier="component0"/>
-    <component base="periodcentered" xOffset="174" yOffset="46" identifier="component1"/>
+    <component base="periodcentered" xOffset="130" yOffset="46" identifier="component1"/>
   </outline>
   <lib>
     <dict>

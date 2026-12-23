@@ -4,6 +4,19 @@
   <unicode hex="1D57"/>
   <outline>
     <contour>
+      <point x="150" y="526" type="qcurve"/>
+      <point x="158" y="518"/>
+      <point x="169" y="515" type="qcurve"/>
+      <point x="184" y="512"/>
+      <point x="205" y="516"/>
+      <point x="223" y="527"/>
+      <point x="235" y="532" type="qcurve"/>
+      <point x="226" y="488" type="line"/>
+      <point x="216" y="484"/>
+      <point x="200" y="477"/>
+      <point x="183" y="471"/>
+      <point x="169" y="470" type="qcurve"/>
+      <point x="162" y="469"/>
       <point x="153" y="469" type="qcurve"/>
       <point x="113" y="469"/>
       <point x="63" y="511"/>
@@ -20,14 +33,6 @@
       <point x="139" y="781" type="line"/>
       <point x="139" y="565" type="line"/>
       <point x="139" y="538"/>
-      <point x="162" y="514"/>
-      <point x="180" y="514" type="qcurve"/>
-      <point x="193" y="514"/>
-      <point x="218" y="524"/>
-      <point x="229" y="534" type="qcurve"/>
-      <point x="244" y="519" type="line"/>
-      <point x="230" y="496"/>
-      <point x="186" y="469"/>
     </contour>
   </outline>
 </glyph>

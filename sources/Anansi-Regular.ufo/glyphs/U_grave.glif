@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Ugrave" format="2">
-  <advance width="763"/>
+  <advance width="674"/>
   <unicode hex="00D9"/>
   <outline>
     <component base="U" identifier="component0"/>
-    <component base="glyph00782" xOffset="402" identifier="component1"/>
+    <component base="glyph00782" xOffset="361" identifier="component1"/>
   </outline>
   <lib>
     <dict>

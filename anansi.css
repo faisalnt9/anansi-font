@@ -1,0 +1,25 @@
+/* Anansi: Light, Regular and Medium. SIL Open Font License 1.1. https://github.com/faisalnt9/anansi-font */
+
+@font-face {
+  font-family: "Anansi";
+  src: url("./fonts/webfonts/Anansi-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Anansi";
+  src: url("./fonts/webfonts/Anansi-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Anansi";
+  src: url("./fonts/webfonts/Anansi-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

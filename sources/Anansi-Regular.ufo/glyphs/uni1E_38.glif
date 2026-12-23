@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1E38" format="2">
-  <advance width="594"/>
+  <advance width="540"/>
   <unicode hex="1E38"/>
   <outline>
     <component base="uni1E36" identifier="component0"/>
-    <component base="glyph00790" xOffset="196" identifier="component1"/>
+    <component base="glyph00790" xOffset="146" identifier="component1"/>
   </outline>
   <lib>
     <dict>

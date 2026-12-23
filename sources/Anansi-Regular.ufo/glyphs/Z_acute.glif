@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Zacute" format="2">
-  <advance width="574"/>
+  <advance width="591"/>
   <unicode hex="0179"/>
   <outline>
     <component base="Z" identifier="component0"/>
-    <component base="glyph00784" xOffset="280" identifier="component1"/>
+    <component base="glyph00784" xOffset="291" identifier="component1"/>
   </outline>
   <lib>
     <dict>

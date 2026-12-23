@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="wcircumflex" format="2">
-  <advance width="792"/>
+  <advance width="745"/>
   <unicode hex="0175"/>
   <outline>
     <component base="w" identifier="component0"/>
-    <component base="uni0302" xOffset="419" identifier="component1"/>
+    <component base="uni0302" xOffset="398" identifier="component1"/>
   </outline>
   <lib>
     <dict>

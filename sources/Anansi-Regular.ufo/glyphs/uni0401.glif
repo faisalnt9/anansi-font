@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0401" format="2">
-  <advance width="623"/>
+  <advance width="574"/>
   <unicode hex="0401"/>
   <outline>
     <component base="Edieresis" xOffset="-2" identifier="component0"/>

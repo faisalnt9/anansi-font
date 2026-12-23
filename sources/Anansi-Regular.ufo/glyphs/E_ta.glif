@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Eta" format="2">
-  <advance width="810"/>
+  <advance width="710"/>
   <unicode hex="0397"/>
   <outline>
     <component base="H" xOffset="-2" identifier="component0"/>

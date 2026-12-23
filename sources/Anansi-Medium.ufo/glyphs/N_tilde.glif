@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Ntilde" format="2">
-  <advance width="774"/>
+  <advance width="685"/>
   <unicode hex="00D1"/>
   <outline>
     <component base="N" identifier="component0"/>
-    <component base="glyph00788" xOffset="392" identifier="component1"/>
+    <component base="glyph00788" xOffset="345" identifier="component1"/>
   </outline>
   <lib>
     <dict>

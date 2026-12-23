@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glyph00794" format="2">
+  <anchor x="0" y="772" name="_Anchor-0"/>
+  <anchor x="0" y="939" name="Anchor-5"/>
+  <anchor x="0" y="772" name="_Anchor-5"/>
+  <outline>
+    <contour>
+      <point x="0" y="835" type="qcurve"/>
+      <point x="-22" y="835"/>
+      <point x="-53" y="863"/>
+      <point x="-53" y="886" type="qcurve"/>
+      <point x="-53" y="910"/>
+      <point x="-22" y="939"/>
+      <point x="0" y="939" type="qcurve"/>
+      <point x="22" y="939"/>
+      <point x="53" y="911"/>
+      <point x="53" y="886" type="qcurve"/>
+      <point x="53" y="863"/>
+      <point x="22" y="835"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

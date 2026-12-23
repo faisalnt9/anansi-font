@@ -5,6 +5,19 @@
   <anchor x="163" y="543" name="Anchor-0"/>
   <outline>
     <contour>
+      <point x="236" y="58" type="qcurve"/>
+      <point x="237" y="58"/>
+      <point x="237" y="58" type="qcurve"/>
+      <point x="252" y="58"/>
+      <point x="272" y="58"/>
+      <point x="290" y="60"/>
+      <point x="301" y="66" type="qcurve"/>
+      <point x="293" y="6" type="line"/>
+      <point x="283" y="2"/>
+      <point x="267" y="0"/>
+      <point x="249" y="-3"/>
+      <point x="237" y="-8" type="qcurve"/>
+      <point x="221" y="-14"/>
       <point x="203" y="-14" type="qcurve"/>
       <point x="167" y="-14"/>
       <point x="125" y="20"/>
@@ -20,13 +33,6 @@
       <point x="184" y="134" type="qcurve"/>
       <point x="184" y="92"/>
       <point x="213" y="58"/>
-      <point x="236" y="58" type="qcurve"/>
-      <point x="250" y="58"/>
-      <point x="277" y="67"/>
-      <point x="289" y="75" type="qcurve"/>
-      <point x="300" y="56" type="line"/>
-      <point x="287" y="27"/>
-      <point x="237" y="-14"/>
     </contour>
   </outline>
   <lib>

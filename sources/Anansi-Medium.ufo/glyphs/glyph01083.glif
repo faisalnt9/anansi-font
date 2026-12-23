@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="glyph01083" format="2">
-  <advance width="615"/>
-  <anchor x="302" y="543" name="Anchor-0"/>
+  <advance width="543"/>
+  <anchor x="264" y="543" name="Anchor-0"/>
   <outline>
     <component base="u" xOffset="-10" identifier="component0"/>
   </outline>

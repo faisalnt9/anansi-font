@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ncaron" format="2">
-  <advance width="651"/>
+  <advance width="555"/>
   <unicode hex="0148"/>
   <outline>
     <component base="n" identifier="component0"/>
-    <component base="uni030C" xOffset="329" identifier="component1"/>
+    <component base="uni030C" xOffset="278" identifier="component1"/>
   </outline>
   <lib>
     <dict>

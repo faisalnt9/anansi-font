@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="glyph01098" format="2">
-  <advance width="615"/>
+  <advance width="543"/>
   <outline>
     <component base="ugrave" xOffset="-10" identifier="component0"/>
   </outline>
