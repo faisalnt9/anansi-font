@@ -6,7 +6,7 @@ verbatim, as the OFL requires.
 import sys
 import ufoLib2
 
-GF = "Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire)"
+GF = "Copyright 2026 The Anansi Project Authors (https://github.com/faisalnt9/anansi-font)"
 BASE = [
     "Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)",
     "© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",

@@ -1,8 +1,8 @@
-FONTLOG for Sumire
+FONTLOG for Anansi
 
 Basic font information
 ----------------------
-Sumire is a modified version of Source Serif 4, released under the SIL Open Font License 1.1. Its proportions, widths and spacing were fitted to measurements of typefaces the requester chose. Every outline comes from the open base, except Q, R, G, K and k, which were redrawn for Sumire (see the ChangeLog). No outline, point or kerning pair was taken from any other font.
+Anansi is a modified version of Source Serif 4, released under the SIL Open Font License 1.1. Its proportions, widths and spacing were fitted to measurements of typefaces the requester chose. Every outline comes from the open base, except Q, R, G, K and k, which were redrawn for Anansi (see the ChangeLog). No outline, point or kerning pair was taken from any other font.
 
 Use: display. Scripts: Latin (fitted and checked). Greek and Cyrillic are inherited from the base: their widths and spacing were not fitted or checked.
 
@@ -11,10 +11,14 @@ Files: fonts/ttf/, fonts/webfonts/, fonts/fonts.css, sources/ (UFO sources, buil
 ChangeLog
 ---------
 
+2026-12-23 (version 1.202, new name)
+  1. The family is now called Anansi: font names, file names, sources and documents. No outline, width or
+     kerning value changed.
+
 2026-11-30 (version 1.202)
   1. K and k: the leg is cut just below the crotch and replaced by a longer kicked leg that keeps the old leg's
      angles at the junction, flattens onto the baseline and ends in a fine point with no foot serif, matching R.
-     Drawn from Sumire's own measurements in each weight; no outline was taken from any other font.
+     Drawn from Anansi's own measurements in each weight; no outline was taken from any other font.
      Advances: K 713 -> 753 (Regular), 714 -> 743 (Medium); k 581 -> 585, 587 -> 580. Greek Kappa and K/k with
      cedilla follow; Kappa widened by the same amount as K. Cyrillic K and k are separate drawings, unchanged.
   2. No new collisions: every pair with K or k on either side clears 12 units except f + k, which is unchanged
@@ -25,7 +29,7 @@ ChangeLog
      as drawn; OpenType layout is in each UFO's features.fea, with every script and language wired exactly as in
      1.200. Rebuilt with fontmake (sources/build.sh), the fonts match 1.200 in every outline, advance, composite,
      table and shaping test.
-  2. Copyright line in the Google Fonts form ("The Sumire Project Authors"), followed by the Source Serif 4
+  2. Copyright line in the Google Fonts form ("The Anansi Project Authors"), followed by the Source Serif 4
      notices verbatim. Authors are listed in AUTHORS.txt.
   3. Files moved to fonts/ttf and fonts/webfonts.
   4. Google Fonts checks (fontbakery, googlefonts profile): copyright on one line; the same Windows
@@ -42,13 +46,13 @@ ChangeLog
   3. Medium: y coordinates from {'opsz': 40.0, 'wght': 450.88}; x per width class from its own location, factors {'lc_straight': 0.97, 'lc_bowl': 0.9922, 'lc_round': 1.0289, 'lc_diagonal': 0.97, 'lc_narrow': 0.97, 'uc_straight': 0.97, 'uc_round': 1.03, 'uc_diagonal': 1.0022, 'uc_wide': 0.97, 'uc_narrow': 0.97, 'figures': 1.0165}.
      Width fit: 6 pass(es), error % by class {'lc_straight': 4.633, 'lc_bowl': -0.017, 'lc_round': -0.008, 'lc_diagonal': 0.78, 'lc_narrow': 7.272, 'uc_straight': 3.215, 'uc_round': -6.757, 'uc_diagonal': 0.083, 'uc_wide': 0.668, 'uc_narrow': 4.413, 'figures': -0.118}.
      Stretch limit reached for ['lc_straight', 'lc_diagonal', 'lc_narrow', 'uc_straight', 'uc_round', 'uc_wide', 'uc_narrow'].
-  4. Spacing (Sumire-Regular.fit.ttf): side moves {'lc': {'S': 0.0, 'R': 0.6, 'O': 0.3}, 'uc': {'S': 0.3, 'R': 0.6, 'O': 0.5}}, track 0, 3 pairs opened by the collision guard.
-  5. Spacing (Sumire-Medium.fit.ttf): side moves {'lc': {'S': 0.4, 'R': -0.6, 'O': -0.1}, 'uc': {'S': 0.5, 'R': -0.2, 'O': 0.2}}, track 0, 3 pairs opened by the collision guard.
-  6. Renamed to Sumire, trademark record removed, OFL notice set, overlaps removed, variation tables removed, spacing accents classed as base glyphs in GDEF.
+  4. Spacing (Anansi-Regular.fit.ttf): side moves {'lc': {'S': 0.0, 'R': 0.6, 'O': 0.3}, 'uc': {'S': 0.3, 'R': 0.6, 'O': 0.5}}, track 0, 3 pairs opened by the collision guard.
+  5. Spacing (Anansi-Medium.fit.ttf): side moves {'lc': {'S': 0.4, 'R': -0.6, 'O': -0.1}, 'uc': {'S': 0.5, 'R': -0.2, 'O': 0.2}}, track 0, 3 pairs opened by the collision guard.
+  6. Renamed to Anansi, trademark record removed, OFL notice set, overlaps removed, variation tables removed, spacing accents classed as base glyphs in GDEF.
 
   Redrawn letters, by Miinona Design Studio. No outline was taken from any other font; every new part is drawn
-  from Sumire's own stem and hairline measurements.
-  - Q (version 1.200): Sumire's own O with a new tail. It enters the counter from a fine point, crosses the bowl's
+  from Anansi's own stem and hairline measurements.
+  - Q (version 1.200): Anansi's own O with a new tail. It enters the counter from a fine point, crosses the bowl's
     bottom stroke at full weight so the letter reads as Q (not O or 0) at small sizes, then sweeps right and ends just past the bowl.
     Version 1.100 had a longer, thinner tail.
   - R (version 1.100): the leg below the bowl replaced by a longer kicked leg ending in a fine point on the baseline (advance 748 Regular, 759 Medium).
@@ -59,7 +63,7 @@ Acknowledgements
 ----------------
 Original design: Frank Grießhammer.
 Copyright notices (ours in the Google Fonts form, then the base's, verbatim):
-  Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire)
+  Copyright 2026 The Anansi Project Authors (https://github.com/faisalnt9/anansi-font)
   Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
   © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.
 Modifications: Miinona Design Studio (Faisal Abdullateef Yusuf).

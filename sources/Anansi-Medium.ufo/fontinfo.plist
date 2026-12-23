@@ -7,11 +7,11 @@
     <key>capHeight</key>
     <integer>750</integer>
     <key>copyright</key>
-    <string>Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire). Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif) © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
+    <string>Copyright 2026 The Anansi Project Authors (https://github.com/faisalnt9/anansi-font). Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif) © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
     <key>descender</key>
     <integer>-360</integer>
     <key>familyName</key>
-    <string>Sumire</string>
+    <string>Anansi</string>
     <key>italicAngle</key>
     <real>0.0</real>
     <key>openTypeGaspRangeRecords</key>
@@ -61,6 +61,10 @@
     <string>Miinona Design Studio</string>
     <key>openTypeNameManufacturerURL</key>
     <string>https://miinona.com</string>
+    <key>openTypeNamePreferredFamilyName</key>
+    <string>Anansi</string>
+    <key>openTypeNamePreferredSubfamilyName</key>
+    <string>Medium</string>
     <key>openTypeNameRecords</key>
     <array>
       <dict>
@@ -73,7 +77,7 @@
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Copyright 2026 The Sumire Project Authors (https://github.com/faisalnt9/sumire). Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif) © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
+        <string>Copyright 2026 The Anansi Project Authors (https://github.com/faisalnt9/anansi-font). Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif) © 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -85,7 +89,7 @@
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Sumire</string>
+        <string>Anansi Medium</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -109,7 +113,7 @@
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>1.202;NONE;Sumire-Regular</string>
+        <string>1.202;NONE;Anansi-Medium</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -121,7 +125,7 @@
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Sumire Regular</string>
+        <string>Anansi Medium</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -145,7 +149,7 @@
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Sumire-Regular</string>
+        <string>Anansi-Medium</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -218,6 +222,30 @@
         <integer>3</integer>
         <key>string</key>
         <string>https://openfontlicense.org</string>
+      </dict>
+      <dict>
+        <key>encodingID</key>
+        <integer>1</integer>
+        <key>languageID</key>
+        <integer>1033</integer>
+        <key>nameID</key>
+        <integer>16</integer>
+        <key>platformID</key>
+        <integer>3</integer>
+        <key>string</key>
+        <string>Anansi</string>
+      </dict>
+      <dict>
+        <key>encodingID</key>
+        <integer>1</integer>
+        <key>languageID</key>
+        <integer>1033</integer>
+        <key>nameID</key>
+        <integer>17</integer>
+        <key>platformID</key>
+        <integer>3</integer>
+        <key>string</key>
+        <string>Medium</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -341,7 +369,7 @@
       </dict>
     </array>
     <key>openTypeNameUniqueID</key>
-    <string>1.202;NONE;Sumire-Regular</string>
+    <string>1.202;NONE;Anansi-Medium</string>
     <key>openTypeNameVersion</key>
     <string>Version 1.202</string>
     <key>openTypeOS2CodePageRanges</key>
@@ -373,25 +401,25 @@
       <integer>7</integer>
     </array>
     <key>openTypeOS2StrikeoutPosition</key>
-    <integer>319</integer>
+    <integer>320</integer>
     <key>openTypeOS2StrikeoutSize</key>
     <integer>56</integer>
     <key>openTypeOS2SubscriptXOffset</key>
     <integer>0</integer>
     <key>openTypeOS2SubscriptXSize</key>
-    <integer>728</integer>
+    <integer>730</integer>
     <key>openTypeOS2SubscriptYOffset</key>
     <integer>84</integer>
     <key>openTypeOS2SubscriptYSize</key>
-    <integer>672</integer>
+    <integer>673</integer>
     <key>openTypeOS2SuperscriptXOffset</key>
     <integer>0</integer>
     <key>openTypeOS2SuperscriptXSize</key>
-    <integer>728</integer>
+    <integer>730</integer>
     <key>openTypeOS2SuperscriptYOffset</key>
-    <integer>392</integer>
+    <integer>393</integer>
     <key>openTypeOS2SuperscriptYSize</key>
-    <integer>672</integer>
+    <integer>673</integer>
     <key>openTypeOS2Type</key>
     <array/>
     <key>openTypeOS2TypoAscender</key>
@@ -415,7 +443,7 @@
     <key>openTypeOS2VendorID</key>
     <string>NONE</string>
     <key>openTypeOS2WeightClass</key>
-    <integer>400</integer>
+    <integer>500</integer>
     <key>openTypeOS2WidthClass</key>
     <integer>5</integer>
     <key>openTypeOS2WinAscent</key>
@@ -423,7 +451,7 @@
     <key>openTypeOS2WinDescent</key>
     <integer>364</integer>
     <key>postscriptFontName</key>
-    <string>Sumire-Regular</string>
+    <string>Anansi-Medium</string>
     <key>postscriptIsFixedPitch</key>
     <false/>
     <key>postscriptUnderlinePosition</key>
@@ -431,11 +459,11 @@
     <key>postscriptUnderlineThickness</key>
     <integer>56</integer>
     <key>styleMapFamilyName</key>
-    <string>Sumire</string>
+    <string>Anansi Medium</string>
     <key>styleMapStyleName</key>
     <string>regular</string>
     <key>styleName</key>
-    <string>Regular</string>
+    <string>Medium</string>
     <key>unitsPerEm</key>
     <integer>1000</integer>
     <key>versionMajor</key>
@@ -443,6 +471,6 @@
     <key>versionMinor</key>
     <integer>202</integer>
     <key>xHeight</key>
-    <integer>518</integer>
+    <integer>521</integer>
   </dict>
 </plist>
