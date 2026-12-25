@@ -9,8 +9,8 @@ It is named after the spider of Akan folklore, the keeper of all stories.
 
 <br>
 
-![Anansi in Light, Regular and Medium](documentation/readme-row1.png)
-![Anansi: letters, figures, OpenType features, Greek and Cyrillic](documentation/readme-row2.png)
+![Anansi in Light, Regular and Medium](documentation/readme-row1.jpg)
+![Anansi: letters, figures, OpenType features, Greek and Cyrillic](documentation/readme-row2.jpg)
 
 See Anansi set large, in text and on covers in the [type specimen](documentation/Anansi-Specimen.pdf) (PDF, 18 pages).
 
