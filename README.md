@@ -1,8 +1,9 @@
 # Anansi
 
-Anansi is a flared display typeface for titles, covers and posters. Its strokes widen gently at the ends instead of
-carrying serifs, its curves finish in straight, angled cuts, and its hairlines stay fine. It comes in three weights and
-is free and open source.
+Anansi is a typeface for stories worth passing on, free and open source.
+
+It is a flared display face for titles, covers and posters. Its strokes widen gently at the ends instead of carrying
+serifs, its curves finish in straight, angled cuts, and its hairlines stay fine. It comes in three weights.
 
 It is named after the spider of Akan folklore, the keeper of all stories.
 
