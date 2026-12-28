@@ -61,6 +61,16 @@ def compile_weight(weight):
     built = font["name"].getDebugName(5)
     if built != f"Version {VERSION}":
         raise SystemExit(f"{ttf.name} says {built!r}, release.json says {VERSION}")
+    # fontmake marks glyphs as overlapping when overlaps are kept. These outlines have none, so clear the marks.
+    glyf = font["glyf"]
+    for name in font.getGlyphOrder():
+        glyph = glyf[name]
+        if glyph.isComposite():
+            for part in glyph.components:
+                part.flags &= ~0x0400
+        elif glyph.numberOfContours > 0:
+            glyph.flags[0] &= ~0x40
+    font.save(ttf)
     font.flavor = "woff2"
     font.save(WEB / f"{FAMILY}-{weight}.woff2")
     return weight

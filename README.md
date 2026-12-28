@@ -16,7 +16,7 @@ See Anansi set large, in text and on covers in the [type specimen](documentation
 
 ## Download
 
-Get `Anansi-1.401.zip` from the [latest release](https://github.com/faisalnt9/anansi-font/releases/latest):
+Get `Anansi-1.402.zip` from the [latest release](https://github.com/faisalnt9/anansi-font/releases/latest):
 
 | Folder | Contents |
 |---|---|
@@ -60,8 +60,8 @@ Anansi is spaced for large sizes. For headlines, letter-spacing between 0 and -0
 
 ## Languages
 
-913 encoded characters and 1,463 glyphs: Latin, Greek and Cyrillic. Some letters are missing for a few minority
-Cyrillic languages, such as Udmurt and Mari, and for some African languages written in Latin, such as Hausa and Fulah.
+949 encoded characters and 1,517 glyphs: Latin, Greek and Cyrillic. The Latin set includes Twi, Fanti, Hausa, Fulah,
+Bambara and Dyula. The Cyrillic set includes Mari, Udmurt, Sakha and Azerbaijani.
 
 ## Build
 
@@ -73,7 +73,7 @@ python3 -m venv .venv
 .venv/bin/python build.py
 ```
 
-This writes `fonts/`, `fonts/SHA256SUMS` and `Anansi-1.401.zip`. Dependencies are pinned and `release.json` holds the
+This writes `fonts/`, `fonts/SHA256SUMS` and `Anansi-1.402.zip`. Dependencies are pinned and `release.json` holds the
 version and a fixed date, so the same sources give the same files.
 
 ## Sources

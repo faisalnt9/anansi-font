@@ -11,6 +11,17 @@ Files: fonts/ttf/, fonts/webfonts/, fonts/SHA256SUMS, anansi.css, sources/ (one 
 ChangeLog
 ---------
 
+2026-12-28 (version 1.402)
+  New letters, each with small capitals, accents and kerning:
+     Twi and Fanti: open E and open O. Hausa and Fulah: B, D, K and Y with hook. Bambara and Dyula: N with left hook.
+     Mari, Udmurt, Sakha and Azerbaijani Cyrillic: En-Ghe, Ghe with middle hook, Ka and Che with vertical stroke, and
+     A, Zhe, Ze, I, U, Che and Yeru with diaeresis. They are built from Anansi's own strokes, hooks and tails.
+  1. Small capitals now also work on the single characters for ff, ffi, ffl and n with apostrophe.
+  2. Stylistic sets 1 and 2 carry their names, so apps can show them in the font menu.
+  3. Contour direction corrected in Greek theta, and a stray point removed from sigma in Regular. No existing
+     shape, width or kerning value changed.
+  4. Overlap marks cleared and the weight naming bit set, following Google Fonts' checks. sources/build.sh added.
+
 2026-12-23 (version 1.401)
   1. Kerning retuned for the shapes without serifs: T, F, Y, V, W, K, R, X, L and their relatives sit closer to the
      next letter, in Latin, Greek, Cyrillic and small capitals. Accents that touched a neighbour were opened to at

@@ -1469,6 +1469,60 @@
       <string>uni2009</string>
       <string>uni200A</string>
       <string>uni200B</string>
+      <string>uni0190</string>
+      <string>uni025B</string>
+      <string>uni0186</string>
+      <string>uni0254</string>
+      <string>uni025B.sc</string>
+      <string>uni0254.sc</string>
+      <string>uni0253</string>
+      <string>uni0257</string>
+      <string>uni0199</string>
+      <string>uni01B4</string>
+      <string>uni0272</string>
+      <string>uni0181</string>
+      <string>uni018A</string>
+      <string>uni0198</string>
+      <string>uni01B3</string>
+      <string>uni019D</string>
+      <string>uni04A4</string>
+      <string>uni049C</string>
+      <string>uni04B8</string>
+      <string>uni0494</string>
+      <string>uni0253.sc</string>
+      <string>uni0257.sc</string>
+      <string>uni0199.sc</string>
+      <string>uni01B4.sc</string>
+      <string>uni0272.sc</string>
+      <string>uni04A5.sc</string>
+      <string>uni049D.sc</string>
+      <string>uni04B9.sc</string>
+      <string>uni0495.sc</string>
+      <string>uni04A5</string>
+      <string>uni049D</string>
+      <string>uni04B9</string>
+      <string>uni0495</string>
+      <string>uni04DC</string>
+      <string>uni04DD</string>
+      <string>uni04DD.sc</string>
+      <string>uni04DE</string>
+      <string>uni04DF</string>
+      <string>uni04DF.sc</string>
+      <string>uni04E4</string>
+      <string>uni04E5</string>
+      <string>uni04E5.sc</string>
+      <string>uni04F0</string>
+      <string>uni04F1</string>
+      <string>uni04F1.sc</string>
+      <string>uni04F4</string>
+      <string>uni04F5</string>
+      <string>uni04F5.sc</string>
+      <string>uni04D2</string>
+      <string>uni04D3</string>
+      <string>uni04D3.sc</string>
+      <string>uni04F8</string>
+      <string>uni04F9</string>
+      <string>uni04F9.sc</string>
     </array>
     <key>public.openTypeCategories</key>
     <dict>
@@ -1854,15 +1908,57 @@
       <string>base</string>
       <key>uni0123</key>
       <string>base</string>
+      <key>uni0181</key>
+      <string>base</string>
+      <key>uni0186</key>
+      <string>base</string>
+      <key>uni018A</key>
+      <string>base</string>
       <key>uni018F</key>
+      <string>base</string>
+      <key>uni0190</key>
+      <string>base</string>
+      <key>uni0198</key>
+      <string>base</string>
+      <key>uni0199</key>
+      <string>base</string>
+      <key>uni0199.sc</key>
+      <string>base</string>
+      <key>uni019D</key>
+      <string>base</string>
+      <key>uni01B3</key>
+      <string>base</string>
+      <key>uni01B4</key>
+      <string>base</string>
+      <key>uni01B4.sc</key>
       <string>base</string>
       <key>uni0237</key>
       <string>base</string>
       <key>uni0251</key>
       <string>base</string>
+      <key>uni0253</key>
+      <string>base</string>
+      <key>uni0253.sc</key>
+      <string>base</string>
+      <key>uni0254</key>
+      <string>base</string>
+      <key>uni0254.sc</key>
+      <string>base</string>
+      <key>uni0257</key>
+      <string>base</string>
+      <key>uni0257.sc</key>
+      <string>base</string>
       <key>uni0259</key>
       <string>base</string>
+      <key>uni025B</key>
+      <string>base</string>
+      <key>uni025B.sc</key>
+      <string>base</string>
       <key>uni0261</key>
+      <string>base</string>
+      <key>uni0272</key>
+      <string>base</string>
+      <key>uni0272.sc</key>
       <string>base</string>
       <key>uni0302</key>
       <string>mark</string>
@@ -1990,6 +2086,24 @@
       <string>base</string>
       <key>uni0475</key>
       <string>base</string>
+      <key>uni0494</key>
+      <string>base</string>
+      <key>uni0495</key>
+      <string>base</string>
+      <key>uni0495.sc</key>
+      <string>base</string>
+      <key>uni049C</key>
+      <string>base</string>
+      <key>uni049D</key>
+      <string>base</string>
+      <key>uni049D.sc</key>
+      <string>base</string>
+      <key>uni04A4</key>
+      <string>base</string>
+      <key>uni04A5</key>
+      <string>base</string>
+      <key>uni04A5.sc</key>
+      <string>base</string>
       <key>uni04AE</key>
       <string>base</string>
       <key>uni04AF</key>
@@ -1998,9 +2112,57 @@
       <string>base</string>
       <key>uni04B1</key>
       <string>base</string>
+      <key>uni04B8</key>
+      <string>base</string>
+      <key>uni04B9</key>
+      <string>base</string>
+      <key>uni04B9.sc</key>
+      <string>base</string>
+      <key>uni04D2</key>
+      <string>base</string>
+      <key>uni04D3</key>
+      <string>base</string>
+      <key>uni04D3.sc</key>
+      <string>base</string>
+      <key>uni04DC</key>
+      <string>base</string>
+      <key>uni04DD</key>
+      <string>base</string>
+      <key>uni04DD.sc</key>
+      <string>base</string>
+      <key>uni04DE</key>
+      <string>base</string>
+      <key>uni04DF</key>
+      <string>base</string>
+      <key>uni04DF.sc</key>
+      <string>base</string>
+      <key>uni04E4</key>
+      <string>base</string>
+      <key>uni04E5</key>
+      <string>base</string>
+      <key>uni04E5.sc</key>
+      <string>base</string>
       <key>uni04E8</key>
       <string>base</string>
       <key>uni04E9</key>
+      <string>base</string>
+      <key>uni04F0</key>
+      <string>base</string>
+      <key>uni04F1</key>
+      <string>base</string>
+      <key>uni04F1.sc</key>
+      <string>base</string>
+      <key>uni04F4</key>
+      <string>base</string>
+      <key>uni04F5</key>
+      <string>base</string>
+      <key>uni04F5.sc</key>
+      <string>base</string>
+      <key>uni04F8</key>
+      <string>base</string>
+      <key>uni04F9</key>
+      <string>base</string>
+      <key>uni04F9.sc</key>
       <string>base</string>
       <key>uogonek</key>
       <string>base</string>
@@ -4007,6 +4169,10 @@
       <string>uni0163</string>
       <key>uni018F</key>
       <string>uni018F</string>
+      <key>uni0199.sc</key>
+      <string>uni0199.sc</string>
+      <key>uni01B4.sc</key>
+      <string>uni01B4.sc</string>
       <key>uni01CD</key>
       <string>uni01CD</string>
       <key>uni01CE</key>
@@ -4055,10 +4221,20 @@
       <string>uni0237</string>
       <key>uni0251</key>
       <string>uni0251</string>
+      <key>uni0253.sc</key>
+      <string>uni0253.sc</string>
+      <key>uni0254.sc</key>
+      <string>uni0254.sc</string>
+      <key>uni0257.sc</key>
+      <string>uni0257.sc</string>
       <key>uni0259</key>
       <string>uni0259</string>
+      <key>uni025B.sc</key>
+      <string>uni025B.sc</string>
       <key>uni0261</key>
       <string>uni0261</string>
+      <key>uni0272.sc</key>
+      <string>uni0272.sc</string>
       <key>uni02B0</key>
       <string>uni02B0</string>
       <key>uni02B2</key>
@@ -4357,6 +4533,8 @@
       <string>uni0492</string>
       <key>uni0493</key>
       <string>uni0493</string>
+      <key>uni0495.sc</key>
+      <string>uni0495.sc</string>
       <key>uni0496</key>
       <string>uni0496</string>
       <key>uni0497</key>
@@ -4369,6 +4547,8 @@
       <string>uni049A</string>
       <key>uni049B</key>
       <string>uni049B</string>
+      <key>uni049D.sc</key>
+      <string>uni049D.sc</string>
       <key>uni04A0</key>
       <string>uni04A0</string>
       <key>uni04A1</key>
@@ -4377,6 +4557,8 @@
       <string>uni04A2</string>
       <key>uni04A3</key>
       <string>uni04A3</string>
+      <key>uni04A5.sc</key>
+      <string>uni04A5.sc</string>
       <key>uni04AA</key>
       <string>uni04AA</string>
       <key>uni04AB</key>
@@ -4397,6 +4579,8 @@
       <string>uni04B6</string>
       <key>uni04B7</key>
       <string>uni04B7</string>
+      <key>uni04B9.sc</key>
+      <string>uni04B9.sc</string>
       <key>uni04BA</key>
       <string>uni04BA</string>
       <key>uni04BB</key>
@@ -4413,6 +4597,8 @@
       <string>uni04D0</string>
       <key>uni04D1</key>
       <string>uni04D1</string>
+      <key>uni04D3.sc</key>
+      <string>uni04D3.sc</string>
       <key>uni04D4</key>
       <string>uni04D4</string>
       <key>uni04D5</key>
@@ -4425,10 +4611,16 @@
       <string>uni04D8</string>
       <key>uni04D9</key>
       <string>uni04D9</string>
+      <key>uni04DD.sc</key>
+      <string>uni04DD.sc</string>
+      <key>uni04DF.sc</key>
+      <string>uni04DF.sc</string>
       <key>uni04E2</key>
       <string>uni04E2</string>
       <key>uni04E3</key>
       <string>uni04E3</string>
+      <key>uni04E5.sc</key>
+      <string>uni04E5.sc</string>
       <key>uni04E6</key>
       <string>uni04E6</string>
       <key>uni04E7</key>
@@ -4441,10 +4633,16 @@
       <string>uni04EE</string>
       <key>uni04EF</key>
       <string>uni04EF</string>
+      <key>uni04F1.sc</key>
+      <string>uni04F1.sc</string>
       <key>uni04F2</key>
       <string>uni04F2</string>
       <key>uni04F3</key>
       <string>uni04F3</string>
+      <key>uni04F5.sc</key>
+      <string>uni04F5.sc</string>
+      <key>uni04F9.sc</key>
+      <string>uni04F9.sc</string>
       <key>uni1D43</key>
       <string>uni1D43</string>
       <key>uni1D47</key>

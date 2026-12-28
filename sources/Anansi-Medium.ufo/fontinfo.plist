@@ -113,7 +113,7 @@
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>1.401;NONE;Anansi-Medium</string>
+        <string>1.402;NONE;Anansi-Medium</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -137,7 +137,7 @@
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Version 1.401</string>
+        <string>Version 1.402</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -247,131 +247,11 @@
         <key>string</key>
         <string>Medium</string>
       </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>1026</integer>
-        <key>nameID</key>
-        <integer>258</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Кирилица: варианти за български</string>
-      </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>1033</integer>
-        <key>nameID</key>
-        <integer>258</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Cyrillic: Bulgarian alternates</string>
-      </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>1049</integer>
-        <key>nameID</key>
-        <integer>258</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Кириллица: варианты для болгарского</string>
-      </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>1071</integer>
-        <key>nameID</key>
-        <integer>258</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Кирилица: опции за бугарски</string>
-      </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>3098</integer>
-        <key>nameID</key>
-        <integer>258</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Ћирилица: опције за бугарски</string>
-      </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>1026</integer>
-        <key>nameID</key>
-        <integer>259</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Кирилица: варианти за сръбски и македонски</string>
-      </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>1033</integer>
-        <key>nameID</key>
-        <integer>259</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Cyrillic: Serbian and Macedonian alternates</string>
-      </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>1049</integer>
-        <key>nameID</key>
-        <integer>259</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Кириллица: варианты для сербского и македонского</string>
-      </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>1071</integer>
-        <key>nameID</key>
-        <integer>259</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Кирилица: опции за српски и македонски</string>
-      </dict>
-      <dict>
-        <key>encodingID</key>
-        <integer>1</integer>
-        <key>languageID</key>
-        <integer>3098</integer>
-        <key>nameID</key>
-        <integer>259</integer>
-        <key>platformID</key>
-        <integer>3</integer>
-        <key>string</key>
-        <string>Ћирилица: опције за српски и македонски</string>
-      </dict>
     </array>
     <key>openTypeNameUniqueID</key>
-    <string>1.401;NONE;Anansi-Medium</string>
+    <string>1.402;NONE;Anansi-Medium</string>
     <key>openTypeNameVersion</key>
-    <string>Version 1.401</string>
+    <string>Version 1.402</string>
     <key>openTypeOS2CodePageRanges</key>
     <array>
       <integer>0</integer>
@@ -399,6 +279,7 @@
     <key>openTypeOS2Selection</key>
     <array>
       <integer>7</integer>
+      <integer>8</integer>
     </array>
     <key>openTypeOS2StrikeoutPosition</key>
     <integer>320</integer>
@@ -469,7 +350,7 @@
     <key>versionMajor</key>
     <integer>1</integer>
     <key>versionMinor</key>
-    <integer>401</integer>
+    <integer>402</integer>
     <key>xHeight</key>
     <integer>521</integer>
   </dict>
